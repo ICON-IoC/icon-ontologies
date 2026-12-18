@@ -1,0 +1,13 @@
+@prefix IAO: <http://purl.obolibrary.org/obo/IAO_> .
+@prefix icon: <https://w3id.org/icon-ioc/ICON_> .
+@prefix iconbase: <https://w3id.org/icon-ioc/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+icon:0013008 a owl:Class ;
+    rdfs:label "data management tool"@en ;
+    IAO:0000115 "A web application for querying, downloading, checking or submitting data held in a data repository or database, rather than for viewing it on a map or deciding where to act. Examples: CEDEN Query Tool, SWAMP Data Checker."@en ;
+    rdfs:comment "Added for CEDEN's query tool and the SWAMP data checker (#1759)."@en ;
+    rdfs:isDefinedBy iconbase:tools.owl ;
+    rdfs:subClassOf icon:0013000 .
+

@@ -48,8 +48,9 @@
     <rdf:rest rdf:nodeID="cb20c93b627c8fc440aeaa1af3b4458e71a7188c48bc770c477c83c5145f79e67ee"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0010100">
-    <obo:IAO_0000115 xml:lang="en">The record works in, covers or is about the area. A county cell of All in a workbook links the record to statewide instead.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">The record works in, covers or is about the area.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">A county cell of All in a workbook links the record to statewide instead.</rdfs:comment>
     <rdfs:comment xml:lang="en">The chains are two of the explorer's rules. Place roll-up: working on a place located in an area means operating in that area. Place containment: operating in an area means operating in every area that contains it.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/places.owl"/>
     <rdfs:label xml:lang="en">operates in</rdfs:label>

@@ -1,0 +1,14 @@
+@prefix IAO: <http://purl.obolibrary.org/obo/IAO_> .
+@prefix icon: <https://w3id.org/icon-ioc/ICON_> .
+@prefix iconbase: <https://w3id.org/icon-ioc/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+icon:0006125 a owl:ObjectProperty ;
+    rdfs:label "applies at site"@en ;
+    IAO:0000115 "A place a guideline or mandate governs by name, such as the creek a water accord allocates, the lake a restoration act funds work at, or the harbor a TMDL sets limits for."@en ;
+    rdfs:domain icon:0006000 ;
+    rdfs:isDefinedBy iconbase:mandates.owl ;
+    rdfs:range icon:0005000 ;
+    owl:inverseOf icon:0006126 .
+

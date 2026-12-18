@@ -371,8 +371,9 @@ Note: this definition was taken over from "geopolitical organization".</obo:IAO_
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0001005"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0001020">
-    <obo:IAO_0000115 xml:lang="en">A kind of work an organization carries out, from the Terms sheet's organization activities. An organization is linked to the kinds it is capable of.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A kind of work an organization carries out. An organization is linked to the kinds it is capable of.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Values come from the PPOD Terms sheet's organization activities.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/organizations.owl"/>
     <rdfs:label xml:lang="en">organizational activity</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/COB_0000082"/>
@@ -514,8 +515,9 @@ Note: this definition was taken over from "geopolitical organization".</obo:IAO_
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0001020"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0001100">
-    <obo:IAO_0000115 xml:lang="en">Links an organization to one of the organization type classes it belongs to. The explorer's way of stating the organization's class.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Links an organization to one of the organization type classes it belongs to.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">The explorer's way of stating the organization's class.</rdfs:comment>
     <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/OBI_0000245"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/organizations.owl"/>
     <rdfs:label xml:lang="en">has org type</rdfs:label>
@@ -537,8 +539,9 @@ Note: this definition was taken over from "geopolitical organization".</obo:IAO_
     <owl:inverseOf rdf:resource="http://purl.obolibrary.org/obo/RO_0002215"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0001103">
-    <obo:IAO_0000115 xml:lang="en">An organization belongs to a coalition, association or partnership as a member while keeping its own identity. A kind of part of in the explorer.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">An organization belongs to a coalition, association or partnership as a member while keeping its own identity.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">A kind of part of in the explorer.</rdfs:comment>
     <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/OBI_0000245"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/organizations.owl"/>
     <rdfs:label xml:lang="en">is member of</rdfs:label>
@@ -601,11 +604,12 @@ Note: this definition was taken over from "geopolitical organization".</obo:IAO_
     <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0001107"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0001109">
-    <obo:IAO_0000115 xml:lang="en">The county that holds the organization's headquarters, main office or seat. An organization is located in at most one county, and may operate in many (#949).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">The county that holds the organization's headquarters, main office or seat. An organization is located in at most one county, and may operate in many.</obo:IAO_0000115>
     <oboInOwl:hasDbXref>Wikidata:P159</oboInOwl:hasDbXref>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdfs:comment xml:lang="en">Every local government is located in one county. A city's is the county the city lies in, a county government's is its own county, and a special district's or regional agency's is the county of its main office. Located in county is a kind of located in area, so the organization also operates in the county.</rdfs:comment>
+    <rdfs:comment xml:lang="en">GitHub issues: #949.</rdfs:comment>
     <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/OBI_0000245"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/organizations.owl"/>
     <rdfs:label xml:lang="en">located in county</rdfs:label>
@@ -625,11 +629,12 @@ Note: this definition was taken over from "geopolitical organization".</obo:IAO_
     <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0001109"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0001111">
-    <obo:IAO_0000115 xml:lang="en">The ecoregion section that holds the organization's headquarters, main office or seat. An organization is located in at most one ecoregion section, and may work in many (#949).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">The ecoregion section that holds the organization's headquarters, main office or seat. An organization is located in at most one ecoregion section, and may work in many.</obo:IAO_0000115>
     <oboInOwl:hasDbXref>Wikidata:P159</oboInOwl:hasDbXref>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdfs:comment xml:lang="en">Every local government is located in one ecoregion section, the one its headquarters point lies in. Located in ecoregion is a kind of in ecoregion, so a question about the local governments in an ecoregion finds it.</rdfs:comment>
+    <rdfs:comment xml:lang="en">GitHub issues: #949.</rdfs:comment>
     <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/OBI_0000245"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/organizations.owl"/>
     <rdfs:label xml:lang="en">located in ecoregion</rdfs:label>
@@ -657,7 +662,7 @@ Note: this definition was taken over from "geopolitical organization".</obo:IAO_
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ENVO_00000004"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0010100">
-    <obo:IAO_0000115 xml:lang="en">The record works in, covers or is about the area. A county cell of All in a workbook links the record to statewide instead.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">The record works in, covers or is about the area.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/places.owl"/>
     <rdfs:label xml:lang="en">operates in</rdfs:label>
@@ -695,7 +700,7 @@ Note: this definition was taken over from "geopolitical organization".</obo:IAO_
     <rdfs:comment xml:lang="en">Existing ontologies used. Reused: Ontology for Biomedical Investigations, Relation Ontology. Built on: Basic Formal Ontology, Core Ontology for Biology and Biomedicine, Environment Ontology, Geographical Entity Ontology, Ontology for Biomedical Investigations, Relation Ontology. Mapped to: Dublin Core terms, FOAF, Ontology for Biomedical Investigations, W3C Organization Ontology, schema.org.</rdfs:comment>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/core.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/places.owl"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-11-21/organizations.owl"/>
-    <owl:versionInfo>2026-11-21</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/organizations.owl"/>
+    <owl:versionInfo>2026-12-18</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

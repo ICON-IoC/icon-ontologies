@@ -8,7 +8,9 @@
 
 icon:0011111 a owl:ObjectProperty ;
     rdfs:label "has IUCN ecosystem group"@en ;
-    IAO:0000115 "Links a CWHR, MCV or CMECS habitat type to the IUCN GET ecosystem functional groups it falls in, or to the biome or realm when it spans several of their groups. Mapped by hand in reference/get-crosswalk.csv at the broadest unit where the match holds and stated on every unit below it. Nothing passes along it: records are not tagged with GET (#1411)."@en ;
+    IAO:0000115 "Links a CWHR, MCV or CMECS habitat type to the IUCN GET ecosystem functional groups it falls in, or to the biome or realm when it spans several of their groups. Mapped by hand at the broadest unit where the match holds and stated on every unit below it. Nothing passes along it: records are not tagged with GET."@en ;
+    rdfs:comment "GitHub issues: #1411."@en,
+        "The crosswalk is kept in reference/get-crosswalk.csv."@en ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( icon:0011001 icon:0011004 icon:0011005 ) ] ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;

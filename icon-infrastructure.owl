@@ -624,8 +624,9 @@
     <rdfs:label xml:lang="en">is involved with</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0005000">
-    <obo:IAO_0000115 xml:lang="en">A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure in the PPOD model whether built or natural.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure whether built or natural.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">The PPOD model calls these infrastructure.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
     <rdfs:label xml:lang="en">infrastructure</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0000012"/>
@@ -687,8 +688,9 @@
     <owl:equivalentClass rdf:nodeID="cbb626823d6314c5b44e3bcfb643283fb876bc62a0a61f90dbcfbb3a94044b63b7"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0005008">
-    <obo:IAO_0000115 xml:lang="en">How a protected place is managed for biodiversity on the USGS Gap Analysis Project scale, as California's 30x30 Conserved Areas rate it; only GAP 1 and 2 count toward 30x30 (#427).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">How a protected place is managed for biodiversity on the USGS Gap Analysis Project scale, as California's 30x30 Conserved Areas rate it; only GAP 1 and 2 count toward 30x30.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #427.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
     <rdfs:label xml:lang="en">GAP status</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
@@ -1031,8 +1033,9 @@
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0005003"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0005100">
-    <obo:IAO_0000115 xml:lang="en">Links a place to one of the infrastructure type classes it belongs to. The explorer's way of stating the place's class.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Links a place to one of the infrastructure type classes it belongs to.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">The explorer's way of stating the place's class.</rdfs:comment>
     <rdfs:domain rdf:resource="https://w3id.org/icon-ioc/ICON_0005000"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
     <rdfs:label xml:lang="en">has infrastructure type</rdfs:label>
@@ -1299,7 +1302,7 @@
     <rdfs:comment xml:lang="en">Existing ontologies used. Reused: Environment Ontology. Built on: Core Ontology for Biology and Biomedicine, Environment Ontology, Information Artifact Ontology, Ontology for Biomedical Investigations, Relation Ontology. Mapped to: Environment Ontology, GeoSPARQL, Relation Ontology.</rdfs:comment>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/core.owl"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-11-21/infrastructure.owl"/>
-    <owl:versionInfo>2026-11-21</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/infrastructure.owl"/>
+    <owl:versionInfo>2026-12-18</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

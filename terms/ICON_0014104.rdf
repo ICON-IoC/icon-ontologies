@@ -24,8 +24,10 @@
     <rdf:rest rdf:nodeID="cb0"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0014104">
-    <obo:IAO_0000115 xml:lang="en">A project, program or place delivers the outcome, expected or measured (#959). The explorer shows a record's outcomes in its panel rather than as links.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A project, program or place delivers the outcome, expected or measured.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #959.</rdfs:comment>
+    <rdfs:comment xml:lang="en">The explorer shows a record's outcomes in its panel rather than as links.</rdfs:comment>
     <rdfs:domain rdf:nodeID="cb68067f2b743e19efb21ee5d853c3161b0666d622a2f0455c63f429b69f182231"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/outcomes.owl"/>
     <rdfs:label xml:lang="en">has outcome</rdfs:label>

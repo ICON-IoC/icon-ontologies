@@ -6,8 +6,9 @@
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
 >
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0007100">
-    <obo:IAO_0000115 xml:lang="en">Links a plan to one of the plan type classes it belongs to. The explorer's way of stating the plan's class.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Links a plan to one of the plan type classes it belongs to.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">The explorer's way of stating the plan's class.</rdfs:comment>
     <rdfs:domain rdf:resource="https://w3id.org/icon-ioc/ICON_0007001"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/plans.owl"/>
     <rdfs:label xml:lang="en">has plan type</rdfs:label>

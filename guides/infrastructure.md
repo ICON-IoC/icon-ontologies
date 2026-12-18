@@ -3,7 +3,7 @@
 Places and structures on the landscape that conservation works on or around: waters (blue), conservation lands (green), water works, energy, food production and sensors. Covers their types, ownership and management, and how they lie relative to one another (upstream, adjacent, intersecting).
 
 - Files: `icon-infrastructure.ttl` (Turtle) and `icon-infrastructure.owl` (RDF/XML), built from `src/infrastructure.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/infrastructure.owl`; this release `https://w3id.org/icon-ioc/releases/2026-11-21/infrastructure.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/infrastructure.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/infrastructure.owl`.
 - Its own terms are numbered ICON:0005000 to ICON:0005999.
 
 ## Existing ontologies used
@@ -31,7 +31,7 @@ Places and structures on the landscape that conservation works on or around: wat
 
 | Term | ID | Is a | Definition | Explorer |
 |---|---|---|---|---|
-| infrastructure | `ICON:0005000` | place (Core) | A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure in the PPOD model whether built or natural. close match Feature (`gsp:Feature`). | class Infrastructure; vocab InfrastructureType |
+| infrastructure | `ICON:0005000` | place (Core) | A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure whether built or natural. close match Feature (`gsp:Feature`). | class Infrastructure; vocab InfrastructureType |
 | blue infrastructure | `ICON:0005001` | infrastructure | A body of water: a river or stream, a lake or pond, a dry lake or playa, a wetland, an estuary or the ocean. |  |
 | green infrastructure | `ICON:0005002` | infrastructure | Land or water held or designed for wildlife and habitat: conservation areas, mitigation banks, greenbelts, corridors and crossing structures. |  |
 | water infrastructure | `ICON:0005003` | infrastructure | A work that stores, moves, controls or recharges water. |  |
@@ -83,7 +83,7 @@ Places and structures on the landscape that conservation works on or around: wat
 | local road | `ICON:0005045` | transport infrastructure, human construction (`ENVO:00000070`) | A road a county or city owns and maintains, outside the state and federal highway systems. | term Transport - Local Road |
 | railway | `ICON:0005046` | transport infrastructure, human construction (`ENVO:00000070`) | A rail line for freight or passenger trains. | term Transport - Railway |
 | bridge | `ICON:0005057` | transport infrastructure, human construction (`ENVO:00000070`) | A structure that carries a road, trail or railway over a creek, river or other obstacle. Example: the Pope-Chaucer Bridge over San Francisquito Creek between Menlo Park and Palo Alto. | term Transport - Bridge |
-| GAP status | `ICON:0005008` | information content entity (`IAO:0000030`) | How a protected place is managed for biodiversity on the USGS Gap Analysis Project scale, as California's 30x30 Conserved Areas rate it; only GAP 1 and 2 count toward 30x30 (#427). | vocab GAPStatus |
+| GAP status | `ICON:0005008` | information content entity (`IAO:0000030`) | How a protected place is managed for biodiversity on the USGS Gap Analysis Project scale, as California's 30x30 Conserved Areas rate it; only GAP 1 and 2 count toward 30x30. | vocab GAPStatus |
 | fish hatchery | `ICON:0005049` | animal production site | A facility that spawns and rears fish, mostly salmon and trout, for release into rivers and lakes to supply fisheries or to make up for spawning habitat a dam has blocked. | term Food - Fish Hatchery |
 | native plant nursery | `ICON:0005050` | green infrastructure | A farm or nursery that grows native plants and their seed from local wild sources for habitat restoration, rather than for sale or food. | term Green - Native Plant Nursery |
 | marine conservation priority area | `ICON:0005051` | green infrastructure | An area of ocean, estuary or shoreline that a conservation plan marks as a priority for protecting marine biodiversity, without itself being protected, such as a portfolio conservation area of a marine ecoregional assessment. | term Green - Marine Conservation Priority Area |
@@ -100,7 +100,7 @@ Places and structures on the landscape that conservation works on or around: wat
 
 | Relation | ID | Reverse | From → to | Definition | Explorer |
 |---|---|---|---|---|---|
-| has infrastructure type | `ICON:0005100` | is infrastructure type of | infrastructure → any | Links a place to one of the infrastructure type classes it belongs to. The explorer's way of stating the place's class. | phrase has infrastructure type |
+| has infrastructure type | `ICON:0005100` | is infrastructure type of | infrastructure → any | Links a place to one of the infrastructure type classes it belongs to. | phrase has infrastructure type |
 | is infrastructure type of | `ICON:0005101` | has infrastructure type | any → any | The reverse of has infrastructure type. | phrase is infrastructure type of |
 | owned by | `ICON:0005102` | owns | infrastructure → organization (`OBI:0000245`) | The organization holding legal title to the place. Kind of: is involved with (Core). | phrase owned by |
 | owns | `ICON:0005103` | owned by | any → any | The reverse of owned by. Kind of: is involved with (Core). | phrase owns |

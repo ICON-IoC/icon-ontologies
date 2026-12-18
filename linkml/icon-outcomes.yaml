@@ -10,7 +10,7 @@ title: ICON Indicators, targets and outcomes ontology
 description: 'What conservation work is measured by: indicators with their units, the targets that objectives,
   plans, programs and guidelines or mandates set on them, and the outcomes projects and places deliver,
   linked by the results chain (contributes to) so progress toward a target can be added up.'
-version: '2026-11-21'
+version: '2026-12-18'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -167,8 +167,10 @@ slots:
   has_outcome:
     slot_uri: ICON:0014104
     title: has outcome
-    description: A project, program or place delivers the outcome, expected or measured (#959). The explorer
-      shows a record's outcomes in its panel rather than as links.
+    description: A project, program or place delivers the outcome, expected or measured.
+    comments:
+    - The explorer shows a record's outcomes in its panel rather than as links.
+    - 'GitHub issues: #959.'
     close_mappings:
     - OBI:0000299
     annotations:
@@ -197,8 +199,10 @@ slots:
   has_target:
     slot_uri: ICON:0014106
     title: has target
-    description: An objective, action, plan, program or guideline or mandate sets the target (#959). The
-      explorer shows a record's targets, with progress toward them, in its panel rather than as links.
+    description: An objective, action, plan, program or guideline or mandate sets the target.
+    comments:
+    - The explorer shows a record's targets, with progress toward them, in its panel rather than as links.
+    - 'GitHub issues: #959.'
     annotations:
       crosswalk: 'Conservation Standards 4.0: objective'
     domain_of:
@@ -473,3 +477,10 @@ enums:
           built on upland. Habitat restored is where it once was.
         annotations:
           runtime: term Indicator "Habitat created"
+      project area:
+        meaning: ICON:0014039
+        description: 'Acres a project covers, plans for or studies, noted without counting as habitat
+          restored, enhanced or created: the area of a restoration plan, a feasibility study or a design,
+          or of work other than habitat enhancement.'
+        annotations:
+          runtime: term Indicator "Project area"

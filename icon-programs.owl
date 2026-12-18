@@ -180,8 +180,9 @@
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0004000"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0004100">
-    <obo:IAO_0000115 xml:lang="en">Links a program to one of the program type classes it belongs to. The explorer's way of stating the program's class.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Links a program to one of the program type classes it belongs to.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">The explorer's way of stating the program's class.</rdfs:comment>
     <rdfs:domain rdf:resource="https://w3id.org/icon-ioc/ICON_0004000"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/programs.owl"/>
     <rdfs:label xml:lang="en">has program type</rdfs:label>
@@ -234,7 +235,7 @@
     <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0004104"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0005000">
-    <obo:IAO_0000115 xml:lang="en">A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure in the PPOD model whether built or natural.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure whether built or natural.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
     <rdfs:label xml:lang="en">infrastructure</rdfs:label>
@@ -251,7 +252,7 @@
     <rdfs:comment xml:lang="en">Existing ontologies used. Built on: Ontology for Biomedical Investigations. Mapped to: Funding, Research Administration and Projects Ontology (FRAPO), Ontology for Biomedical Investigations.</rdfs:comment>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/core.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-11-21/programs.owl"/>
-    <owl:versionInfo>2026-11-21</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/programs.owl"/>
+    <owl:versionInfo>2026-12-18</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

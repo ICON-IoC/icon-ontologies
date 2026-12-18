@@ -3,7 +3,7 @@
 Software people use to plan, assess and track conservation work: decision-support tools, map viewers, dashboards, calculators and models, and software packages. Covers who builds and uses them, the issues they address, and the data they take in and produce.
 
 - Files: `icon-tools.ttl` (Turtle) and `icon-tools.owl` (RDF/XML), built from `src/tools.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/tools.owl`; this release `https://w3id.org/icon-ioc/releases/2026-11-21/tools.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/tools.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/tools.owl`.
 - Its own terms are numbered ICON:0013000 to ICON:0013999.
 
 ## Existing ontologies used
@@ -26,13 +26,14 @@ Software people use to plan, assess and track conservation work: decision-suppor
 
 | Term | ID | Is a | Definition | Explorer |
 |---|---|---|---|---|
-| tool | `ICON:0013000` | information resource (Core), software (`IAO:0000010`) | Software people use to plan, assess or track conservation work: a decision-support tool, a map viewer, a dashboard, a calculator or model, a software package or an identification key. A site whose main job is holding and serving data is a data repository, not a tool; a tool that works with such data links to it. Read from the master PPOD workbook's Tools sheet. close match SoftwareApplication (`schema:SoftwareApplication`). | class Tool; vocab ToolType |
+| tool | `ICON:0013000` | information resource (Core), software (`IAO:0000010`) | Software people use to plan, assess or track conservation work: a decision-support tool, a map viewer, a dashboard, a calculator or model, a software package, an identification key or a data management tool. A site whose main job is holding and serving data is a data repository, not a tool; a tool that works with such data links to it. close match SoftwareApplication (`schema:SoftwareApplication`). | class Tool; vocab ToolType |
 | decision-support tool | `ICON:0013001` | tool | A tool that helps choose where or how to act: it ranks or prioritizes sites, compares scenarios, or screens a proposal against conservation values. Example: Ecosystem Management Decision Support System. | term Decision-support tool |
 | map viewer | `ICON:0013002` | tool, software application (`IAO:0000594`) | A web application for browsing and querying map layers. Example: Wetlands Mapper. close match WebApplication (`schema:WebApplication`). | term Map viewer |
 | dashboard | `ICON:0013003` | tool, software application (`IAO:0000594`) | A web page that tracks a set of indicators in charts and maps, often over time. Example: California Carbon Dashboard. close match WebApplication (`schema:WebApplication`). | term Dashboard |
 | calculator or model | `ICON:0013004` | tool | A tool that computes an estimate from its user's inputs or runs a model, such as the carbon a riparian planting stores or the habitat a site provides. Example: Carbon in Riparian Ecosystems Estimator for California. | term Calculator or model |
 | software package | `ICON:0013006` | tool | Software its users install and run themselves, such as an R package, a desktop program or a trained model, rather than use on the web. Example: InVEST. close match SoftwareApplication (`schema:SoftwareApplication`). | term Software package |
 | identification key | `ICON:0013007` | tool | A guide that leads its user, step by step or by comparing pictures, to the name of a plant or animal they have found. Example: Berkeley BioKeys. | term Identification key |
+| data management tool | `ICON:0013008` | tool | A web application for querying, downloading, checking or submitting data held in a data repository or database, rather than for viewing it on a map or deciding where to act. Examples: CEDEN Query Tool, SWAMP Data Checker. | term Data management tool |
 | tool function | `ICON:0013010` | information content entity (`IAO:0000030`) | What a tool does for its user, such as prioritizing places or estimating carbon. A tool can have several. close match featureList (`schema:featureList`). | vocab ToolFunction |
 
 ## Relations
@@ -41,7 +42,7 @@ Software people use to plan, assess and track conservation work: decision-suppor
 |---|---|---|---|---|---|
 | has tool type | `ICON:0013100` | is tool type of | tool → any | Links a tool to a kind of tool it is. A tool can be of several kinds, as a map viewer that also prioritizes sites. close match applicationCategory (`schema:applicationCategory`). | phrase has tool type |
 | is tool type of | `ICON:0013101` | has tool type | any → any | The reverse of has tool type. | phrase is tool type of |
-| produces | `ICON:0013102` | is produced by | tool → data resource (Data) | The tool creates or serves this data: the layers a map viewer publishes, the estimates a calculator outputs. The workbook's outDataset column. | phrase produces |
+| produces | `ICON:0013102` | is produced by | tool → data resource (Data) | The tool creates or serves this data: the layers a map viewer publishes, the estimates a calculator outputs. | phrase produces |
 | is produced by | `ICON:0013103` | produces | any → any | The reverse of produces. close match wasGeneratedBy (`prov:wasGeneratedBy`). | phrase is produced by |
 | has tool function | `ICON:0013104` | is tool function of | tool → any | Links a tool to something it does for its user. | phrase has tool function |
 | is tool function of | `ICON:0013105` | has tool function | any → any | The reverse of has tool function. | phrase is tool function of |

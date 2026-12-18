@@ -3,7 +3,7 @@
 The areas records are placed in: California counties, USDA ecoregion sections, the HUC8 subbasins and HUC10 watersheds of the USGS Watershed Boundary Dataset, and the State Assembly, State Senate, congressional, and county supervisorial districts that elected officials represent, with statewide scope, and the links that say a record operates, applies or lies in one of them.
 
 - Files: `icon-places.ttl` (Turtle) and `icon-places.owl` (RDF/XML), built from `src/places.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/places.owl`; this release `https://w3id.org/icon-ioc/releases/2026-11-21/places.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/places.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/places.owl`.
 - Its own terms are numbered ICON:0010000 to ICON:0010999.
 
 ## Existing ontologies used
@@ -34,7 +34,7 @@ The areas records are placed in: California counties, USDA ecoregion sections, t
 | ecoregion | `ENVO:01000276` (reused) |  | Reused from ENVO. The values are the USDA Forest Service ECOMAP ecological sections in California (#38). Source: A large unit of land or water containing a geographically distinct assemblage of species, natural communities, and environmental conditions. | vocab Ecoregion |
 | HUC8 subbasin | `ICON:0010001` | drainage basin (`ENVO:00000291`) | A drainage basin at the subbasin level (eight-digit hydrologic unit code) of the USGS Watershed Boundary Dataset. | vocab HUC8 |
 | HUC10 watershed | `ICON:0010002` | drainage basin (`ENVO:00000291`) | A drainage basin at the watershed level (ten-digit hydrologic unit code) of the USGS Watershed Boundary Dataset. Each lies within one HUC8 subbasin. | vocab HUC10 |
-| electoral district | `ICON:0010005` | administrative region (`ENVO:00000004`) | An area whose voters elect an official to a legislature or a county board: a California State Assembly, State Senate, congressional or county supervisorial district (#1432). close match AdministrativeArea (`schema:AdministrativeArea`). |  |
+| electoral district | `ICON:0010005` | administrative region (`ENVO:00000004`) | An area whose voters elect an official to a legislature or a county board: a California State Assembly, State Senate, congressional or county supervisorial district. close match AdministrativeArea (`schema:AdministrativeArea`). |  |
 | State Assembly district | `ICON:0010006` | electoral district | One of the 80 districts that each elect a member of the California State Assembly, as the Citizens Redistricting Commission drew them in 2021. | vocab AssemblyDistrict |
 | State Senate district | `ICON:0010007` | electoral district | One of the 40 districts that each elect a California State Senator, as the Citizens Redistricting Commission drew them in 2021. | vocab SenateDistrict |
 | congressional district | `ICON:0010008` | electoral district | One of California's 52 districts that each elect a member of the U.S. House of Representatives, as the map in force draws them: the 2021 Citizens Redistricting Commission map until January 3, 2027, then the Proposition 50 (AB 604) map. | vocab CongressionalDistrict |
@@ -45,13 +45,13 @@ The areas records are placed in: California counties, USDA ecoregion sections, t
 
 | Relation | ID | Reverse | From → to | Definition | Explorer |
 |---|---|---|---|---|---|
-| operates in | `ICON:0010100` | is place of work of | any → any | The record works in, covers or is about the area. A county cell of All in a workbook links the record to statewide instead. close match Spatial Coverage (`dcterms:spatial`); close match areaServed (`schema:areaServed`). | phrase operates in |
+| operates in | `ICON:0010100` | is place of work of | any → any | The record works in, covers or is about the area. close match Spatial Coverage (`dcterms:spatial`); close match areaServed (`schema:areaServed`). | phrase operates in |
 | is place of work of | `ICON:0010101` | operates in | any → any | The reverse of operates in. | phrase is place of work of |
 | applies in | `ICON:0010102` | is jurisdiction of | any → any | A guideline, mandate or plan has force or scope in the area. close match has jurisdiction in (`GEO:000000336`). | phrase applies in |
 | is jurisdiction of | `ICON:0010103` | applies in | any → any | The reverse of applies in. | phrase is jurisdiction of |
 | located in area | `ICON:0010104` | is location of | any → any | A place, objective or action lies in the area. A kind of operates in, and a kind of the Relation Ontology's located in. Kind of: operates in, located in (`RO:0001025`). | phrase located in |
 | is location of | `ICON:0010105` | located in area | any → any | The reverse of located in area. | phrase is location of |
-| covers | `ICON:0010106` | is covered by | any → any | The record's area takes in the area. Listed with the place links since the explorer's phrase table began (#35); no link uses it at present. | phrase covers |
+| covers | `ICON:0010106` | is covered by | any → any | The record's area takes in the area. | phrase covers |
 | is covered by | `ICON:0010107` | covers | any → any | The reverse of covers. | phrase is covered by |
 | in ecoregion | `ICON:0010108` | is ecoregion of | any → ecoregion (`ENVO:01000276`) | The record works in, covers or lies in the ecoregion section. close match Spatial Coverage (`dcterms:spatial`). | phrase in ecoregion |
 | is ecoregion of | `ICON:0010109` | in ecoregion | any → any | The reverse of in ecoregion. | phrase is ecoregion of |
@@ -64,4 +64,4 @@ The areas records are placed in: California counties, USDA ecoregion sections, t
 
 | Value | ID | Kind | Definition | Explorer |
 |---|---|---|---|---|
-| statewide | `ICON:0010004` | geographic scope | The whole of California. A record that operates, applies or lies statewide is linked to this value rather than to every county, ecoregion, subbasin and watershed (#281). | term Statewide |
+| statewide | `ICON:0010004` | geographic scope | The whole of California. A record that operates, applies or lies statewide is linked to this value rather than to every county, ecoregion, subbasin and watershed. | term Statewide |

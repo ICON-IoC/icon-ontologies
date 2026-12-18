@@ -9,7 +9,8 @@
 
 icon:0013000 a owl:Class ;
     rdfs:label "tool"@en ;
-    IAO:0000115 "Software people use to plan, assess or track conservation work: a decision-support tool, a map viewer, a dashboard, a calculator or model, a software package or an identification key. A site whose main job is holding and serving data is a data repository, not a tool; a tool that works with such data links to it. Read from the master PPOD workbook's Tools sheet."@en ;
+    IAO:0000115 "Software people use to plan, assess or track conservation work: a decision-support tool, a map viewer, a dashboard, a calculator or model, a software package, an identification key or a data management tool. A site whose main job is holding and serving data is a data repository, not a tool; a tool that works with such data links to it."@en ;
+    rdfs:comment "Read from the master PPOD workbook's Tools sheet."@en ;
     rdfs:isDefinedBy iconbase:tools.owl ;
     rdfs:subClassOf IAO:0000010,
         icon:0000013 ;

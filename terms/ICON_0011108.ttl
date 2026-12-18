@@ -8,7 +8,8 @@
 
 icon:0011108 a owl:ObjectProperty ;
     rdfs:label "has broader habitat type"@en ;
-    IAO:0000115 "Links a habitat or vegetation type to a broader one that contains it: an MCV alliance to its USNVC group, a group to its macrogroup, a CMECS unit to the unit above it, a GET functional group to its biome and a biome to its realm, and an alliance or CMECS unit to the one CWHR habitat type it falls in. A record that has the narrower type has the broader one too (#1409, #1410, #1411)."@en ;
+    IAO:0000115 "Links a habitat or vegetation type to a broader one that contains it: an MCV alliance to its USNVC group, a group to its macrogroup, a CMECS unit to the unit above it, a GET functional group to its biome and a biome to its realm, and an alliance or CMECS unit to the one CWHR habitat type it falls in. A record that has the narrower type has the broader one too."@en ;
+    rdfs:comment "GitHub issues: #1409, #1410, #1411."@en ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( icon:0011001 icon:0011004 icon:0011005 icon:0011006 ) ] ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;

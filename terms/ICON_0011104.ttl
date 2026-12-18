@@ -6,7 +6,8 @@
 
 icon:0011104 a owl:ObjectProperty ;
     rdfs:label "has invasive rating"@en ;
-    IAO:0000115 "The taxon is invasive in California, or at risk of becoming so, with this Cal-IPC rating (#410) or CDFW listing (#435)."@en ;
+    IAO:0000115 "The taxon is invasive in California, or at risk of becoming so, with this Cal-IPC rating or CDFW listing."@en ;
+    rdfs:comment "GitHub issues: #410, #435."@en ;
     rdfs:domain icon:0011000 ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
     rdfs:range icon:0011002 ;

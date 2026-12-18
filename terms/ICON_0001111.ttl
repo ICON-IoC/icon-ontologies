@@ -14,9 +14,10 @@
 icon:0001111 a owl:FunctionalProperty,
         owl:ObjectProperty ;
     rdfs:label "located in ecoregion"@en ;
-    IAO:0000115 "The ecoregion section that holds the organization's headquarters, main office or seat. An organization is located in at most one ecoregion section, and may work in many (#949)."@en ;
+    IAO:0000115 "The ecoregion section that holds the organization's headquarters, main office or seat. An organization is located in at most one ecoregion section, and may work in many."@en ;
     oboInOwl:hasDbXref "Wikidata:P159" ;
-    rdfs:comment "Every local government is located in one ecoregion section, the one its headquarters point lies in. Located in ecoregion is a kind of in ecoregion, so a question about the local governments in an ecoregion finds it."@en ;
+    rdfs:comment "Every local government is located in one ecoregion section, the one its headquarters point lies in. Located in ecoregion is a kind of in ecoregion, so a question about the local governments in an ecoregion finds it."@en,
+        "GitHub issues: #949."@en ;
     rdfs:domain OBI:0000245 ;
     rdfs:isDefinedBy iconbase:organizations.owl ;
     rdfs:range ENVO:01000276 ;

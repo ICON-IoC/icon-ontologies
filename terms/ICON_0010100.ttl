@@ -11,8 +11,9 @@
 
 icon:0010100 a owl:ObjectProperty ;
     rdfs:label "operates in"@en ;
-    IAO:0000115 "The record works in, covers or is about the area. A county cell of All in a workbook links the record to statewide instead."@en ;
-    rdfs:comment "The chains are two of the explorer's rules. Place roll-up: working on a place located in an area means operating in that area. Place containment: operating in an area means operating in every area that contains it."@en ;
+    IAO:0000115 "The record works in, covers or is about the area."@en ;
+    rdfs:comment "A county cell of All in a workbook links the record to statewide instead."@en,
+        "The chains are two of the explorer's rules. Place roll-up: working on a place located in an area means operating in that area. Place containment: operating in an area means operating in every area that contains it."@en ;
     rdfs:isDefinedBy iconbase:places.owl ;
     owl:inverseOf icon:0010101 ;
     owl:propertyChainAxiom ( icon:0010100 RO:0001025 ),

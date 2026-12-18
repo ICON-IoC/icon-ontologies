@@ -9,7 +9,9 @@
 
 icon:0014104 a owl:ObjectProperty ;
     rdfs:label "has outcome"@en ;
-    IAO:0000115 "A project, program or place delivers the outcome, expected or measured (#959). The explorer shows a record's outcomes in its panel rather than as links."@en ;
+    IAO:0000115 "A project, program or place delivers the outcome, expected or measured."@en ;
+    rdfs:comment "GitHub issues: #959."@en,
+        "The explorer shows a record's outcomes in its panel rather than as links."@en ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( icon:0003000 icon:0004000 icon:0005000 ) ] ;
     rdfs:isDefinedBy iconbase:outcomes.owl ;

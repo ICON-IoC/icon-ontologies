@@ -3,7 +3,7 @@
 Data resources at three levels (dataset, database, data repository): who creates, publishes, hosts, funds and uses them, what they cover in time, space and subject, and how they derive from and hold one another.
 
 - Files: `icon-data.ttl` (Turtle) and `icon-data.owl` (RDF/XML), built from `src/data.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/data.owl`; this release `https://w3id.org/icon-ioc/releases/2026-11-21/data.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/data.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/data.owl`.
 - Its own terms are numbered ICON:0008000 to ICON:0008999.
 
 ## Existing ontologies used
@@ -34,12 +34,12 @@ Data resources at three levels (dataset, database, data repository): who creates
 
 | Term | ID | Is a | Definition | Explorer |
 |---|---|---|---|---|
-| data resource | `ICON:0008000` | information resource (Core) | Data at any of three levels: a dataset, a database or a data repository. Replaced the PPOD Dataset class. close match Catalogued resource (`dcat:Resource`); close match CreativeWork (`schema:CreativeWork`). | class Data; vocab DataLevel |
+| data resource | `ICON:0008000` | information resource (Core) | Data at any of three levels: a dataset, a database or a data repository. close match Catalogued resource (`dcat:Resource`); close match CreativeWork (`schema:CreativeWork`). | class Data; vocab DataLevel |
 | dataset | `ICON:0008001` | data resource, data collection (`IAO:0001000`) | One collection of data published as a unit by its creator, such as a map layer, a table or a time series. Example: Cropland Data Layer. close match Dataset (`dcat:Dataset`); close match Dataset (`schema:Dataset`). | term Dataset |
 | database | `ICON:0008002` | data resource, data collection (`IAO:0001000`) | A maintained collection of related datasets kept together under one design, usually by one organization and usually queryable. Its datasets are part of it. Example: California Natural Diversity Database. close match Dataset (`dcat:Dataset`); close match Dataset (`schema:Dataset`). | term Database |
 | data repository | `ICON:0008003` | data resource | A platform that holds and publishes datasets and databases, often from many creators. Example: CDFW BIOS. close match Catalog (`dcat:Catalog`); close match DataCatalog (`schema:DataCatalog`). | term Data repository |
 | data type | `ICON:0008080` | information content entity (`IAO:0000030`) | The kind of data, or the form it comes in. One list holds both, so a Data record and a tool's input or output are described in the same terms and a dataset can be matched to the tools that take it: Land cover or vegetation map and Raster describe both the Cropland Data Layer and an input InVEST takes. close match Type (`dcterms:type`). | vocab DataType |
-| data format | `ICON:0008010` | data type | The form data comes in, from the Terms sheet's dataset types; formats are data types, listed with the kinds of data (#304). DCAT records format on each downloadable distribution; the graph keeps it on the data until a resource has more than one form worth recording. |  |
+| data format | `ICON:0008010` | data type | The form data comes in; formats are data types, listed with the kinds of data. DCAT records format on each downloadable distribution; the graph keeps it on the data until a resource has more than one form worth recording. |  |
 | data access level | `ICON:0008020` | information content entity (`IAO:0000030`) | Who can get the data. The Dataset Dictionary's Availability. Each value maps to the EU access-right list and to the DCAT-US access levels data.gov uses. |  |
 | temporal resolution value | `ICON:0008030` | information content entity (`IAO:0000030`) | How far apart in time the data's values are. Each value carries, as a cross-reference, the ISO 8601 duration that dcat:temporalResolution takes on export. |  |
 | social unit | `ICON:0008040` | information content entity (`IAO:0000030`) | A unit of people or property that social data is recorded for. The analysis unit of DDI Discovery. |  |
@@ -48,7 +48,7 @@ Data resources at three levels (dataset, database, data repository): who creates
 
 | Relation | ID | Reverse | From → to | Definition | Explorer |
 |---|---|---|---|---|---|
-| has data level | `ICON:0008100` | is data level of | data resource → any | Links a data resource to the level class it belongs to: dataset, database or data repository. The explorer's way of stating its class, so it can filter and colour by level. | phrase has data level |
+| has data level | `ICON:0008100` | is data level of | data resource → any | Links a data resource to the level class it belongs to: dataset, database or data repository. | phrase has data level |
 | is data level of | `ICON:0008101` | has data level | any → any | The reverse of has data level. | phrase is data level of |
 | has data type | `ICON:0008102` | is data type of | data resource → data type | A kind of data the record is, or the form it comes in, from the Data type list. close match Type (`dcterms:type`); close match Format (`dcterms:format`). | phrase has data type |
 | is data type of | `ICON:0008103` | has data type | any → any | The reverse of has data type. | phrase is data type of |

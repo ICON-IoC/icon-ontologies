@@ -243,6 +243,12 @@ icon:0014038 a owl:NamedIndividual,
     IAO:0000115 "Acres where a habitat was established where it did not exist before, such as a wetland built on upland. Habitat restored is where it once was."@en ;
     rdfs:isDefinedBy iconbase:outcomes.owl .
 
+icon:0014039 a owl:NamedIndividual,
+        icon:0014000 ;
+    rdfs:label "project area"@en ;
+    IAO:0000115 "Acres a project covers, plans for or studies, noted without counting as habitat restored, enhanced or created: the area of a restoration plan, a feasibility study or a design, or of work other than habitat enhancement."@en ;
+    rdfs:isDefinedBy iconbase:outcomes.owl .
+
 BFO:0000001 a owl:Class ;
     rdfs:label "entity"@en .
 
@@ -331,7 +337,9 @@ icon:0014103 a owl:ObjectProperty ;
 
 icon:0014104 a owl:ObjectProperty ;
     rdfs:label "has outcome"@en ;
-    IAO:0000115 "A project, program or place delivers the outcome, expected or measured (#959). The explorer shows a record's outcomes in its panel rather than as links."@en ;
+    IAO:0000115 "A project, program or place delivers the outcome, expected or measured."@en ;
+    rdfs:comment "GitHub issues: #959."@en,
+        "The explorer shows a record's outcomes in its panel rather than as links."@en ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( icon:0003000 icon:0004000 icon:0005000 ) ] ;
     rdfs:isDefinedBy iconbase:outcomes.owl ;
@@ -351,7 +359,9 @@ icon:0014105 a owl:ObjectProperty ;
 
 icon:0014106 a owl:ObjectProperty ;
     rdfs:label "has target"@en ;
-    IAO:0000115 "An objective, action, plan, program or guideline or mandate sets the target (#959). The explorer shows a record's targets, with progress toward them, in its panel rather than as links."@en ;
+    IAO:0000115 "An objective, action, plan, program or guideline or mandate sets the target."@en ;
+    rdfs:comment "GitHub issues: #959."@en,
+        "The explorer shows a record's targets, with progress toward them, in its panel rather than as links."@en ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( icon:0004000 icon:0006000 icon:0007001 icon:0007002 icon:0007003 ) ] ;
     rdfs:isDefinedBy iconbase:outcomes.owl ;
@@ -470,7 +480,7 @@ icon:0003000 a owl:Class ;
 
 icon:0005000 a owl:Class ;
     rdfs:label "infrastructure"@en ;
-    IAO:0000115 "A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure in the PPOD model whether built or natural."@en ;
+    IAO:0000115 "A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure whether built or natural."@en ;
     rdfs:isDefinedBy iconbase:infrastructure.owl ;
     rdfs:subClassOf icon:0000012 .
 
@@ -550,6 +560,6 @@ iconbase:outcomes.owl a owl:Ontology ;
         iconbase:plans.owl,
         iconbase:programs.owl,
         iconbase:projects.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-11-21/outcomes.owl> ;
-    owl:versionInfo "2026-11-21" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/outcomes.owl> ;
+    owl:versionInfo "2026-12-18" .
 

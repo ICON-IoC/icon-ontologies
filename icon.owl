@@ -6,7 +6,7 @@
 >
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/icon.owl">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-11-21/icon.owl"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/icon.owl"/>
     <dcterms:title xml:lang="en">ICON ontologies</dcterms:title>
     <dcterms:description xml:lang="en">The Internet of Conservation ontologies: one module per kind of record in the conservation knowledge graph, each usable on its own.</dcterms:description>
     <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>

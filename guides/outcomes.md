@@ -3,7 +3,7 @@
 What conservation work is measured by: indicators with their units, the targets that objectives, plans, programs and guidelines or mandates set on them, and the outcomes projects and places deliver, linked by the results chain (contributes to) so progress toward a target can be added up.
 
 - Files: `icon-outcomes.ttl` (Turtle) and `icon-outcomes.owl` (RDF/XML), built from `src/outcomes.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/outcomes.owl`; this release `https://w3id.org/icon-ioc/releases/2026-11-21/outcomes.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/outcomes.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/outcomes.owl`.
 - Its own terms are numbered ICON:0014000 to ICON:0014999.
 
 ## Existing ontologies used
@@ -41,9 +41,9 @@ What conservation work is measured by: indicators with their units, the targets 
 | measures | `ICON:0014101` | is measured by | any → any | The reverse of is measured by. | phrase measures |
 | contributes to | `ICON:0014102` | is advanced by | conservation project (Projects), conservation program (Programs), infrastructure (Infrastructure) → conservation program (Programs), guideline or mandate (Guidelines and mandates), conservation plan (Plans), plan objective (Plans), plan action (Plans) | A project, program or place advances an objective, action, plan, program or guideline or mandate, so its outcomes count toward that record's targets. | phrase contributes to |
 | is advanced by | `ICON:0014103` | contributes to | any → any | The reverse of contributes to. | phrase is advanced by |
-| has outcome | `ICON:0014104` | is outcome of | conservation project (Projects), conservation program (Programs), infrastructure (Infrastructure) → outcome | A project, program or place delivers the outcome, expected or measured (#959). The explorer shows a record's outcomes in its panel rather than as links. close match has specified output (`OBI:0000299`). |  |
+| has outcome | `ICON:0014104` | is outcome of | conservation project (Projects), conservation program (Programs), infrastructure (Infrastructure) → outcome | A project, program or place delivers the outcome, expected or measured. close match has specified output (`OBI:0000299`). |  |
 | is outcome of | `ICON:0014105` | has outcome | any → any | The reverse of has outcome. |  |
-| has target | `ICON:0014106` | is target of | conservation program (Programs), guideline or mandate (Guidelines and mandates), conservation plan (Plans), plan objective (Plans), plan action (Plans) → target | An objective, action, plan, program or guideline or mandate sets the target (#959). The explorer shows a record's targets, with progress toward them, in its panel rather than as links. |  |
+| has target | `ICON:0014106` | is target of | conservation program (Programs), guideline or mandate (Guidelines and mandates), conservation plan (Plans), plan objective (Plans), plan action (Plans) → target | An objective, action, plan, program or guideline or mandate sets the target. |  |
 | is target of | `ICON:0014107` | has target | any → any | The reverse of has target. |  |
 
 ## Attributes
@@ -93,3 +93,4 @@ What conservation work is measured by: indicators with their units, the targets 
 | land conserved | `ICON:0014036` | indicator | Acres of land durably protected and managed for biodiversity, as California counts its 30x30 Conservation Areas on land. Narrower than area conserved, which takes in water and any protection by fee or easement. | term Land conserved |
 | coastal waters conserved | `ICON:0014037` | indicator | Acres of coastal waters durably protected and managed for biodiversity, as California counts its 30x30 Conservation Areas in its coastal state waters. | term Coastal waters conserved |
 | habitat created | `ICON:0014038` | indicator | Acres where a habitat was established where it did not exist before, such as a wetland built on upland. Habitat restored is where it once was. | term Habitat created |
+| project area | `ICON:0014039` | indicator | Acres a project covers, plans for or studies, noted without counting as habitat restored, enhanced or created: the area of a restoration plan, a feasibility study or a design, or of work other than habitat enhancement. | term Project area |

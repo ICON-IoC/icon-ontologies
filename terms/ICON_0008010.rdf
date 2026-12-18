@@ -6,8 +6,10 @@
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
 >
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0008010">
-    <obo:IAO_0000115 xml:lang="en">The form data comes in, from the Terms sheet's dataset types; formats are data types, listed with the kinds of data (#304). DCAT records format on each downloadable distribution; the graph keeps it on the data until a resource has more than one form worth recording.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">The form data comes in; formats are data types, listed with the kinds of data. DCAT records format on each downloadable distribution; the graph keeps it on the data until a resource has more than one form worth recording.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #304.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Values come from the PPOD Terms sheet's dataset types.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/data.owl"/>
     <rdfs:label xml:lang="en">data format</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0008080"/>

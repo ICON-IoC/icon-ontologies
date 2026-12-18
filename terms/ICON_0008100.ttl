@@ -6,7 +6,8 @@
 
 icon:0008100 a owl:ObjectProperty ;
     rdfs:label "has data level"@en ;
-    IAO:0000115 "Links a data resource to the level class it belongs to: dataset, database or data repository. The explorer's way of stating its class, so it can filter and colour by level."@en ;
+    IAO:0000115 "Links a data resource to the level class it belongs to: dataset, database or data repository."@en ;
+    rdfs:comment "The explorer's way of stating its class, so it can filter and colour by level."@en ;
     rdfs:domain icon:0008000 ;
     rdfs:isDefinedBy iconbase:data.owl ;
     owl:inverseOf icon:0008101 .

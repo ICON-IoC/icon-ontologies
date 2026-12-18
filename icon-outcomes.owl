@@ -393,7 +393,7 @@
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0000011"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0005000">
-    <obo:IAO_0000115 xml:lang="en">A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure in the PPOD model whether built or natural.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure whether built or natural.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
     <rdfs:label xml:lang="en">infrastructure</rdfs:label>
@@ -684,6 +684,13 @@
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/outcomes.owl"/>
     <rdfs:label xml:lang="en">habitat created</rdfs:label>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0014039">
+    <obo:IAO_0000115 xml:lang="en">Acres a project covers, plans for or studies, noted without counting as habitat restored, enhanced or created: the area of a restoration plan, a feasibility study or a design, or of work other than habitat enhancement.</obo:IAO_0000115>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/icon-ioc/ICON_0014000"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/outcomes.owl"/>
+    <rdfs:label xml:lang="en">project area</rdfs:label>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0014100">
     <obo:IAO_0000115 xml:lang="en">A record sets a target on the indicator, or reports an outcome on it.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -722,8 +729,10 @@
     <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0014102"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0014104">
-    <obo:IAO_0000115 xml:lang="en">A project, program or place delivers the outcome, expected or measured (#959). The explorer shows a record's outcomes in its panel rather than as links.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A project, program or place delivers the outcome, expected or measured.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #959.</rdfs:comment>
+    <rdfs:comment xml:lang="en">The explorer shows a record's outcomes in its panel rather than as links.</rdfs:comment>
     <rdfs:domain rdf:nodeID="cb125a3c692ae01541e8395164d364314eea33fb9318817b9fa72be5612ebc6eabb"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/outcomes.owl"/>
     <rdfs:label xml:lang="en">has outcome</rdfs:label>
@@ -742,8 +751,10 @@
     <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0014104"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0014106">
-    <obo:IAO_0000115 xml:lang="en">An objective, action, plan, program or guideline or mandate sets the target (#959). The explorer shows a record's targets, with progress toward them, in its panel rather than as links.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">An objective, action, plan, program or guideline or mandate sets the target.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #959.</rdfs:comment>
+    <rdfs:comment xml:lang="en">The explorer shows a record's targets, with progress toward them, in its panel rather than as links.</rdfs:comment>
     <rdfs:domain rdf:nodeID="cb20de346ff7e18dc32c1f07c241f5ce5e16e778a8a758e23ffeeea658a633b9b0d"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/outcomes.owl"/>
     <rdfs:label xml:lang="en">has target</rdfs:label>
@@ -846,7 +857,7 @@
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/plans.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/programs.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/projects.owl"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-11-21/outcomes.owl"/>
-    <owl:versionInfo>2026-11-21</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/outcomes.owl"/>
+    <owl:versionInfo>2026-12-18</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

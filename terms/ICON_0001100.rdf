@@ -6,8 +6,9 @@
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
 >
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0001100">
-    <obo:IAO_0000115 xml:lang="en">Links an organization to one of the organization type classes it belongs to. The explorer's way of stating the organization's class.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Links an organization to one of the organization type classes it belongs to.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">The explorer's way of stating the organization's class.</rdfs:comment>
     <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/OBI_0000245"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/organizations.owl"/>
     <rdfs:label xml:lang="en">has org type</rdfs:label>

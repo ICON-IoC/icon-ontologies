@@ -381,23 +381,26 @@
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ENVO_01000739"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0011002">
-    <obo:IAO_0000115 xml:lang="en">How invasive a non-native species is in California: for plants, the California Invasive Plant Council (Cal-IPC) rating in its Inventory, High, Moderate, Limited, or Watch for a plant at high risk of becoming invasive (#410); for animals, listing by the California Department of Fish and Wildlife (CDFW), which does not rate them (#435).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">How invasive a non-native species is in California: for plants, the California Invasive Plant Council (Cal-IPC) rating in its Inventory, High, Moderate, Limited, or Watch for a plant at high risk of becoming invasive; for animals, listing by the California Department of Fish and Wildlife (CDFW), which does not rate them.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #410, #435.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:label xml:lang="en">invasive rating</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0011003">
-    <obo:IAO_0000115 xml:lang="en">The California Native Plant Society's rank of how rare a plant, bryophyte, or lichen is in California, from 1A (presumed extirpated or extinct) to 4 (a watch list of limited distribution), assigned with CDFW's California Natural Diversity Database and printed in its Special Vascular Plants, Bryophytes, and Lichens List. The decimal threat rank that follows it (.1 seriously, .2 moderately, .3 not very threatened) is kept as the link's source note (#1210).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">The California Native Plant Society's rank of how rare a plant, bryophyte, or lichen is in California, from 1A (presumed extirpated or extinct) to 4 (a watch list of limited distribution), assigned with CDFW's California Natural Diversity Database and printed in its Special Vascular Plants, Bryophytes, and Lichens List. The decimal threat rank that follows it (.1 seriously, .2 moderately, .3 not very threatened) is kept as the link's source note.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #1210.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:label xml:lang="en">California Rare Plant Rank</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0011004">
-    <obo:IAO_0000115 xml:lang="en">A unit of vegetation: an alliance of the Manual of California Vegetation, as CDFW's California Natural Communities List names it (such as Valley oak woodland and forest, or Fremont's goldfields - Downingia vernal pools), or a group, macrogroup or division of the US National Vegetation Classification above it (#1409).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A unit of vegetation: an alliance of the Manual of California Vegetation, as CDFW's California Natural Communities List names it (such as Valley oak woodland and forest, or Fremont's goldfields - Downingia vernal pools), or a group, macrogroup or division of the US National Vegetation Classification above it.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:comment xml:lang="en">Finer than a CWHR habitat type. An alliance has its USNVC group as a broader habitat type, and the CWHR type CNPS places it in when there is one; where CNPS names several, it is related to each.</rdfs:comment>
+    <rdfs:comment xml:lang="en">GitHub issues: #1409.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:label xml:lang="en">vegetation type</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ENVO_01000739"/>
@@ -410,9 +413,10 @@
     <iconbase:ICON_0000002 rdf:resource="https://w3id.org/icon-ioc/ICON_0011215"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0011005">
-    <obo:IAO_0000115 xml:lang="en">A unit of the Coastal and Marine Ecological Classification Standard (CMECS, FGDC-STD-018-2012): a system, subsystem or tidal zone of its Aquatic Setting (such as Estuarine Coastal Intertidal Tidal Zone), or a biotic setting, class, subclass or group of its Biotic Component (such as Seagrass Bed), identified by its CMECS ID (#1410).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A unit of the Coastal and Marine Ecological Classification Standard (CMECS, FGDC-STD-018-2012): a system, subsystem or tidal zone of its Aquatic Setting (such as Estuarine Coastal Intertidal Tidal Zone), or a biotic setting, class, subclass or group of its Biotic Component (such as Seagrass Bed), identified by its CMECS ID.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:comment xml:lang="en">Finer than CWHR for estuaries, shores and the ocean. A unit has the unit above it as a broader habitat type; units are crosswalked to CWHR by hand in reference/cmecs-cwhr.csv, as broader where one CWHR type matches and related where several do.</rdfs:comment>
+    <rdfs:comment xml:lang="en">GitHub issues: #1410.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:label xml:lang="en">coastal and marine habitat type</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ENVO_01000739"/>
@@ -422,8 +426,9 @@
     <iconbase:ICON_0000002 rdf:resource="https://w3id.org/icon-ioc/ICON_0011222"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0011006">
-    <obo:IAO_0000115 xml:lang="en">A unit of the IUCN Global Ecosystem Typology 2.0 (Keith et al. 2022), the global classification of ecosystems by how they function: one of its 11 realms (such as Terrestrial), 25 biomes (such as Savannas and grasslands biome) or 110 ecosystem functional groups (such as T4.4 Temperate woodlands), identified by its GET code and IRI (#1411).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A unit of the IUCN Global Ecosystem Typology 2.0 (Keith et al. 2022), the global classification of ecosystems by how they function: one of its 11 realms (such as Terrestrial), 25 biomes (such as Savannas and grasslands biome) or 110 ecosystem functional groups (such as T4.4 Temperate woodlands), identified by its GET code and IRI.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #1411.</rdfs:comment>
     <rdfs:comment xml:lang="en">Records are not tagged with GET. Every CWHR, MCV and CMECS term has the GET units it falls in as IUCN ecosystem groups, so a record's habitat types lead to them. Within GET, a functional group has its biome, and a biome its realm, as broader habitat types.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:label xml:lang="en">IUCN ecosystem type</rdfs:label>
@@ -463,9 +468,10 @@
     <rdfs:label xml:lang="en">watch invasive rating</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0011014">
-    <obo:IAO_0000115 xml:lang="en">CDFW: an animal on the Invasive Species Program's list California's Invaders, as invasive in California or a threat to the state; CDFW does not rate how invasive it is (#435).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">CDFW: an animal on the Invasive Species Program's list California's Invaders, as invasive in California or a threat to the state; CDFW does not rate how invasive it is.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="https://w3id.org/icon-ioc/ICON_0011002"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #435.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:label xml:lang="en">CDFW listed invasive rating</rdfs:label>
   </rdf:Description>
@@ -530,8 +536,9 @@
     <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0011100"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0011102">
-    <obo:IAO_0000115 xml:lang="en">A CWHR habitat type (#169), vegetation type (#1409) or coastal and marine habitat type (#1410) the record covers, works in or affects.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A CWHR habitat type, vegetation type or coastal and marine habitat type the record covers, works in or affects.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #169, #1409, #1410.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:label xml:lang="en">has habitat type</rdfs:label>
     <rdfs:range rdf:nodeID="cb20e42825a2aa72ce4fd005c690d589be37f5ada32729aef5c28dbd633cffce59a"/>
@@ -548,8 +555,9 @@
     <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0011102"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0011104">
-    <obo:IAO_0000115 xml:lang="en">The taxon is invasive in California, or at risk of becoming so, with this Cal-IPC rating (#410) or CDFW listing (#435).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">The taxon is invasive in California, or at risk of becoming so, with this Cal-IPC rating or CDFW listing.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #410, #435.</rdfs:comment>
     <rdfs:domain rdf:resource="https://w3id.org/icon-ioc/ICON_0011000"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:label xml:lang="en">has invasive rating</rdfs:label>
@@ -566,8 +574,9 @@
     <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0011104"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0011106">
-    <obo:IAO_0000115 xml:lang="en">The plant, bryophyte, or lichen has this California Rare Plant Rank in CDFW's Special Vascular Plants, Bryophytes, and Lichens List (#1210).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">The plant, bryophyte, or lichen has this California Rare Plant Rank in CDFW's Special Vascular Plants, Bryophytes, and Lichens List.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #1210.</rdfs:comment>
     <rdfs:domain rdf:resource="https://w3id.org/icon-ioc/ICON_0011000"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:label xml:lang="en">has rare plant rank</rdfs:label>
@@ -584,8 +593,9 @@
     <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0011106"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0011108">
-    <obo:IAO_0000115 xml:lang="en">Links a habitat or vegetation type to a broader one that contains it: an MCV alliance to its USNVC group, a group to its macrogroup, a CMECS unit to the unit above it, a GET functional group to its biome and a biome to its realm, and an alliance or CMECS unit to the one CWHR habitat type it falls in. A record that has the narrower type has the broader one too (#1409, #1410, #1411).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Links a habitat or vegetation type to a broader one that contains it: an MCV alliance to its USNVC group, a group to its macrogroup, a CMECS unit to the unit above it, a GET functional group to its biome and a biome to its realm, and an alliance or CMECS unit to the one CWHR habitat type it falls in. A record that has the narrower type has the broader one too.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #1409, #1410, #1411.</rdfs:comment>
     <rdfs:domain rdf:nodeID="cb135ada270e98d863f9bcd09b4fb4e195f14378b988de93191d0dc70197c8fdd57"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:label xml:lang="en">has broader habitat type</rdfs:label>
@@ -604,9 +614,10 @@
     <skos:exactMatch rdf:resource="http://www.w3.org/2004/02/skos/core#narrower"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0011110">
-    <obo:IAO_0000115 xml:lang="en">Links an MCV alliance or CMECS unit to each CWHR habitat type it may fall in, when there is more than one: a stand of it falls within one of them, but not always the same one. Nothing passes along it (#1409, #1410).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Links an MCV alliance or CMECS unit to each CWHR habitat type it may fall in, when there is more than one: a stand of it falls within one of them, but not always the same one. Nothing passes along it.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #1409, #1410.</rdfs:comment>
     <rdfs:domain rdf:nodeID="cb18882873f60596ae78f3a764d02afca8845a4add47d495a997358f766fec6267a"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:label xml:lang="en">is related to habitat type</rdfs:label>
@@ -614,8 +625,10 @@
     <skos:exactMatch rdf:resource="http://www.w3.org/2004/02/skos/core#related"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0011111">
-    <obo:IAO_0000115 xml:lang="en">Links a CWHR, MCV or CMECS habitat type to the IUCN GET ecosystem functional groups it falls in, or to the biome or realm when it spans several of their groups. Mapped by hand in reference/get-crosswalk.csv at the broadest unit where the match holds and stated on every unit below it. Nothing passes along it: records are not tagged with GET (#1411).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Links a CWHR, MCV or CMECS habitat type to the IUCN GET ecosystem functional groups it falls in, or to the biome or realm when it spans several of their groups. Mapped by hand at the broadest unit where the match holds and stated on every unit below it. Nothing passes along it: records are not tagged with GET.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #1411.</rdfs:comment>
+    <rdfs:comment xml:lang="en">The crosswalk is kept in reference/get-crosswalk.csv.</rdfs:comment>
     <rdfs:domain rdf:nodeID="cb17b1636320d2360f6c2a1875387b6f9dbb2575198bda0d4d9eaa15cdfc5e97c1d"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:label xml:lang="en">has IUCN ecosystem group</rdfs:label>
@@ -794,7 +807,7 @@
     <dcterms:title xml:lang="en">ICON Taxa and habitats ontology</dcterms:title>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:comment xml:lang="en">Existing ontologies used. Reused: Darwin Core, SKOS. Built on: Environment Ontology, Information Artifact Ontology, Population and Community Ontology, SKOS. Mapped to: Darwin Core, Dublin Core terms, SKOS.</rdfs:comment>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-11-21/biodiversity.owl"/>
-    <owl:versionInfo>2026-11-21</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/biodiversity.owl"/>
+    <owl:versionInfo>2026-12-18</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

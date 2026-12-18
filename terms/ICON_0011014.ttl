@@ -7,6 +7,7 @@
 icon:0011014 a owl:NamedIndividual,
         icon:0011002 ;
     rdfs:label "CDFW listed invasive rating"@en ;
-    IAO:0000115 "CDFW: an animal on the Invasive Species Program's list California's Invaders, as invasive in California or a threat to the state; CDFW does not rate how invasive it is (#435)."@en ;
+    IAO:0000115 "CDFW: an animal on the Invasive Species Program's list California's Invaders, as invasive in California or a threat to the state; CDFW does not rate how invasive it is."@en ;
+    rdfs:comment "GitHub issues: #435."@en ;
     rdfs:isDefinedBy iconbase:biodiversity.owl .
 

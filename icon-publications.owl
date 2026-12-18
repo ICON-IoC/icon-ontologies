@@ -266,22 +266,23 @@ interpreted by or directly executed by a processing unit.</obo:IAO_0000115>
     <rdfs:label xml:lang="en">is involved with</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0005000">
-    <obo:IAO_0000115 xml:lang="en">A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure in the PPOD model whether built or natural.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure whether built or natural.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
     <rdfs:label xml:lang="en">infrastructure</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0000012"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0008000">
-    <obo:IAO_0000115 xml:lang="en">Data at any of three levels: a dataset, a database or a data repository. Replaced the PPOD Dataset class.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Data at any of three levels: a dataset, a database or a data repository.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/data.owl"/>
     <rdfs:label xml:lang="en">data resource</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0000013"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0009000">
-    <obo:IAO_0000115 xml:lang="en">A written work that reports research, monitoring or assessment: a peer-reviewed paper or a technical report. Shown in the explorer as Papers &amp; reports.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A written work that reports research, monitoring or assessment: a peer-reviewed paper or a technical report.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Shown in the explorer as Papers &amp; reports.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/publications.owl"/>
     <rdfs:label xml:lang="en">paper or report</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000310"/>
@@ -373,8 +374,9 @@ interpreted by or directly executed by a processing unit.</obo:IAO_0000115>
     <rdfs:label xml:lang="en">publication not public</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0009100">
-    <obo:IAO_0000115 xml:lang="en">Links a paper or report to the class it belongs to: peer-reviewed paper or technical report. The explorer's way of stating its class.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Links a paper or report to the class it belongs to: peer-reviewed paper or technical report.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">The explorer's way of stating its class.</rdfs:comment>
     <rdfs:domain rdf:resource="https://w3id.org/icon-ioc/ICON_0009000"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/publications.owl"/>
     <rdfs:label xml:lang="en">has publication type</rdfs:label>
@@ -455,8 +457,9 @@ interpreted by or directly executed by a processing unit.</obo:IAO_0000115>
     <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0009106"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0009108">
-    <obo:IAO_0000115 xml:lang="en">The work's analysis, or the tool, draws on this dataset, database or repository. For a tool, the workbook's inDataset column.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">The work's analysis, or the tool, draws on this dataset, database or repository.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">For a tool, the workbook's inDataset column.</rdfs:comment>
     <rdfs:domain rdf:nodeID="cb19abfac223d0580ecb191416a30a2ba2cfe178884fe16c1ea6ed3d6e34b10ade8"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/publications.owl"/>
     <rdfs:label xml:lang="en">uses data from</rdfs:label>
@@ -550,7 +553,7 @@ interpreted by or directly executed by a processing unit.</obo:IAO_0000115>
     <iconbase:ICON_0000001>Crossref: report-paper/report_number</iconbase:ICON_0000001>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0013000">
-    <obo:IAO_0000115 xml:lang="en">Software people use to plan, assess or track conservation work: a decision-support tool, a map viewer, a dashboard, a calculator or model, a software package or an identification key. A site whose main job is holding and serving data is a data repository, not a tool; a tool that works with such data links to it. Read from the master PPOD workbook's Tools sheet.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Software people use to plan, assess or track conservation work: a decision-support tool, a map viewer, a dashboard, a calculator or model, a software package, an identification key or a data management tool. A site whose main job is holding and serving data is a data repository, not a tool; a tool that works with such data links to it.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/tools.owl"/>
     <rdfs:label xml:lang="en">tool</rdfs:label>
@@ -575,7 +578,7 @@ interpreted by or directly executed by a processing unit.</obo:IAO_0000115>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/data.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/tools.owl"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-11-21/publications.owl"/>
-    <owl:versionInfo>2026-11-21</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/publications.owl"/>
+    <owl:versionInfo>2026-12-18</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

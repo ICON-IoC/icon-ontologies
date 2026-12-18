@@ -78,7 +78,8 @@ icon:0011013 a owl:NamedIndividual,
 icon:0011014 a owl:NamedIndividual,
         icon:0011002 ;
     rdfs:label "CDFW listed invasive rating"@en ;
-    IAO:0000115 "CDFW: an animal on the Invasive Species Program's list California's Invaders, as invasive in California or a threat to the state; CDFW does not rate how invasive it is (#435)."@en ;
+    IAO:0000115 "CDFW: an animal on the Invasive Species Program's list California's Invaders, as invasive in California or a threat to the state; CDFW does not rate how invasive it is."@en ;
+    rdfs:comment "GitHub issues: #435."@en ;
     rdfs:isDefinedBy iconbase:biodiversity.owl .
 
 icon:0011020 a owl:NamedIndividual,
@@ -120,7 +121,8 @@ icon:0011025 a owl:NamedIndividual,
 icon:0011110 a owl:ObjectProperty,
         owl:SymmetricProperty ;
     rdfs:label "is related to habitat type"@en ;
-    IAO:0000115 "Links an MCV alliance or CMECS unit to each CWHR habitat type it may fall in, when there is more than one: a stand of it falls within one of them, but not always the same one. Nothing passes along it (#1409, #1410)."@en ;
+    IAO:0000115 "Links an MCV alliance or CMECS unit to each CWHR habitat type it may fall in, when there is more than one: a stand of it falls within one of them, but not always the same one. Nothing passes along it."@en ;
+    rdfs:comment "GitHub issues: #1409, #1410."@en ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( icon:0011001 icon:0011004 icon:0011005 ) ] ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
@@ -219,7 +221,8 @@ icon:0011103 a owl:ObjectProperty ;
 
 icon:0011104 a owl:ObjectProperty ;
     rdfs:label "has invasive rating"@en ;
-    IAO:0000115 "The taxon is invasive in California, or at risk of becoming so, with this Cal-IPC rating (#410) or CDFW listing (#435)."@en ;
+    IAO:0000115 "The taxon is invasive in California, or at risk of becoming so, with this Cal-IPC rating or CDFW listing."@en ;
+    rdfs:comment "GitHub issues: #410, #435."@en ;
     rdfs:domain icon:0011000 ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
     rdfs:range icon:0011002 ;
@@ -235,7 +238,8 @@ icon:0011105 a owl:ObjectProperty ;
 
 icon:0011106 a owl:ObjectProperty ;
     rdfs:label "has rare plant rank"@en ;
-    IAO:0000115 "The plant, bryophyte, or lichen has this California Rare Plant Rank in CDFW's Special Vascular Plants, Bryophytes, and Lichens List (#1210)."@en ;
+    IAO:0000115 "The plant, bryophyte, or lichen has this California Rare Plant Rank in CDFW's Special Vascular Plants, Bryophytes, and Lichens List."@en ;
+    rdfs:comment "GitHub issues: #1210."@en ;
     rdfs:domain icon:0011000 ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
     rdfs:range icon:0011003 ;
@@ -262,7 +266,9 @@ icon:0011109 a owl:ObjectProperty ;
 
 icon:0011111 a owl:ObjectProperty ;
     rdfs:label "has IUCN ecosystem group"@en ;
-    IAO:0000115 "Links a CWHR, MCV or CMECS habitat type to the IUCN GET ecosystem functional groups it falls in, or to the biome or realm when it spans several of their groups. Mapped by hand in reference/get-crosswalk.csv at the broadest unit where the match holds and stated on every unit below it. Nothing passes along it: records are not tagged with GET (#1411)."@en ;
+    IAO:0000115 "Links a CWHR, MCV or CMECS habitat type to the IUCN GET ecosystem functional groups it falls in, or to the biome or realm when it spans several of their groups. Mapped by hand at the broadest unit where the match holds and stated on every unit below it. Nothing passes along it: records are not tagged with GET."@en ;
+    rdfs:comment "GitHub issues: #1411."@en,
+        "The crosswalk is kept in reference/get-crosswalk.csv."@en ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( icon:0011001 icon:0011004 icon:0011005 ) ] ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
@@ -434,7 +440,8 @@ skos:note a owl:AnnotationProperty ;
 
 icon:0011102 a owl:ObjectProperty ;
     rdfs:label "has habitat type"@en ;
-    IAO:0000115 "A CWHR habitat type (#169), vegetation type (#1409) or coastal and marine habitat type (#1410) the record covers, works in or affects."@en ;
+    IAO:0000115 "A CWHR habitat type, vegetation type or coastal and marine habitat type the record covers, works in or affects."@en ;
+    rdfs:comment "GitHub issues: #169, #1409, #1410."@en ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
     rdfs:range [ a owl:Class ;
             owl:unionOf ( icon:0011001 icon:0011004 icon:0011005 ) ] ;
@@ -444,7 +451,8 @@ icon:0011102 a owl:ObjectProperty ;
 
 icon:0011108 a owl:ObjectProperty ;
     rdfs:label "has broader habitat type"@en ;
-    IAO:0000115 "Links a habitat or vegetation type to a broader one that contains it: an MCV alliance to its USNVC group, a group to its macrogroup, a CMECS unit to the unit above it, a GET functional group to its biome and a biome to its realm, and an alliance or CMECS unit to the one CWHR habitat type it falls in. A record that has the narrower type has the broader one too (#1409, #1410, #1411)."@en ;
+    IAO:0000115 "Links a habitat or vegetation type to a broader one that contains it: an MCV alliance to its USNVC group, a group to its macrogroup, a CMECS unit to the unit above it, a GET functional group to its biome and a biome to its realm, and an alliance or CMECS unit to the one CWHR habitat type it falls in. A record that has the narrower type has the broader one too."@en ;
+    rdfs:comment "GitHub issues: #1409, #1410, #1411."@en ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( icon:0011001 icon:0011004 icon:0011005 icon:0011006 ) ] ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
@@ -465,20 +473,23 @@ ENVO:01000739 a owl:Class ;
 
 icon:0011002 a owl:Class ;
     rdfs:label "invasive rating"@en ;
-    IAO:0000115 "How invasive a non-native species is in California: for plants, the California Invasive Plant Council (Cal-IPC) rating in its Inventory, High, Moderate, Limited, or Watch for a plant at high risk of becoming invasive (#410); for animals, listing by the California Department of Fish and Wildlife (CDFW), which does not rate them (#435)."@en ;
+    IAO:0000115 "How invasive a non-native species is in California: for plants, the California Invasive Plant Council (Cal-IPC) rating in its Inventory, High, Moderate, Limited, or Watch for a plant at high risk of becoming invasive; for animals, listing by the California Department of Fish and Wildlife (CDFW), which does not rate them."@en ;
+    rdfs:comment "GitHub issues: #410, #435."@en ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
     rdfs:subClassOf IAO:0000030 .
 
 icon:0011003 a owl:Class ;
     rdfs:label "California Rare Plant Rank"@en ;
-    IAO:0000115 "The California Native Plant Society's rank of how rare a plant, bryophyte, or lichen is in California, from 1A (presumed extirpated or extinct) to 4 (a watch list of limited distribution), assigned with CDFW's California Natural Diversity Database and printed in its Special Vascular Plants, Bryophytes, and Lichens List. The decimal threat rank that follows it (.1 seriously, .2 moderately, .3 not very threatened) is kept as the link's source note (#1210)."@en ;
+    IAO:0000115 "The California Native Plant Society's rank of how rare a plant, bryophyte, or lichen is in California, from 1A (presumed extirpated or extinct) to 4 (a watch list of limited distribution), assigned with CDFW's California Natural Diversity Database and printed in its Special Vascular Plants, Bryophytes, and Lichens List. The decimal threat rank that follows it (.1 seriously, .2 moderately, .3 not very threatened) is kept as the link's source note."@en ;
+    rdfs:comment "GitHub issues: #1210."@en ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
     rdfs:subClassOf IAO:0000030 .
 
 icon:0011006 a owl:Class ;
     rdfs:label "IUCN ecosystem type"@en ;
-    IAO:0000115 "A unit of the IUCN Global Ecosystem Typology 2.0 (Keith et al. 2022), the global classification of ecosystems by how they function: one of its 11 realms (such as Terrestrial), 25 biomes (such as Savannas and grasslands biome) or 110 ecosystem functional groups (such as T4.4 Temperate woodlands), identified by its GET code and IRI (#1411)."@en ;
-    rdfs:comment "Records are not tagged with GET. Every CWHR, MCV and CMECS term has the GET units it falls in as IUCN ecosystem groups, so a record's habitat types lead to them. Within GET, a functional group has its biome, and a biome its realm, as broader habitat types."@en ;
+    IAO:0000115 "A unit of the IUCN Global Ecosystem Typology 2.0 (Keith et al. 2022), the global classification of ecosystems by how they function: one of its 11 realms (such as Terrestrial), 25 biomes (such as Savannas and grasslands biome) or 110 ecosystem functional groups (such as T4.4 Temperate woodlands), identified by its GET code and IRI."@en ;
+    rdfs:comment "GitHub issues: #1411."@en,
+        "Records are not tagged with GET. Every CWHR, MCV and CMECS term has the GET units it falls in as IUCN ecosystem groups, so a record's habitat types lead to them. Within GET, a functional group has its biome, and a biome its realm, as broader habitat types."@en ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
     rdfs:subClassOf ENVO:01000739 ;
     icon:0000002 skos:definition,
@@ -511,8 +522,9 @@ icon:0011000 a owl:Class ;
 
 icon:0011005 a owl:Class ;
     rdfs:label "coastal and marine habitat type"@en ;
-    IAO:0000115 "A unit of the Coastal and Marine Ecological Classification Standard (CMECS, FGDC-STD-018-2012): a system, subsystem or tidal zone of its Aquatic Setting (such as Estuarine Coastal Intertidal Tidal Zone), or a biotic setting, class, subclass or group of its Biotic Component (such as Seagrass Bed), identified by its CMECS ID (#1410)."@en ;
-    rdfs:comment "Finer than CWHR for estuaries, shores and the ocean. A unit has the unit above it as a broader habitat type; units are crosswalked to CWHR by hand in reference/cmecs-cwhr.csv, as broader where one CWHR type matches and related where several do."@en ;
+    IAO:0000115 "A unit of the Coastal and Marine Ecological Classification Standard (CMECS, FGDC-STD-018-2012): a system, subsystem or tidal zone of its Aquatic Setting (such as Estuarine Coastal Intertidal Tidal Zone), or a biotic setting, class, subclass or group of its Biotic Component (such as Seagrass Bed), identified by its CMECS ID."@en ;
+    rdfs:comment "Finer than CWHR for estuaries, shores and the ocean. A unit has the unit above it as a broader habitat type; units are crosswalked to CWHR by hand in reference/cmecs-cwhr.csv, as broader where one CWHR type matches and related where several do."@en,
+        "GitHub issues: #1410."@en ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
     rdfs:subClassOf ENVO:01000739 ;
     icon:0000002 skos:definition,
@@ -522,8 +534,9 @@ icon:0011005 a owl:Class ;
 
 icon:0011004 a owl:Class ;
     rdfs:label "vegetation type"@en ;
-    IAO:0000115 "A unit of vegetation: an alliance of the Manual of California Vegetation, as CDFW's California Natural Communities List names it (such as Valley oak woodland and forest, or Fremont's goldfields - Downingia vernal pools), or a group, macrogroup or division of the US National Vegetation Classification above it (#1409)."@en ;
-    rdfs:comment "Finer than a CWHR habitat type. An alliance has its USNVC group as a broader habitat type, and the CWHR type CNPS places it in when there is one; where CNPS names several, it is related to each."@en ;
+    IAO:0000115 "A unit of vegetation: an alliance of the Manual of California Vegetation, as CDFW's California Natural Communities List names it (such as Valley oak woodland and forest, or Fremont's goldfields - Downingia vernal pools), or a group, macrogroup or division of the US National Vegetation Classification above it."@en ;
+    rdfs:comment "Finer than a CWHR habitat type. An alliance has its USNVC group as a broader habitat type, and the CWHR type CNPS places it in when there is one; where CNPS names several, it is related to each."@en,
+        "GitHub issues: #1409."@en ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
     rdfs:subClassOf ENVO:01000739 ;
     icon:0000002 dwc:scientificName,
@@ -546,6 +559,6 @@ iconbase:biodiversity.owl a owl:Ontology ;
         <http://www.w3.org/2004/02/skos/core> ;
     dcterms:title "ICON Taxa and habitats ontology"@en ;
     rdfs:comment "Existing ontologies used. Reused: Darwin Core, SKOS. Built on: Environment Ontology, Information Artifact Ontology, Population and Community Ontology, SKOS. Mapped to: Darwin Core, Dublin Core terms, SKOS."@en ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-11-21/biodiversity.owl> ;
-    owl:versionInfo "2026-11-21" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/biodiversity.owl> ;
+    owl:versionInfo "2026-12-18" .
 

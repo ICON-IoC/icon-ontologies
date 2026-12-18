@@ -8,11 +8,12 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0001111">
-    <obo:IAO_0000115 xml:lang="en">The ecoregion section that holds the organization's headquarters, main office or seat. An organization is located in at most one ecoregion section, and may work in many (#949).</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">The ecoregion section that holds the organization's headquarters, main office or seat. An organization is located in at most one ecoregion section, and may work in many.</obo:IAO_0000115>
     <oboInOwl:hasDbXref>Wikidata:P159</oboInOwl:hasDbXref>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdfs:comment xml:lang="en">Every local government is located in one ecoregion section, the one its headquarters point lies in. Located in ecoregion is a kind of in ecoregion, so a question about the local governments in an ecoregion finds it.</rdfs:comment>
+    <rdfs:comment xml:lang="en">GitHub issues: #949.</rdfs:comment>
     <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/OBI_0000245"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/organizations.owl"/>
     <rdfs:label xml:lang="en">located in ecoregion</rdfs:label>

@@ -31,8 +31,9 @@
     <rdf:rest rdf:nodeID="cb12516d185d6fc8eae49d6e7b0f63eb14ff223c1cae7863373cfc3ddc984a57974"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0011102">
-    <obo:IAO_0000115 xml:lang="en">A CWHR habitat type (#169), vegetation type (#1409) or coastal and marine habitat type (#1410) the record covers, works in or affects.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A CWHR habitat type, vegetation type or coastal and marine habitat type the record covers, works in or affects.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #169, #1409, #1410.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:label xml:lang="en">has habitat type</rdfs:label>
     <rdfs:range rdf:nodeID="cb68067f2b743e19efb21ee5d853c3161b0666d622a2f0455c63f429b69f182231"/>

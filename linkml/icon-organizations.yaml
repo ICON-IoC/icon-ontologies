@@ -13,7 +13,7 @@ title: ICON Organizations ontology
 description: 'Organizations in conservation: agencies, non-profits, tribes, companies, universities and
   partnerships, their types and activities, how they nest and join one another, and the links by which
   they publish, host, fund or partner in other work.'
-version: '2026-11-21'
+version: '2026-12-18'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -170,8 +170,10 @@ classes:
   OrganizationalActivity:
     class_uri: ICON:0001020
     title: organizational activity
-    description: A kind of work an organization carries out, from the Terms sheet's organization activities.
-      An organization is linked to the kinds it is capable of.
+    description: A kind of work an organization carries out. An organization is linked to the kinds it
+      is capable of.
+    comments:
+    - Values come from the PPOD Terms sheet's organization activities.
     annotations:
       runtime: vocab OrgActivity
     is_a: PlannedProcess
@@ -319,8 +321,9 @@ slots:
   has_org_type:
     slot_uri: ICON:0001100
     title: has org type
-    description: Links an organization to one of the organization type classes it belongs to. The explorer's
-      way of stating the organization's class.
+    description: Links an organization to one of the organization type classes it belongs to.
+    comments:
+    - The explorer's way of stating the organization's class.
     annotations:
       runtime: phrase "has org type"
     domain: Organization
@@ -351,7 +354,9 @@ slots:
     slot_uri: ICON:0001103
     title: is member of
     description: An organization belongs to a coalition, association or partnership as a member while
-      keeping its own identity. A kind of part of in the explorer.
+      keeping its own identity.
+    comments:
+    - A kind of part of in the explorer.
     close_mappings:
     - org:memberOf
     - schema:memberOf
@@ -436,8 +441,9 @@ slots:
     slot_uri: ICON:0001109
     title: located in county
     description: The county that holds the organization's headquarters, main office or seat. An organization
-      is located in at most one county, and may operate in many (#949).
+      is located in at most one county, and may operate in many.
     comments:
+    - 'GitHub issues: #949.'
     - Every local government is located in one county. A city's is the county the city lies in, a county
       government's is its own county, and a special district's or regional agency's is the county of its
       main office. Located in county is a kind of located in area, so the organization also operates in
@@ -471,8 +477,9 @@ slots:
     slot_uri: ICON:0001111
     title: located in ecoregion
     description: The ecoregion section that holds the organization's headquarters, main office or seat.
-      An organization is located in at most one ecoregion section, and may work in many (#949).
+      An organization is located in at most one ecoregion section, and may work in many.
     comments:
+    - 'GitHub issues: #949.'
     - Every local government is located in one ecoregion section, the one its headquarters point lies
       in. Located in ecoregion is a kind of in ecoregion, so a question about the local governments in
       an ecoregion finds it.

@@ -459,7 +459,8 @@ icon:0008002 a owl:Class ;
 
 icon:0008100 a owl:ObjectProperty ;
     rdfs:label "has data level"@en ;
-    IAO:0000115 "Links a data resource to the level class it belongs to: dataset, database or data repository. The explorer's way of stating its class, so it can filter and colour by level."@en ;
+    IAO:0000115 "Links a data resource to the level class it belongs to: dataset, database or data repository."@en ;
+    rdfs:comment "The explorer's way of stating its class, so it can filter and colour by level."@en ;
     rdfs:domain icon:0008000 ;
     rdfs:isDefinedBy iconbase:data.owl ;
     owl:inverseOf icon:0008101 .
@@ -681,7 +682,7 @@ icon:0008003 a owl:Class ;
 
 icon:0005000 a owl:Class ;
     rdfs:label "infrastructure"@en ;
-    IAO:0000115 "A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure in the PPOD model whether built or natural."@en ;
+    IAO:0000115 "A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure whether built or natural."@en ;
     rdfs:isDefinedBy iconbase:infrastructure.owl ;
     rdfs:subClassOf icon:0000012 .
 
@@ -693,7 +694,9 @@ icon:0008020 a owl:Class ;
 
 icon:0008010 a owl:Class ;
     rdfs:label "data format"@en ;
-    IAO:0000115 "The form data comes in, from the Terms sheet's dataset types; formats are data types, listed with the kinds of data (#304). DCAT records format on each downloadable distribution; the graph keeps it on the data until a resource has more than one form worth recording."@en ;
+    IAO:0000115 "The form data comes in; formats are data types, listed with the kinds of data. DCAT records format on each downloadable distribution; the graph keeps it on the data until a resource has more than one form worth recording."@en ;
+    rdfs:comment "GitHub issues: #304."@en,
+        "Values come from the PPOD Terms sheet's dataset types."@en ;
     rdfs:isDefinedBy iconbase:data.owl ;
     rdfs:subClassOf icon:0008080 ;
     icon:0000001 "DataCite 4.5: format",
@@ -727,7 +730,8 @@ icon:0008080 a owl:Class ;
 
 icon:0008000 a owl:Class ;
     rdfs:label "data resource"@en ;
-    IAO:0000115 "Data at any of three levels: a dataset, a database or a data repository. Replaced the PPOD Dataset class."@en ;
+    IAO:0000115 "Data at any of three levels: a dataset, a database or a data repository."@en ;
+    rdfs:comment "Replaced the PPOD Dataset class."@en ;
     rdfs:isDefinedBy iconbase:data.owl ;
     rdfs:subClassOf icon:0000013 ;
     skos:closeMatch dcat:Resource,
@@ -764,8 +768,8 @@ iconbase:data.owl a owl:Ontology ;
     rdfs:seeAlso iconbase:core.owl,
         iconbase:infrastructure.owl,
         iconbase:mandates.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-11-21/data.owl> ;
-    owl:versionInfo "2026-11-21" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/data.owl> ;
+    owl:versionInfo "2026-12-18" .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( icon:0008001 icon:0008002 icon:0008003 ) .

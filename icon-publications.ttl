@@ -187,7 +187,8 @@ icon:0009001 a owl:Class ;
 
 icon:0009100 a owl:ObjectProperty ;
     rdfs:label "has publication type"@en ;
-    IAO:0000115 "Links a paper or report to the class it belongs to: peer-reviewed paper or technical report. The explorer's way of stating its class."@en ;
+    IAO:0000115 "Links a paper or report to the class it belongs to: peer-reviewed paper or technical report."@en ;
+    rdfs:comment "The explorer's way of stating its class."@en ;
     rdfs:domain icon:0009000 ;
     rdfs:isDefinedBy iconbase:publications.owl ;
     owl:inverseOf icon:0009101 .
@@ -261,7 +262,8 @@ icon:0009107 a owl:ObjectProperty ;
 
 icon:0009108 a owl:ObjectProperty ;
     rdfs:label "uses data from"@en ;
-    IAO:0000115 "The work's analysis, or the tool, draws on this dataset, database or repository. For a tool, the workbook's inDataset column."@en ;
+    IAO:0000115 "The work's analysis, or the tool, draws on this dataset, database or repository."@en ;
+    rdfs:comment "For a tool, the workbook's inDataset column."@en ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( icon:0009000 icon:0013000 ) ] ;
     rdfs:isDefinedBy iconbase:publications.owl ;
@@ -372,13 +374,13 @@ icon:0000010 a owl:Class ;
 
 icon:0005000 a owl:Class ;
     rdfs:label "infrastructure"@en ;
-    IAO:0000115 "A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure in the PPOD model whether built or natural."@en ;
+    IAO:0000115 "A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure whether built or natural."@en ;
     rdfs:isDefinedBy iconbase:infrastructure.owl ;
     rdfs:subClassOf icon:0000012 .
 
 icon:0008000 a owl:Class ;
     rdfs:label "data resource"@en ;
-    IAO:0000115 "Data at any of three levels: a dataset, a database or a data repository. Replaced the PPOD Dataset class."@en ;
+    IAO:0000115 "Data at any of three levels: a dataset, a database or a data repository."@en ;
     rdfs:isDefinedBy iconbase:data.owl ;
     rdfs:subClassOf icon:0000013 .
 
@@ -396,7 +398,7 @@ icon:0009002 a owl:Class ;
 
 icon:0013000 a owl:Class ;
     rdfs:label "tool"@en ;
-    IAO:0000115 "Software people use to plan, assess or track conservation work: a decision-support tool, a map viewer, a dashboard, a calculator or model, a software package or an identification key. A site whose main job is holding and serving data is a data repository, not a tool; a tool that works with such data links to it. Read from the master PPOD workbook's Tools sheet."@en ;
+    IAO:0000115 "Software people use to plan, assess or track conservation work: a decision-support tool, a map viewer, a dashboard, a calculator or model, a software package, an identification key or a data management tool. A site whose main job is holding and serving data is a data repository, not a tool; a tool that works with such data links to it."@en ;
     rdfs:isDefinedBy iconbase:tools.owl ;
     rdfs:subClassOf IAO:0000010,
         icon:0000013 .
@@ -438,7 +440,8 @@ icon:0009010 a owl:Class ;
 
 icon:0009000 a owl:Class ;
     rdfs:label "paper or report"@en ;
-    IAO:0000115 "A written work that reports research, monitoring or assessment: a peer-reviewed paper or a technical report. Shown in the explorer as Papers & reports."@en ;
+    IAO:0000115 "A written work that reports research, monitoring or assessment: a peer-reviewed paper or a technical report."@en ;
+    rdfs:comment "Shown in the explorer as Papers & reports."@en ;
     rdfs:isDefinedBy iconbase:publications.owl ;
     rdfs:subClassOf IAO:0000310,
         icon:0000013 ;
@@ -477,8 +480,8 @@ iconbase:publications.owl a owl:Ontology ;
         iconbase:data.owl,
         iconbase:infrastructure.owl,
         iconbase:tools.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-11-21/publications.owl> ;
-    owl:versionInfo "2026-11-21" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/publications.owl> ;
+    owl:versionInfo "2026-12-18" .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( icon:0009001 icon:0009002 ) .

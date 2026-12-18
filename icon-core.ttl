@@ -398,6 +398,6 @@ iconbase:core.owl a owl:Ontology ;
         schema: ;
     dcterms:title "ICON Core ontology"@en ;
     rdfs:comment "Existing ontologies used. Reused: Basic Formal Ontology, Dublin Core terms, Ontology for Biomedical Investigations, Relation Ontology, SKOS, schema.org. Built on: Basic Formal Ontology, Core Ontology for Biology and Biomedicine, Information Artifact Ontology, NCBI organismal classification, Ontology for Biomedical Investigations. Mapped to: DCAT 3 (W3C Data Catalog Vocabulary), Dublin Core terms, FOAF, Funding, Research Administration and Projects Ontology (FRAPO), PROV-O (W3C provenance), schema.org."@en ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-11-21/core.owl> ;
-    owl:versionInfo "2026-11-21" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/core.owl> ;
+    owl:versionInfo "2026-12-18" .
 

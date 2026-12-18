@@ -15,7 +15,7 @@ description: 'The living things and habitats records concern: taxa (species and 
   habitat types (CMECS) and the IUCN Global Ecosystem Typology, the links between those classifications,
   and the links that say a record concerns a taxon or a habitat type, or that a place is habitat for a
   taxon.'
-version: '2026-11-21'
+version: '2026-12-18'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -60,8 +60,9 @@ classes:
     description: 'A unit of vegetation: an alliance of the Manual of California Vegetation, as CDFW''s
       California Natural Communities List names it (such as Valley oak woodland and forest, or Fremont''s
       goldfields - Downingia vernal pools), or a group, macrogroup or division of the US National Vegetation
-      Classification above it (#1409).'
+      Classification above it.'
     comments:
+    - 'GitHub issues: #1409.'
     - Finer than a CWHR habitat type. An alliance has its USNVC group as a broader habitat type, and the
       CWHR type CNPS places it in when there is one; where CNPS names several, it is related to each.
     annotations:
@@ -81,8 +82,9 @@ classes:
     description: 'A unit of the Coastal and Marine Ecological Classification Standard (CMECS, FGDC-STD-018-2012):
       a system, subsystem or tidal zone of its Aquatic Setting (such as Estuarine Coastal Intertidal Tidal
       Zone), or a biotic setting, class, subclass or group of its Biotic Component (such as Seagrass Bed),
-      identified by its CMECS ID (#1410).'
+      identified by its CMECS ID.'
     comments:
+    - 'GitHub issues: #1410.'
     - Finer than CWHR for estuaries, shores and the ocean. A unit has the unit above it as a broader habitat
       type; units are crosswalked to CWHR by hand in reference/cmecs-cwhr.csv, as broader where one CWHR
       type matches and related where several do.
@@ -100,8 +102,9 @@ classes:
     description: 'A unit of the IUCN Global Ecosystem Typology 2.0 (Keith et al. 2022), the global classification
       of ecosystems by how they function: one of its 11 realms (such as Terrestrial), 25 biomes (such
       as Savannas and grasslands biome) or 110 ecosystem functional groups (such as T4.4 Temperate woodlands),
-      identified by its GET code and IRI (#1411).'
+      identified by its GET code and IRI.'
     comments:
+    - 'GitHub issues: #1411.'
     - Records are not tagged with GET. Every CWHR, MCV and CMECS term has the GET units it falls in as
       IUCN ecosystem groups, so a record's habitat types lead to them. Within GET, a functional group
       has its biome, and a biome its realm, as broader habitat types.
@@ -119,8 +122,10 @@ classes:
     title: invasive rating
     description: 'How invasive a non-native species is in California: for plants, the California Invasive
       Plant Council (Cal-IPC) rating in its Inventory, High, Moderate, Limited, or Watch for a plant at
-      high risk of becoming invasive (#410); for animals, listing by the California Department of Fish
-      and Wildlife (CDFW), which does not rate them (#435).'
+      high risk of becoming invasive; for animals, listing by the California Department of Fish and Wildlife
+      (CDFW), which does not rate them.'
+    comments:
+    - 'GitHub issues: #410, #435.'
     annotations:
       runtime: vocab InvasiveRating
     is_a: InformationContentEntity
@@ -131,7 +136,9 @@ classes:
       is in California, from 1A (presumed extirpated or extinct) to 4 (a watch list of limited distribution),
       assigned with CDFW's California Natural Diversity Database and printed in its Special Vascular Plants,
       Bryophytes, and Lichens List. The decimal threat rank that follows it (.1 seriously, .2 moderately,
-      .3 not very threatened) is kept as the link's source note (#1210).
+      .3 not very threatened) is kept as the link's source note.
+    comments:
+    - 'GitHub issues: #1210.'
     annotations:
       runtime: vocab RarePlantRank
     is_a: InformationContentEntity
@@ -163,8 +170,10 @@ slots:
   has_habitat_type:
     slot_uri: ICON:0011102
     title: has habitat type
-    description: A CWHR habitat type (#169), vegetation type (#1409) or coastal and marine habitat type
-      (#1410) the record covers, works in or affects.
+    description: A CWHR habitat type, vegetation type or coastal and marine habitat type the record covers,
+      works in or affects.
+    comments:
+    - 'GitHub issues: #169, #1409, #1410.'
     close_mappings:
     - dcterms:subject
     annotations:
@@ -196,7 +205,9 @@ slots:
     description: 'Links a habitat or vegetation type to a broader one that contains it: an MCV alliance
       to its USNVC group, a group to its macrogroup, a CMECS unit to the unit above it, a GET functional
       group to its biome and a biome to its realm, and an alliance or CMECS unit to the one CWHR habitat
-      type it falls in. A record that has the narrower type has the broader one too (#1409, #1410, #1411).'
+      type it falls in. A record that has the narrower type has the broader one too.'
+    comments:
+    - 'GitHub issues: #1409, #1410, #1411.'
     exact_mappings:
     - skos:broader
     annotations:
@@ -240,7 +251,9 @@ slots:
     title: is related to habitat type
     description: 'Links an MCV alliance or CMECS unit to each CWHR habitat type it may fall in, when there
       is more than one: a stand of it falls within one of them, but not always the same one. Nothing passes
-      along it (#1409, #1410).'
+      along it.'
+    comments:
+    - 'GitHub issues: #1409, #1410.'
     exact_mappings:
     - skos:related
     annotations:
@@ -260,9 +273,12 @@ slots:
     slot_uri: ICON:0011111
     title: has IUCN ecosystem group
     description: 'Links a CWHR, MCV or CMECS habitat type to the IUCN GET ecosystem functional groups
-      it falls in, or to the biome or realm when it spans several of their groups. Mapped by hand in reference/get-crosswalk.csv
-      at the broadest unit where the match holds and stated on every unit below it. Nothing passes along
-      it: records are not tagged with GET (#1411).'
+      it falls in, or to the biome or realm when it spans several of their groups. Mapped by hand at the
+      broadest unit where the match holds and stated on every unit below it. Nothing passes along it:
+      records are not tagged with GET.'
+    comments:
+    - The crosswalk is kept in reference/get-crosswalk.csv.
+    - 'GitHub issues: #1411.'
     exact_mappings:
     - skos:broadMatch
     annotations:
@@ -296,7 +312,9 @@ slots:
     slot_uri: ICON:0011104
     title: has invasive rating
     description: The taxon is invasive in California, or at risk of becoming so, with this Cal-IPC rating
-      (#410) or CDFW listing (#435).
+      or CDFW listing.
+    comments:
+    - 'GitHub issues: #410, #435.'
     annotations:
       runtime: phrase "has invasive rating"
     domain: Taxon
@@ -321,7 +339,9 @@ slots:
     slot_uri: ICON:0011106
     title: has rare plant rank
     description: The plant, bryophyte, or lichen has this California Rare Plant Rank in CDFW's Special
-      Vascular Plants, Bryophytes, and Lichens List (#1210).
+      Vascular Plants, Bryophytes, and Lichens List.
+    comments:
+    - 'GitHub issues: #1210.'
     annotations:
       runtime: phrase "has rare plant rank"
     domain: Taxon
@@ -596,7 +616,9 @@ enums:
       CDFW listed invasive rating:
         meaning: ICON:0011014
         description: 'CDFW: an animal on the Invasive Species Program''s list California''s Invaders,
-          as invasive in California or a threat to the state; CDFW does not rate how invasive it is (#435).'
+          as invasive in California or a threat to the state; CDFW does not rate how invasive it is.'
+        comments:
+        - 'GitHub issues: #435.'
         annotations:
           runtime: term InvasiveRating "Invasive - CDFW listed"
   CaliforniaRarePlantRankEnum:

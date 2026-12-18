@@ -13,7 +13,7 @@ prefixes:
 title: ICON Papers and reports ontology
 description: 'Peer-reviewed papers and technical reports: authors, publishers and sponsors, what a work
   describes, which data it uses, which works it cites, and where its study was done.'
-version: '2026-11-21'
+version: '2026-12-18'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -31,7 +31,9 @@ classes:
     class_uri: ICON:0009000
     title: paper or report
     description: 'A written work that reports research, monitoring or assessment: a peer-reviewed paper
-      or a technical report. Shown in the explorer as Papers & reports.'
+      or a technical report.'
+    comments:
+    - Shown in the explorer as Papers & reports.
     close_mappings:
     - bibo:Document
     - fabio:Work
@@ -101,7 +103,9 @@ slots:
     slot_uri: ICON:0009100
     title: has publication type
     description: 'Links a paper or report to the class it belongs to: peer-reviewed paper or technical
-      report. The explorer''s way of stating its class.'
+      report.'
+    comments:
+    - The explorer's way of stating its class.
     annotations:
       runtime: phrase "has publication type"
     domain: PaperOrReport
@@ -210,8 +214,9 @@ slots:
   uses_data_from:
     slot_uri: ICON:0009108
     title: uses data from
-    description: The work's analysis, or the tool, draws on this dataset, database or repository. For
-      a tool, the workbook's inDataset column.
+    description: The work's analysis, or the tool, draws on this dataset, database or repository.
+    comments:
+    - For a tool, the workbook's inDataset column.
     close_mappings:
     - cito:usesDataFrom
     - schema:isBasedOn

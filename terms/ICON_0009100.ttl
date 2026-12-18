@@ -6,7 +6,8 @@
 
 icon:0009100 a owl:ObjectProperty ;
     rdfs:label "has publication type"@en ;
-    IAO:0000115 "Links a paper or report to the class it belongs to: peer-reviewed paper or technical report. The explorer's way of stating its class."@en ;
+    IAO:0000115 "Links a paper or report to the class it belongs to: peer-reviewed paper or technical report."@en ;
+    rdfs:comment "The explorer's way of stating its class."@en ;
     rdfs:domain icon:0009000 ;
     rdfs:isDefinedBy iconbase:publications.owl ;
     owl:inverseOf icon:0009101 .

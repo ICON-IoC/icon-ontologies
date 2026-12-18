@@ -3,7 +3,7 @@
 Laws, regulations, executive orders, agreements, certifications and guidelines that require, allow, fund or shape conservation work, and the ways organizations stand toward them: bound by, implementing, enforcing, issuing, certified by.
 
 - Files: `icon-mandates.ttl` (Turtle) and `icon-mandates.owl` (RDF/XML), built from `src/mandates.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/mandates.owl`; this release `https://w3id.org/icon-ioc/releases/2026-11-21/mandates.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/mandates.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/mandates.owl`.
 - Its own terms are numbered ICON:0006000 to ICON:0006999.
 
 ## Existing ontologies used
@@ -21,6 +21,7 @@ Laws, regulations, executive orders, agreements, certifications and guidelines t
 ## Links to other ICON modules
 
 - **Core**: is involved with
+- **Infrastructure**: infrastructure
 - **Projects**: conservation project
 
 ## Classes
@@ -42,7 +43,7 @@ Laws, regulations, executive orders, agreements, certifications and guidelines t
 
 | Relation | ID | Reverse | From → to | Definition | Explorer |
 |---|---|---|---|---|---|
-| has instrument type | `ICON:0006100` | is instrument type of | guideline or mandate → any | Links a guideline or mandate to one of the instrument type classes it belongs to. The explorer's way of stating its class. | phrase has instrument type |
+| has instrument type | `ICON:0006100` | is instrument type of | guideline or mandate → any | Links a guideline or mandate to one of the instrument type classes it belongs to. | phrase has instrument type |
 | is instrument type of | `ICON:0006101` | has instrument type | any → any | The reverse of has instrument type. | phrase is instrument type of |
 | at government level | `ICON:0006102` | is government level of | guideline or mandate → government level | The level of government a guideline or mandate comes from. | phrase at government level |
 | is government level of | `ICON:0006103` | at government level | any → any | The reverse of at government level. | phrase is government level of |
@@ -67,6 +68,8 @@ Laws, regulations, executive orders, agreements, certifications and guidelines t
 | was sponsored by | `ICON:0006122` | sponsored | guideline or mandate → organization (`OBI:0000245`) | The reverse of sponsored. | phrase was sponsored by |
 | is authorized under | `ICON:0006123` | authorizes | conservation project (Projects) → guideline or mandate | A project went ahead under a permit, order, biological opinion or exemption that approved its work, such as a restoration project covered by a programmatic biological opinion or a nationwide permit. | phrase is authorized under |
 | authorizes | `ICON:0006124` | is authorized under | guideline or mandate → conservation project (Projects) | The reverse of is authorized under. | phrase authorizes |
+| applies at site | `ICON:0006125` | is governed by | guideline or mandate → infrastructure (Infrastructure) | A place a guideline or mandate governs by name, such as the creek a water accord allocates, the lake a restoration act funds work at, or the harbor a TMDL sets limits for. | phrase applies at site |
+| is governed by | `ICON:0006126` | applies at site | infrastructure (Infrastructure) → guideline or mandate | The reverse of applies at site. | phrase is governed by |
 
 ## Controlled values
 

@@ -6,8 +6,9 @@
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
 >
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0013102">
-    <obo:IAO_0000115 xml:lang="en">The tool creates or serves this data: the layers a map viewer publishes, the estimates a calculator outputs. The workbook's outDataset column.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">The tool creates or serves this data: the layers a map viewer publishes, the estimates a calculator outputs.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">The workbook's outDataset column.</rdfs:comment>
     <rdfs:domain rdf:resource="https://w3id.org/icon-ioc/ICON_0013000"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/tools.owl"/>
     <rdfs:label xml:lang="en">produces</rdfs:label>

@@ -1,0 +1,13 @@
+@prefix IAO: <http://purl.obolibrary.org/obo/IAO_> .
+@prefix icon: <https://w3id.org/icon-ioc/ICON_> .
+@prefix iconbase: <https://w3id.org/icon-ioc/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+icon:0007126 a owl:Class ;
+    rdfs:label "regional science plan"@en ;
+    IAO:0000115 "A plan for the science of one region, written by the science program of a regional agency with the scientists, agencies, tribes, and organizations working there, that sets the vision, principles, and approaches for conducting, coordinating, funding, and communicating that science so it informs management, and lists actions for the whole science community without assigning them to one body. It is guidance and binds no one; a shorter science agenda usually sets the near-term research priorities. Example: the 2026 Delta Science Plan, by the Delta Stewardship Council's Delta Science Program."@en ;
+    rdfs:comment "Added for the 2026 Delta Science Plan (#1743)."@en ;
+    rdfs:isDefinedBy iconbase:plans.owl ;
+    rdfs:subClassOf icon:0007001 .
+

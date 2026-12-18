@@ -6,7 +6,8 @@
 
 icon:0006100 a owl:ObjectProperty ;
     rdfs:label "has instrument type"@en ;
-    IAO:0000115 "Links a guideline or mandate to one of the instrument type classes it belongs to. The explorer's way of stating its class."@en ;
+    IAO:0000115 "Links a guideline or mandate to one of the instrument type classes it belongs to."@en ;
+    rdfs:comment "The explorer's way of stating its class."@en ;
     rdfs:domain icon:0006000 ;
     rdfs:isDefinedBy iconbase:mandates.owl ;
     owl:inverseOf icon:0006101 .

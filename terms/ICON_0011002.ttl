@@ -6,7 +6,8 @@
 
 icon:0011002 a owl:Class ;
     rdfs:label "invasive rating"@en ;
-    IAO:0000115 "How invasive a non-native species is in California: for plants, the California Invasive Plant Council (Cal-IPC) rating in its Inventory, High, Moderate, Limited, or Watch for a plant at high risk of becoming invasive (#410); for animals, listing by the California Department of Fish and Wildlife (CDFW), which does not rate them (#435)."@en ;
+    IAO:0000115 "How invasive a non-native species is in California: for plants, the California Invasive Plant Council (Cal-IPC) rating in its Inventory, High, Moderate, Limited, or Watch for a plant at high risk of becoming invasive; for animals, listing by the California Department of Fish and Wildlife (CDFW), which does not rate them."@en ;
+    rdfs:comment "GitHub issues: #410, #435."@en ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
     rdfs:subClassOf IAO:0000030 .
 

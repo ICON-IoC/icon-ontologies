@@ -3,7 +3,7 @@
 Conservation projects: bounded efforts with a lead, partners and funders that restore, protect, acquire, study or manage something in a place. Covers project types and the links of a project to programs and to the places it works on.
 
 - Files: `icon-projects.ttl` (Turtle) and `icon-projects.owl` (RDF/XML), built from `src/projects.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/projects.owl`; this release `https://w3id.org/icon-ioc/releases/2026-11-21/projects.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/projects.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/projects.owl`.
 - Its own terms are numbered ICON:0003000 to ICON:0003999.
 
 ## Existing ontologies used
@@ -46,7 +46,7 @@ Conservation projects: bounded efforts with a lead, partners and funders that re
 
 | Relation | ID | Reverse | From → to | Definition | Explorer |
 |---|---|---|---|---|---|
-| has project type | `ICON:0003100` | is project type of | conservation project → any | Links a project to one of the project type classes it belongs to. The explorer's way of stating the project's class. | phrase has project type |
+| has project type | `ICON:0003100` | is project type of | conservation project → any | Links a project to one of the project type classes it belongs to. | phrase has project type |
 | is project type of | `ICON:0003101` | has project type | any → any | The reverse of has project type. | phrase is project type of |
 | is part of program | `ICON:0003102` | has project | conservation project → conservation program (Programs) | A project carried out within a program, as one grant within a grant program. Kind of: part of (`BFO:0000050`). | phrase is part of program |
 | has project | `ICON:0003103` | is part of program | any → any | The reverse of is part of program. Kind of: has part (`BFO:0000051`). | phrase has project |

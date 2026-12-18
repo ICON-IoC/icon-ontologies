@@ -14,7 +14,7 @@ title: ICON Data ontology
 description: 'Data resources at three levels (dataset, database, data repository): who creates, publishes,
   hosts, funds and uses them, what they cover in time, space and subject, and how they derive from and
   hold one another.'
-version: '2026-11-21'
+version: '2026-12-18'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -30,8 +30,9 @@ classes:
   DataResource:
     class_uri: ICON:0008000
     title: data resource
-    description: 'Data at any of three levels: a dataset, a database or a data repository. Replaced the
-      PPOD Dataset class.'
+    description: 'Data at any of three levels: a dataset, a database or a data repository.'
+    comments:
+    - Replaced the PPOD Dataset class.
     close_mappings:
     - dcat:Resource
     - schema:CreativeWork
@@ -120,9 +121,12 @@ classes:
   DataFormat:
     class_uri: ICON:0008010
     title: data format
-    description: The form data comes in, from the Terms sheet's dataset types; formats are data types,
-      listed with the kinds of data (#304). DCAT records format on each downloadable distribution; the
-      graph keeps it on the data until a resource has more than one form worth recording.
+    description: The form data comes in; formats are data types, listed with the kinds of data. DCAT records
+      format on each downloadable distribution; the graph keeps it on the data until a resource has more
+      than one form worth recording.
+    comments:
+    - Values come from the PPOD Terms sheet's dataset types.
+    - 'GitHub issues: #304.'
     annotations:
       crosswalk: 'DataCite 4.5: format; EML 2.2: physical/dataFormat; ISO 19115-1: MD_Format'
     is_a: DataType
@@ -148,8 +152,9 @@ slots:
   has_data_level:
     slot_uri: ICON:0008100
     title: has data level
-    description: 'Links a data resource to the level class it belongs to: dataset, database or data repository.
-      The explorer''s way of stating its class, so it can filter and colour by level.'
+    description: 'Links a data resource to the level class it belongs to: dataset, database or data repository.'
+    comments:
+    - The explorer's way of stating its class, so it can filter and colour by level.
     annotations:
       runtime: phrase "has data level"
     domain: DataResource

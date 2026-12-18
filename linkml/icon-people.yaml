@@ -13,7 +13,7 @@ title: ICON People ontology
 description: 'People named in the graph: whom they are affiliated with, whom they are the contact for,
   and the leadership roles they hold. Names are public; contact details are kept out of the graph''s public
   face and out of this ontology.'
-version: '2026-11-21'
+version: '2026-12-18'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -210,8 +210,9 @@ slots:
     title: represents
     description: 'An elected official holds the seat of the district: a member of the State Assembly or
       State Senate, a member of Congress, or a county supervisor. A U.S. senator represents the whole
-      state (#1432).'
+      state.'
     comments:
+    - 'GitHub issues: #1432.'
     - The office and party are the link's role title, and the year the person took the seat is the link's
       start.
     annotations:

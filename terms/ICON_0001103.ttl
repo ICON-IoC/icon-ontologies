@@ -11,7 +11,8 @@
 
 icon:0001103 a owl:ObjectProperty ;
     rdfs:label "is member of"@en ;
-    IAO:0000115 "An organization belongs to a coalition, association or partnership as a member while keeping its own identity. A kind of part of in the explorer."@en ;
+    IAO:0000115 "An organization belongs to a coalition, association or partnership as a member while keeping its own identity."@en ;
+    rdfs:comment "A kind of part of in the explorer."@en ;
     rdfs:domain OBI:0000245 ;
     rdfs:isDefinedBy iconbase:organizations.owl ;
     rdfs:range OBI:0000245 ;

@@ -240,7 +240,7 @@
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0005000">
-    <obo:IAO_0000115 xml:lang="en">A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure in the PPOD model whether built or natural.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure whether built or natural.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
     <rdfs:label xml:lang="en">infrastructure</rdfs:label>
@@ -254,8 +254,9 @@
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000033"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0008000">
-    <obo:IAO_0000115 xml:lang="en">Data at any of three levels: a dataset, a database or a data repository. Replaced the PPOD Dataset class.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Data at any of three levels: a dataset, a database or a data repository.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Replaced the PPOD Dataset class.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/data.owl"/>
     <rdfs:label xml:lang="en">data resource</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0000013"/>
@@ -311,8 +312,10 @@
     <iconbase:ICON_0000001>re3data 4.0: repository</iconbase:ICON_0000001>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0008010">
-    <obo:IAO_0000115 xml:lang="en">The form data comes in, from the Terms sheet's dataset types; formats are data types, listed with the kinds of data (#304). DCAT records format on each downloadable distribution; the graph keeps it on the data until a resource has more than one form worth recording.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">The form data comes in; formats are data types, listed with the kinds of data. DCAT records format on each downloadable distribution; the graph keeps it on the data until a resource has more than one form worth recording.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #304.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Values come from the PPOD Terms sheet's dataset types.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/data.owl"/>
     <rdfs:label xml:lang="en">data format</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0008080"/>
@@ -667,8 +670,9 @@
     <rdfs:label xml:lang="en">funding opportunities</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0008100">
-    <obo:IAO_0000115 xml:lang="en">Links a data resource to the level class it belongs to: dataset, database or data repository. The explorer's way of stating its class, so it can filter and colour by level.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Links a data resource to the level class it belongs to: dataset, database or data repository.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">The explorer's way of stating its class, so it can filter and colour by level.</rdfs:comment>
     <rdfs:domain rdf:resource="https://w3id.org/icon-ioc/ICON_0008000"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/data.owl"/>
     <rdfs:label xml:lang="en">has data level</rdfs:label>
@@ -890,7 +894,7 @@
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/core.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/mandates.owl"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-11-21/data.owl"/>
-    <owl:versionInfo>2026-11-21</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/data.owl"/>
+    <owl:versionInfo>2026-12-18</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

@@ -7,7 +7,8 @@
 
 icon:0001100 a owl:ObjectProperty ;
     rdfs:label "has org type"@en ;
-    IAO:0000115 "Links an organization to one of the organization type classes it belongs to. The explorer's way of stating the organization's class."@en ;
+    IAO:0000115 "Links an organization to one of the organization type classes it belongs to."@en ;
+    rdfs:comment "The explorer's way of stating the organization's class."@en ;
     rdfs:domain OBI:0000245 ;
     rdfs:isDefinedBy iconbase:organizations.owl ;
     owl:inverseOf icon:0001101 .

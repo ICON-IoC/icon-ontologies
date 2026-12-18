@@ -3,7 +3,7 @@
 Organizations in conservation: agencies, non-profits, tribes, companies, universities and partnerships, their types and activities, how they nest and join one another, and the links by which they publish, host, fund or partner in other work.
 
 - Files: `icon-organizations.ttl` (Turtle) and `icon-organizations.owl` (RDF/XML), built from `src/organizations.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/organizations.owl`; this release `https://w3id.org/icon-ioc/releases/2026-11-21/organizations.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/organizations.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/organizations.owl`.
 - Its own terms are numbered ICON:0001000 to ICON:0001999.
 
 ## Existing ontologies used
@@ -52,7 +52,7 @@ Organizations in conservation: agencies, non-profits, tribes, companies, univers
 | county government organization | `ICON:0001014` | local government organization | A county of California, or one of its departments, boards or commissions, such as a county parks department or fish and game commission. | term County Government |
 | special district | `ICON:0001015` | local government organization | A local agency formed under state law to provide one or a few services within set boundaries, such as a water, irrigation, resource conservation, park, flood control or sanitation district. | term Special District |
 | regional agency | `ICON:0001016` | local government organization | A local agency that serves several cities or counties together, such as a council of governments or a regional transportation commission. | term Regional Agency |
-| organizational activity | `ICON:0001020` | planned process (`COB:0000082`) | A kind of work an organization carries out, from the Terms sheet's organization activities. An organization is linked to the kinds it is capable of. | vocab OrgActivity |
+| organizational activity | `ICON:0001020` | planned process (`COB:0000082`) | A kind of work an organization carries out. An organization is linked to the kinds it is capable of. | vocab OrgActivity |
 | acquisition activity | `ICON:0001021` | organizational activity | Buying land, water or easements, or rights in them, for conservation. | term Acquisition |
 | advising activity | `ICON:0001022` | organizational activity | Giving expert advice to landowners, agencies or other organizations. | term Advising |
 | advocacy activity | `ICON:0001023` | organizational activity | Arguing for a cause or a policy before the public or decision makers. | term Advocacy |
@@ -77,17 +77,17 @@ Organizations in conservation: agencies, non-profits, tribes, companies, univers
 
 | Relation | ID | Reverse | From → to | Definition | Explorer |
 |---|---|---|---|---|---|
-| has org type | `ICON:0001100` | is org type of | organization (`OBI:0000245`) → any | Links an organization to one of the organization type classes it belongs to. The explorer's way of stating the organization's class. | phrase has org type |
+| has org type | `ICON:0001100` | is org type of | organization (`OBI:0000245`) → any | Links an organization to one of the organization type classes it belongs to. | phrase has org type |
 | is org type of | `ICON:0001101` | has org type | any → any | The reverse of has org type. | phrase is org type of |
 | capable of | `RO:0002215` (reused) |  | any → any | An organization is capable of a kind of organizational activity. The explorer's does. Source: A relation between a material entity (such as a cell) and a process, in which the material entity has the ability to carry out the process.  | phrase does |
 | is activity of | `ICON:0001102` | capable of (`RO:0002215`) | any → any | A kind of activity an organization carries out: the reverse of capable of. | phrase is activity of |
-| is member of | `ICON:0001103` | has member | organization (`OBI:0000245`) → organization (`OBI:0000245`) | An organization belongs to a coalition, association or partnership as a member while keeping its own identity. A kind of part of in the explorer. close match member of (`org:memberOf`); close match memberOf (`schema:memberOf`). Kind of: is member of organization (`OBI:0000846`), part of (`BFO:0000050`). | phrase is member of |
+| is member of | `ICON:0001103` | has member | organization (`OBI:0000245`) → organization (`OBI:0000245`) | An organization belongs to a coalition, association or partnership as a member while keeping its own identity. close match member of (`org:memberOf`); close match memberOf (`schema:memberOf`). Kind of: is member of organization (`OBI:0000846`), part of (`BFO:0000050`). | phrase is member of |
 | has member | `ICON:0001104` | is member of | any → any | The reverse of is member of. close match has member (`org:hasMember`). Kind of: has organization member (`OBI:0001688`), has part (`BFO:0000051`). | phrase has member |
 | has partner | `ICON:0001105` | is partner of | any → any | An organization that works on a project or program alongside its lead, without leading or funding it. Kind of: is involved with (Core). (symmetric) | phrase has partner |
 | is partner of | `ICON:0001106` | has partner | any → any | The reverse of has partner. Kind of: is involved with (Core). (symmetric) | phrase is partner of |
 | is published by | `ICON:0001107` | published | any → organization (`OBI:0000245`) | The organization responsible for making data or a publication available, when it is not the creator. close match Publisher (`dcterms:publisher`); close match publisher (`schema:publisher`). | phrase is published by |
 | published | `ICON:0001108` | is published by | any → any | The reverse of is published by. | phrase published |
-| located in county | `ICON:0001109` | is county location of | organization (`OBI:0000245`) → county (Places) | The county that holds the organization's headquarters, main office or seat. An organization is located in at most one county, and may operate in many (#949). close match location (`schema:location`); close match primary Site (`org:hasPrimarySite`). Kind of: located in area (Places). (functional) | phrase located in county |
+| located in county | `ICON:0001109` | is county location of | organization (`OBI:0000245`) → county (Places) | The county that holds the organization's headquarters, main office or seat. An organization is located in at most one county, and may operate in many. close match location (`schema:location`); close match primary Site (`org:hasPrimarySite`). Kind of: located in area (Places). (functional) | phrase located in county |
 | is county location of | `ICON:0001110` | located in county | any → any | The reverse of located in county: the county holds the organization's headquarters. | phrase is county location of |
-| located in ecoregion | `ICON:0001111` | is ecoregion location of | organization (`OBI:0000245`) → ecoregion (`ENVO:01000276`) | The ecoregion section that holds the organization's headquarters, main office or seat. An organization is located in at most one ecoregion section, and may work in many (#949). close match location (`schema:location`); close match primary Site (`org:hasPrimarySite`). Kind of: in ecoregion (Places), located in (`RO:0001025`). (functional) | phrase located in ecoregion |
+| located in ecoregion | `ICON:0001111` | is ecoregion location of | organization (`OBI:0000245`) → ecoregion (`ENVO:01000276`) | The ecoregion section that holds the organization's headquarters, main office or seat. An organization is located in at most one ecoregion section, and may work in many. close match location (`schema:location`); close match primary Site (`org:hasPrimarySite`). Kind of: in ecoregion (Places), located in (`RO:0001025`). (functional) | phrase located in ecoregion |
 | is ecoregion location of | `ICON:0001112` | located in ecoregion | any → any | The reverse of located in ecoregion: the ecoregion section holds the organization's headquarters. | phrase is ecoregion location of |

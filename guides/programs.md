@@ -3,7 +3,7 @@
 Conservation programs: ongoing arrangements, usually run by an agency, that fund, regulate, certify, plan or carry out work through many projects. Covers program types and administration.
 
 - Files: `icon-programs.ttl` (Turtle) and `icon-programs.owl` (RDF/XML), built from `src/programs.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/programs.owl`; this release `https://w3id.org/icon-ioc/releases/2026-11-21/programs.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/programs.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/programs.owl`.
 - Its own terms are numbered ICON:0004000 to ICON:0004999.
 
 ## Existing ontologies used
@@ -41,7 +41,7 @@ Conservation programs: ongoing arrangements, usually run by an agency, that fund
 
 | Relation | ID | Reverse | From → to | Definition | Explorer |
 |---|---|---|---|---|---|
-| has program type | `ICON:0004100` | is program type of | conservation program → any | Links a program to one of the program type classes it belongs to. The explorer's way of stating the program's class. | phrase has program type |
+| has program type | `ICON:0004100` | is program type of | conservation program → any | Links a program to one of the program type classes it belongs to. | phrase has program type |
 | is program type of | `ICON:0004101` | has program type | any → any | The reverse of has program type. | phrase is program type of |
 | administered by | `ICON:0004102` | administers | conservation program → organization (`OBI:0000245`) | The organization that runs the program. Kind of: is involved with (Core). | phrase administered by |
 | administers | `ICON:0004103` | administered by | any → any | The reverse of administered by. Kind of: is involved with (Core). | phrase administers |

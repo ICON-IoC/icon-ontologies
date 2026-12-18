@@ -11,7 +11,8 @@
 
 icon:0009000 a owl:Class ;
     rdfs:label "paper or report"@en ;
-    IAO:0000115 "A written work that reports research, monitoring or assessment: a peer-reviewed paper or a technical report. Shown in the explorer as Papers & reports."@en ;
+    IAO:0000115 "A written work that reports research, monitoring or assessment: a peer-reviewed paper or a technical report."@en ;
+    rdfs:comment "Shown in the explorer as Papers & reports."@en ;
     rdfs:isDefinedBy iconbase:publications.owl ;
     rdfs:subClassOf IAO:0000310,
         icon:0000013 ;

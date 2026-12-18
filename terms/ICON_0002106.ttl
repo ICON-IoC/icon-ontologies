@@ -8,8 +8,9 @@
 
 icon:0002106 a owl:ObjectProperty ;
     rdfs:label "represents"@en ;
-    IAO:0000115 "An elected official holds the seat of the district: a member of the State Assembly or State Senate, a member of Congress, or a county supervisor. A U.S. senator represents the whole state (#1432)."@en ;
-    rdfs:comment "The office and party are the link's role title, and the year the person took the seat is the link's start."@en ;
+    IAO:0000115 "An elected official holds the seat of the district: a member of the State Assembly or State Senate, a member of Congress, or a county supervisor. A U.S. senator represents the whole state."@en ;
+    rdfs:comment "GitHub issues: #1432."@en,
+        "The office and party are the link's role title, and the year the person took the seat is the link's start."@en ;
     rdfs:domain NCBITaxon:9606 ;
     rdfs:isDefinedBy iconbase:people.owl ;
     rdfs:range [ a owl:Class ;

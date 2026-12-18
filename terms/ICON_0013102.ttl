@@ -6,7 +6,8 @@
 
 icon:0013102 a owl:ObjectProperty ;
     rdfs:label "produces"@en ;
-    IAO:0000115 "The tool creates or serves this data: the layers a map viewer publishes, the estimates a calculator outputs. The workbook's outDataset column."@en ;
+    IAO:0000115 "The tool creates or serves this data: the layers a map viewer publishes, the estimates a calculator outputs."@en ;
+    rdfs:comment "The workbook's outDataset column."@en ;
     rdfs:domain icon:0013000 ;
     rdfs:isDefinedBy iconbase:tools.owl ;
     rdfs:range icon:0008000 ;

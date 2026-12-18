@@ -3,7 +3,7 @@
 Conservation plans, such as species recovery plans, with their objectives and actions: who issues a plan, which sites and taxa it covers, which actions serve which objectives, and who leads or takes part in each action.
 
 - Files: `icon-plans.ttl` (Turtle) and `icon-plans.owl` (RDF/XML), built from `src/plans.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/plans.owl`; this release `https://w3id.org/icon-ioc/releases/2026-11-21/plans.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/plans.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/plans.owl`.
 - Its own terms are numbered ICON:0007000 to ICON:0007999.
 
 ## Existing ontologies used
@@ -89,12 +89,13 @@ Conservation plans, such as species recovery plans, with their objectives and ac
 | heritage area management plan | `ICON:0007123` | conservation plan | The plan that the local coordinating entity of a National Heritage Area writes with partners and the public, and the Secretary of the Interior approves, that sets the area's interpretive themes, goals, and strategies for preserving, interpreting, and promoting its natural, cultural, and historic resources. Example: the Sacramento-San Joaquin Delta National Heritage Area Management Plan, approved in January 2025. | term Heritage area management plan |
 | community action plan | `ICON:0007124` | conservation plan | A plan for one small community, prepared with its residents and its local government, that names improvements to quality of life, economic development, historic preservation, transportation, and public safety, and the steps and partners to carry them out. Example: the Walnut Grove Community Action Plan (2016), prepared with support from the Delta Protection Commission. | term Community action plan |
 | trail master plan | `ICON:0007125` | conservation plan | A plan for a regional trail system that sets its alignment, the standards and process for designating segments, and how the segments are funded, built, operated, and maintained by the agencies along it. Example: the Great California Delta Trail Master Plan, by the Delta Protection Commission. | term Trail master plan |
+| regional science plan | `ICON:0007126` | conservation plan | A plan for the science of one region, written by the science program of a regional agency with the scientists, agencies, tribes, and organizations working there, that sets the vision, principles, and approaches for conducting, coordinating, funding, and communicating that science so it informs management, and lists actions for the whole science community without assigning them to one body. It is guidance and binds no one; a shorter science agenda usually sets the near-term research priorities. Example: the 2026 Delta Science Plan, by the Delta Stewardship Council's Delta Science Program. | term Regional science plan |
 
 ## Relations
 
 | Relation | ID | Reverse | From → to | Definition | Explorer |
 |---|---|---|---|---|---|
-| has plan type | `ICON:0007100` | is plan type of | conservation plan → any | Links a plan to one of the plan type classes it belongs to. The explorer's way of stating the plan's class. | phrase has plan type |
+| has plan type | `ICON:0007100` | is plan type of | conservation plan → any | Links a plan to one of the plan type classes it belongs to. | phrase has plan type |
 | is plan type of | `ICON:0007101` | has plan type | any → any | The reverse of has plan type. | phrase is plan type of |
 | issued by | `ICON:0007102` |  | conservation plan → organization (`OBI:0000245`) | The agency or organization that issued the plan. A kind of was issued by. Kind of: was issued by (Guidelines and mandates), is involved with (Core). | phrase issued by |
 | is objective of | `ICON:0007103` | has objective | plan objective → conservation plan | The objective belongs to the plan. Kind of: part of (`BFO:0000050`). | phrase is objective of |
@@ -112,7 +113,7 @@ Conservation plans, such as species recovery plans, with their objectives and ac
 | covers site | `ICON:0007115` | is covered by plan | conservation plan → infrastructure (Infrastructure) | A place within the plan's scope. | phrase covers site |
 | is covered by plan | `ICON:0007116` | covers site | any → any | The reverse of covers site. | phrase is covered by plan |
 | implements plan | `ICON:0007117` |  | any → conservation plan | A project or program carries out actions of the plan, or a plan carries the plan's strategies into one sector, as a State Wildlife Action Plan companion plan does. A kind of implements. Kind of: implements (Guidelines and mandates). | phrase implements plan |
-| has role in | `ICON:0007118` | assigns a role to | any → conservation plan | An organization has a part in the plan because one of the plan's actions, at any depth, is led by it or involves it. Never stated in the sources: the explorer's plan role rule derives it. | phrase has role in |
+| has role in | `ICON:0007118` | assigns a role to | any → conservation plan | An organization has a part in the plan because one of the plan's actions, at any depth, is led by it or involves it. Never stated in the sources: it is derived from the plan's action links. | phrase has role in |
 | assigns a role to | `ICON:0007119` | has role in | any → any | The reverse of has role in. | phrase assigns a role to |
 | counts toward | `ICON:0007120` | has conserved area | infrastructure (Infrastructure) → conservation plan | A protected place the state counts toward the plan's area-based conservation goal, such as a GAP 1 or 2 land in California's 30x30 Conserved Areas, which count toward Pathways to 30x30 California. | phrase counts toward |
 | has conserved area | `ICON:0007121` | counts toward | any → any | The reverse of counts toward. | phrase has conserved area |

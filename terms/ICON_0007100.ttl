@@ -6,7 +6,8 @@
 
 icon:0007100 a owl:ObjectProperty ;
     rdfs:label "has plan type"@en ;
-    IAO:0000115 "Links a plan to one of the plan type classes it belongs to. The explorer's way of stating the plan's class."@en ;
+    IAO:0000115 "Links a plan to one of the plan type classes it belongs to."@en ;
+    rdfs:comment "The explorer's way of stating the plan's class."@en ;
     rdfs:domain icon:0007001 ;
     rdfs:isDefinedBy iconbase:plans.owl ;
     owl:inverseOf icon:0007101 .

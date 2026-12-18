@@ -7,7 +7,9 @@
 
 icon:0014106 a owl:ObjectProperty ;
     rdfs:label "has target"@en ;
-    IAO:0000115 "An objective, action, plan, program or guideline or mandate sets the target (#959). The explorer shows a record's targets, with progress toward them, in its panel rather than as links."@en ;
+    IAO:0000115 "An objective, action, plan, program or guideline or mandate sets the target."@en ;
+    rdfs:comment "GitHub issues: #959."@en,
+        "The explorer shows a record's targets, with progress toward them, in its panel rather than as links."@en ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( icon:0004000 icon:0006000 icon:0007001 icon:0007002 icon:0007003 ) ] ;
     rdfs:isDefinedBy iconbase:outcomes.owl ;

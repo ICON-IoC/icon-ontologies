@@ -6,7 +6,8 @@
 
 icon:0005100 a owl:ObjectProperty ;
     rdfs:label "has infrastructure type"@en ;
-    IAO:0000115 "Links a place to one of the infrastructure type classes it belongs to. The explorer's way of stating the place's class."@en ;
+    IAO:0000115 "Links a place to one of the infrastructure type classes it belongs to."@en ;
+    rdfs:comment "The explorer's way of stating the place's class."@en ;
     rdfs:domain icon:0005000 ;
     rdfs:isDefinedBy iconbase:infrastructure.owl ;
     owl:inverseOf icon:0005101 .

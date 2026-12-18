@@ -12,7 +12,7 @@ title: ICON Projects ontology
 description: 'Conservation projects: bounded efforts with a lead, partners and funders that restore, protect,
   acquire, study or manage something in a place. Covers project types and the links of a project to programs
   and to the places it works on.'
-version: '2026-11-21'
+version: '2026-12-18'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -128,8 +128,9 @@ slots:
   has_project_type:
     slot_uri: ICON:0003100
     title: has project type
-    description: Links a project to one of the project type classes it belongs to. The explorer's way
-      of stating the project's class.
+    description: Links a project to one of the project type classes it belongs to.
+    comments:
+    - The explorer's way of stating the project's class.
     annotations:
       runtime: phrase "has project type"
     domain: ConservationProject

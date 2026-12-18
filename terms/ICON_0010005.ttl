@@ -9,8 +9,9 @@
 
 icon:0010005 a owl:Class ;
     rdfs:label "electoral district"@en ;
-    IAO:0000115 "An area whose voters elect an official to a legislature or a county board: a California State Assembly, State Senate, congressional or county supervisorial district (#1432)."@en ;
-    rdfs:comment "A district is linked to the counties, ecoregion sections, subbasins, watersheds and other districts it overlaps, and to the places it holds part of, by intersects."@en ;
+    IAO:0000115 "An area whose voters elect an official to a legislature or a county board: a California State Assembly, State Senate, congressional or county supervisorial district."@en ;
+    rdfs:comment "A district is linked to the counties, ecoregion sections, subbasins, watersheds and other districts it overlaps, and to the places it holds part of, by intersects."@en,
+        "GitHub issues: #1432."@en ;
     rdfs:isDefinedBy iconbase:places.owl ;
     rdfs:subClassOf ENVO:00000004 ;
     skos:closeMatch schema:AdministrativeArea .

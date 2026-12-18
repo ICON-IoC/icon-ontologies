@@ -15,7 +15,7 @@ title: ICON Core ontology
 description: 'The shared top of the ICON ontologies: the broad kinds of record (agent, endeavor, place,
   information resource, planning element), the involvement and funding links every kind of record uses,
   and the annotation properties the other modules share. Every other module builds on it.'
-version: '2026-11-21'
+version: '2026-12-18'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string

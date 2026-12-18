@@ -380,7 +380,8 @@ RO:0002608 a owl:ObjectProperty ;
 
 icon:0001100 a owl:ObjectProperty ;
     rdfs:label "has org type"@en ;
-    IAO:0000115 "Links an organization to one of the organization type classes it belongs to. The explorer's way of stating the organization's class."@en ;
+    IAO:0000115 "Links an organization to one of the organization type classes it belongs to."@en ;
+    rdfs:comment "The explorer's way of stating the organization's class."@en ;
     rdfs:domain OBI:0000245 ;
     rdfs:isDefinedBy iconbase:organizations.owl ;
     owl:inverseOf icon:0001101 .
@@ -394,7 +395,8 @@ icon:0001101 a owl:ObjectProperty ;
 
 icon:0001103 a owl:ObjectProperty ;
     rdfs:label "is member of"@en ;
-    IAO:0000115 "An organization belongs to a coalition, association or partnership as a member while keeping its own identity. A kind of part of in the explorer."@en ;
+    IAO:0000115 "An organization belongs to a coalition, association or partnership as a member while keeping its own identity."@en ;
+    rdfs:comment "A kind of part of in the explorer."@en ;
     rdfs:domain OBI:0000245 ;
     rdfs:isDefinedBy iconbase:organizations.owl ;
     rdfs:range OBI:0000245 ;
@@ -453,9 +455,10 @@ icon:0001108 a owl:ObjectProperty ;
 icon:0001109 a owl:FunctionalProperty,
         owl:ObjectProperty ;
     rdfs:label "located in county"@en ;
-    IAO:0000115 "The county that holds the organization's headquarters, main office or seat. An organization is located in at most one county, and may operate in many (#949)."@en ;
+    IAO:0000115 "The county that holds the organization's headquarters, main office or seat. An organization is located in at most one county, and may operate in many."@en ;
     oboInOwl:hasDbXref "Wikidata:P159" ;
-    rdfs:comment "Every local government is located in one county. A city's is the county the city lies in, a county government's is its own county, and a special district's or regional agency's is the county of its main office. Located in county is a kind of located in area, so the organization also operates in the county."@en ;
+    rdfs:comment "Every local government is located in one county. A city's is the county the city lies in, a county government's is its own county, and a special district's or regional agency's is the county of its main office. Located in county is a kind of located in area, so the organization also operates in the county."@en,
+        "GitHub issues: #949."@en ;
     rdfs:domain OBI:0000245 ;
     rdfs:isDefinedBy iconbase:organizations.owl ;
     rdfs:range icon:0010000 ;
@@ -475,9 +478,10 @@ icon:0001110 a owl:ObjectProperty ;
 icon:0001111 a owl:FunctionalProperty,
         owl:ObjectProperty ;
     rdfs:label "located in ecoregion"@en ;
-    IAO:0000115 "The ecoregion section that holds the organization's headquarters, main office or seat. An organization is located in at most one ecoregion section, and may work in many (#949)."@en ;
+    IAO:0000115 "The ecoregion section that holds the organization's headquarters, main office or seat. An organization is located in at most one ecoregion section, and may work in many."@en ;
     oboInOwl:hasDbXref "Wikidata:P159" ;
-    rdfs:comment "Every local government is located in one ecoregion section, the one its headquarters point lies in. Located in ecoregion is a kind of in ecoregion, so a question about the local governments in an ecoregion finds it."@en ;
+    rdfs:comment "Every local government is located in one ecoregion section, the one its headquarters point lies in. Located in ecoregion is a kind of in ecoregion, so a question about the local governments in an ecoregion finds it."@en,
+        "GitHub issues: #949."@en ;
     rdfs:domain OBI:0000245 ;
     rdfs:isDefinedBy iconbase:organizations.owl ;
     rdfs:range ENVO:01000276 ;
@@ -497,7 +501,7 @@ icon:0001112 a owl:ObjectProperty ;
 
 icon:0010100 a owl:ObjectProperty ;
     rdfs:label "operates in"@en ;
-    IAO:0000115 "The record works in, covers or is about the area. A county cell of All in a workbook links the record to statewide instead."@en ;
+    IAO:0000115 "The record works in, covers or is about the area."@en ;
     rdfs:isDefinedBy iconbase:places.owl .
 
 icon:0010104 a owl:ObjectProperty ;
@@ -579,7 +583,8 @@ icon:0001005 a owl:Class ;
 
 icon:0001020 a owl:Class ;
     rdfs:label "organizational activity"@en ;
-    IAO:0000115 "A kind of work an organization carries out, from the Terms sheet's organization activities. An organization is linked to the kinds it is capable of."@en ;
+    IAO:0000115 "A kind of work an organization carries out. An organization is linked to the kinds it is capable of."@en ;
+    rdfs:comment "Values come from the PPOD Terms sheet's organization activities."@en ;
     rdfs:isDefinedBy iconbase:organizations.owl ;
     rdfs:subClassOf COB:0000082 .
 
@@ -606,6 +611,6 @@ iconbase:organizations.owl a owl:Ontology ;
     rdfs:comment "Existing ontologies used. Reused: Ontology for Biomedical Investigations, Relation Ontology. Built on: Basic Formal Ontology, Core Ontology for Biology and Biomedicine, Environment Ontology, Geographical Entity Ontology, Ontology for Biomedical Investigations, Relation Ontology. Mapped to: Dublin Core terms, FOAF, Ontology for Biomedical Investigations, W3C Organization Ontology, schema.org."@en ;
     rdfs:seeAlso iconbase:core.owl,
         iconbase:places.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-11-21/organizations.owl> ;
-    owl:versionInfo "2026-11-21" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/organizations.owl> ;
+    owl:versionInfo "2026-12-18" .
 

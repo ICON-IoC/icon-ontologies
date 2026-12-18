@@ -623,7 +623,8 @@ icon:0005057 a owl:Class ;
 
 icon:0005100 a owl:ObjectProperty ;
     rdfs:label "has infrastructure type"@en ;
-    IAO:0000115 "Links a place to one of the infrastructure type classes it belongs to. The explorer's way of stating the place's class."@en ;
+    IAO:0000115 "Links a place to one of the infrastructure type classes it belongs to."@en ;
+    rdfs:comment "The explorer's way of stating the place's class."@en ;
     rdfs:domain icon:0005000 ;
     rdfs:isDefinedBy iconbase:infrastructure.owl ;
     owl:inverseOf icon:0005101 .
@@ -896,7 +897,8 @@ icon:0000100 a owl:ObjectProperty ;
 
 icon:0005008 a owl:Class ;
     rdfs:label "GAP status"@en ;
-    IAO:0000115 "How a protected place is managed for biodiversity on the USGS Gap Analysis Project scale, as California's 30x30 Conserved Areas rate it; only GAP 1 and 2 count toward 30x30 (#427)."@en ;
+    IAO:0000115 "How a protected place is managed for biodiversity on the USGS Gap Analysis Project scale, as California's 30x30 Conserved Areas rate it; only GAP 1 and 2 count toward 30x30."@en ;
+    rdfs:comment "GitHub issues: #427."@en ;
     rdfs:isDefinedBy iconbase:infrastructure.owl ;
     rdfs:subClassOf IAO:0000030 .
 
@@ -965,7 +967,8 @@ ENVO:00000070 a owl:Class ;
 
 icon:0005000 a owl:Class ;
     rdfs:label "infrastructure"@en ;
-    IAO:0000115 "A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure in the PPOD model whether built or natural."@en ;
+    IAO:0000115 "A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure whether built or natural."@en ;
+    rdfs:comment "The PPOD model calls these infrastructure."@en ;
     rdfs:isDefinedBy iconbase:infrastructure.owl ;
     rdfs:subClassOf icon:0000012 ;
     skos:closeMatch gsp:Feature .
@@ -984,6 +987,6 @@ iconbase:infrastructure.owl a owl:Ontology ;
     rdfs:comment "Existing ontologies used. Reused: Environment Ontology. Built on: Core Ontology for Biology and Biomedicine, Environment Ontology, Information Artifact Ontology, Ontology for Biomedical Investigations, Relation Ontology. Mapped to: Environment Ontology, GeoSPARQL, Relation Ontology."@en ;
     rdfs:seeAlso iconbase:biodiversity.owl,
         iconbase:core.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-11-21/infrastructure.owl> ;
-    owl:versionInfo "2026-11-21" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/infrastructure.owl> ;
+    owl:versionInfo "2026-12-18" .
 

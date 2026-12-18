@@ -28,7 +28,7 @@ prefixes:
 title: Terms the ICON ontologies reuse
 description: The classes, properties and values the ICON modules reuse from existing ontologies and vocabularies,
   each under its own URI.
-version: '2026-11-21'
+version: '2026-12-18'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -530,9 +530,9 @@ slots:
     slot_uri: dcterms:description
     title: Description
     comments:
-    - What data contains, or what a tool does.
+    - What data contains, what a tool does, or what a project does, in its filing's words.
     annotations:
-      runtime: field data.description; field tool.description
+      runtime: field data.description; field tool.description; field project.description
     range: string
     multivalued: true
   identifier:

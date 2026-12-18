@@ -114,7 +114,7 @@ interpreted by or directly executed by a processing unit.</obo:IAO_0000115>
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0008000">
-    <obo:IAO_0000115 xml:lang="en">Data at any of three levels: a dataset, a database or a data repository. Replaced the PPOD Dataset class.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Data at any of three levels: a dataset, a database or a data repository.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/data.owl"/>
     <rdfs:label xml:lang="en">data resource</rdfs:label>
@@ -128,8 +128,9 @@ interpreted by or directly executed by a processing unit.</obo:IAO_0000115>
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0013000">
-    <obo:IAO_0000115 xml:lang="en">Software people use to plan, assess or track conservation work: a decision-support tool, a map viewer, a dashboard, a calculator or model, a software package or an identification key. A site whose main job is holding and serving data is a data repository, not a tool; a tool that works with such data links to it. Read from the master PPOD workbook's Tools sheet.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Software people use to plan, assess or track conservation work: a decision-support tool, a map viewer, a dashboard, a calculator or model, a software package, an identification key or a data management tool. A site whose main job is holding and serving data is a data repository, not a tool; a tool that works with such data links to it.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Read from the master PPOD workbook's Tools sheet.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/tools.owl"/>
     <rdfs:label xml:lang="en">tool</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000010"/>
@@ -182,6 +183,14 @@ interpreted by or directly executed by a processing unit.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/tools.owl"/>
     <rdfs:label xml:lang="en">identification key</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0013000"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0013008">
+    <obo:IAO_0000115 xml:lang="en">A web application for querying, downloading, checking or submitting data held in a data repository or database, rather than for viewing it on a map or deciding where to act. Examples: CEDEN Query Tool, SWAMP Data Checker.</obo:IAO_0000115>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Added for CEDEN's query tool and the SWAMP data checker (#1759).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/tools.owl"/>
+    <rdfs:label xml:lang="en">data management tool</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0013000"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0013010">
@@ -294,8 +303,9 @@ interpreted by or directly executed by a processing unit.</obo:IAO_0000115>
     <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0013100"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0013102">
-    <obo:IAO_0000115 xml:lang="en">The tool creates or serves this data: the layers a map viewer publishes, the estimates a calculator outputs. The workbook's outDataset column.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">The tool creates or serves this data: the layers a map viewer publishes, the estimates a calculator outputs.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">The workbook's outDataset column.</rdfs:comment>
     <rdfs:domain rdf:resource="https://w3id.org/icon-ioc/ICON_0013000"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/tools.owl"/>
     <rdfs:label xml:lang="en">produces</rdfs:label>
@@ -379,7 +389,7 @@ interpreted by or directly executed by a processing unit.</obo:IAO_0000115>
     <rdfs:comment xml:lang="en">Existing ontologies used. Built on: Dublin Core terms, Information Artifact Ontology. Mapped to: PROV-O (W3C provenance), schema.org.</rdfs:comment>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/core.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/data.owl"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-11-21/tools.owl"/>
-    <owl:versionInfo>2026-11-21</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/tools.owl"/>
+    <owl:versionInfo>2026-12-18</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

@@ -12,7 +12,7 @@ title: ICON Guidelines and mandates ontology
 description: 'Laws, regulations, executive orders, agreements, certifications and guidelines that require,
   allow, fund or shape conservation work, and the ways organizations stand toward them: bound by, implementing,
   enforcing, issuing, certified by.'
-version: '2026-11-21'
+version: '2026-12-18'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -22,6 +22,7 @@ imports:
 - linkml:types
 - icon-external
 - icon-core
+- icon-infrastructure
 - icon-projects
 classes:
   GuidelineOrMandate:
@@ -115,8 +116,9 @@ slots:
   has_instrument_type:
     slot_uri: ICON:0006100
     title: has instrument type
-    description: Links a guideline or mandate to one of the instrument type classes it belongs to. The
-      explorer's way of stating its class.
+    description: Links a guideline or mandate to one of the instrument type classes it belongs to.
+    comments:
+    - The explorer's way of stating its class.
     annotations:
       runtime: phrase "has instrument type"
     domain: GuidelineOrMandate
@@ -379,6 +381,31 @@ slots:
     - GuidelineOrMandate
     range: ConservationProject
     inverse: is_authorized_under
+    multivalued: true
+  applies_at_site:
+    slot_uri: ICON:0006125
+    title: applies at site
+    description: A place a guideline or mandate governs by name, such as the creek a water accord allocates,
+      the lake a restoration act funds work at, or the harbor a TMDL sets limits for.
+    annotations:
+      runtime: phrase "applies at site"
+    domain: GuidelineOrMandate
+    domain_of:
+    - GuidelineOrMandate
+    range: Infrastructure
+    inverse: is_governed_by
+    multivalued: true
+  is_governed_by:
+    slot_uri: ICON:0006126
+    title: is governed by
+    description: The reverse of applies at site.
+    annotations:
+      runtime: phrase "is governed by"
+    domain: Infrastructure
+    domain_of:
+    - Infrastructure
+    range: GuidelineOrMandate
+    inverse: applies_at_site
     multivalued: true
 enums:
   GovernmentLevelEnum:

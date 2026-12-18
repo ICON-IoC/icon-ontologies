@@ -10,7 +10,7 @@ title: ICON Plans ontology
 description: 'Conservation plans, such as species recovery plans, with their objectives and actions: who
   issues a plan, which sites and taxa it covers, which actions serve which objectives, and who leads or
   takes part in each action.'
-version: '2026-11-21'
+version: '2026-12-18'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -768,12 +768,27 @@ classes:
     annotations:
       runtime: term PlanType "Trail master plan"
     is_a: ConservationPlan
+  RegionalSciencePlan:
+    class_uri: ICON:0007126
+    title: regional science plan
+    description: 'A plan for the science of one region, written by the science program of a regional agency
+      with the scientists, agencies, tribes, and organizations working there, that sets the vision, principles,
+      and approaches for conducting, coordinating, funding, and communicating that science so it informs
+      management, and lists actions for the whole science community without assigning them to one body.
+      It is guidance and binds no one; a shorter science agenda usually sets the near-term research priorities.
+      Example: the 2026 Delta Science Plan, by the Delta Stewardship Council''s Delta Science Program.'
+    comments:
+    - Added for the 2026 Delta Science Plan (#1743).
+    annotations:
+      runtime: term PlanType "Regional science plan"
+    is_a: ConservationPlan
 slots:
   has_plan_type:
     slot_uri: ICON:0007100
     title: has plan type
-    description: Links a plan to one of the plan type classes it belongs to. The explorer's way of stating
-      the plan's class.
+    description: Links a plan to one of the plan type classes it belongs to.
+    comments:
+    - The explorer's way of stating the plan's class.
     annotations:
       runtime: phrase "has plan type"
     domain: ConservationPlan
@@ -990,9 +1005,10 @@ slots:
     slot_uri: ICON:0007118
     title: has role in
     description: 'An organization has a part in the plan because one of the plan''s actions, at any depth,
-      is led by it or involves it. Never stated in the sources: the explorer''s plan role rule derives
-      it.'
+      is led by it or involves it. Never stated in the sources: it is derived from the plan''s action
+      links.'
     comments:
+    - The explorer's plan role rule derives it.
     - OWL cannot restrict a property chain to plans and organizations, so the rule is kept in the explorer's
       reasoner (static/rdf.js, ppod:planRole) and described here.
     annotations:

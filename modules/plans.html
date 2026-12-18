@@ -82,7 +82,7 @@ footer { font-size: 13px; color: var(--muted); }
     <p>Conservation plans, such as species recovery plans, with their objectives and actions: who issues a plan, which sites and taxa it covers, which actions serve which objectives, and who leads or takes part in each action.</p>
     <dl class="facts-list">
       <dt>Ontology IRI</dt><dd><code>https://w3id.org/icon-ioc/plans.owl</code></dd>
-      <dt>This release</dt><dd><code>https://w3id.org/icon-ioc/releases/2026-11-21/plans.owl</code></dd>
+      <dt>This release</dt><dd><code>https://w3id.org/icon-ioc/releases/2026-12-18/plans.owl</code></dd>
       <dt>Own term IDs</dt><dd>ICON:0007000 to ICON:0007999</dd>
       <dt>Files</dt><dd><a href="../icon-plans.ttl">Turtle</a>, <a href="../icon-plans.owl">RDF/XML</a>, <a href="../linkml/icon-plans.yaml">LinkML</a>, <a href="../guides/plans.md">guide (Markdown)</a></dd>
       
@@ -530,11 +530,18 @@ footer { font-size: 13px; color: var(--muted); }
           <td>A plan for a regional trail system that sets its alignment, the standards and process for designating segments, and how the segments are funded, built, operated, and maintained by the agencies along it. Example: the Great California Delta Trail Master Plan, by the Delta Protection Commission.</td>
         </tr>
       
+        <tr id="ICON_0007126">
+          <td><a href="../terms/ICON_0007126.html">regional science plan</a></td>
+          <td>class</td>
+          <td><code>ICON:0007126</code></td>
+          <td>A plan for the science of one region, written by the science program of a regional agency with the scientists, agencies, tribes, and organizations working there, that sets the vision, principles, and approaches for conducting, coordinating, funding, and communicating that science so it informs management, and lists actions for the whole science community without assigning them to one body. It is guidance and binds no one; a shorter science agenda usually sets the near-term research priorities. Example: the 2026 Delta Science Plan, by the Delta Stewardship Council&#39;s Delta Science Program.</td>
+        </tr>
+      
         <tr id="ICON_0007100">
           <td><a href="../terms/ICON_0007100.html">has plan type</a></td>
           <td>relation</td>
           <td><code>ICON:0007100</code></td>
-          <td>Links a plan to one of the plan type classes it belongs to. The explorer&#39;s way of stating the plan&#39;s class.</td>
+          <td>Links a plan to one of the plan type classes it belongs to.</td>
         </tr>
       
         <tr id="ICON_0007101">
@@ -660,7 +667,7 @@ footer { font-size: 13px; color: var(--muted); }
           <td><a href="../terms/ICON_0007118.html">has role in</a></td>
           <td>relation</td>
           <td><code>ICON:0007118</code></td>
-          <td>An organization has a part in the plan because one of the plan&#39;s actions, at any depth, is led by it or involves it. Never stated in the sources: the explorer&#39;s plan role rule derives it.</td>
+          <td>An organization has a part in the plan because one of the plan&#39;s actions, at any depth, is led by it or involves it. Never stated in the sources: it is derived from the plan&#39;s action links.</td>
         </tr>
       
         <tr id="ICON_0007119">
@@ -767,7 +774,7 @@ footer { font-size: 13px; color: var(--muted); }
   </section>
 
   <footer>
-    <p>ICON ontologies, version 2026-11-21. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: attribute as "Internet of Conservation, Information for the Conservation of Nature (ICON), CC BY 4.0". The ICON names and logos are not covered by that license.</p>
+    <p>ICON ontologies, version 2026-12-18. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: attribute as "Internet of Conservation, Information for the Conservation of Nature (ICON), CC BY 4.0". The ICON names and logos are not covered by that license.</p>
   </footer>
 </div>
 </body>

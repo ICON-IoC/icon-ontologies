@@ -3,7 +3,7 @@
 Peer-reviewed papers and technical reports: authors, publishers and sponsors, what a work describes, which data it uses, which works it cites, and where its study was done.
 
 - Files: `icon-publications.ttl` (Turtle) and `icon-publications.owl` (RDF/XML), built from `src/publications.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/publications.owl`; this release `https://w3id.org/icon-ioc/releases/2026-11-21/publications.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/publications.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/publications.owl`.
 - Its own terms are numbered ICON:0009000 to ICON:0009999.
 
 ## Existing ontologies used
@@ -35,7 +35,7 @@ Peer-reviewed papers and technical reports: authors, publishers and sponsors, wh
 
 | Term | ID | Is a | Definition | Explorer |
 |---|---|---|---|---|
-| paper or report | `ICON:0009000` | information resource (Core), document (`IAO:0000310`) | A written work that reports research, monitoring or assessment: a peer-reviewed paper or a technical report. Shown in the explorer as Papers & reports. close match Document (`bibo:Document`); close match work (`fabio:Work`); close match CreativeWork (`schema:CreativeWork`). | class Publication; vocab PublicationType |
+| paper or report | `ICON:0009000` | information resource (Core), document (`IAO:0000310`) | A written work that reports research, monitoring or assessment: a peer-reviewed paper or a technical report. close match Document (`bibo:Document`); close match work (`fabio:Work`); close match CreativeWork (`schema:CreativeWork`). | class Publication; vocab PublicationType |
 | peer-reviewed paper | `ICON:0009001` | paper or report, journal article (`IAO:0000013`) | An article that independent experts reviewed before a journal or conference published it. A work counts as one only if its journal certainly peer-reviewed it. close match Academic Article (`bibo:AcademicArticle`); close match journal article (`fabio:JournalArticle`); close match ScholarlyArticle (`schema:ScholarlyArticle`). | term Peer-reviewed paper |
 | technical report | `ICON:0009002` | paper or report, report (`IAO:0000088`) | A report an agency, organization or research group issues itself on a study, a monitoring program, an assessment or a project's results, usually in a numbered series. It may or may not have been reviewed. close match Report (`bibo:Report`); close match technical report (`fabio:TechnicalReport`); close match Report (`schema:Report`). | term Technical report |
 | publication availability | `ICON:0009010` | information content entity (`IAO:0000030`) | Who can read a paper or report. Values follow the open-access status Unpaywall and Crossref report. |  |
@@ -44,7 +44,7 @@ Peer-reviewed papers and technical reports: authors, publishers and sponsors, wh
 
 | Relation | ID | Reverse | From → to | Definition | Explorer |
 |---|---|---|---|---|---|
-| has publication type | `ICON:0009100` | is publication type of | paper or report → any | Links a paper or report to the class it belongs to: peer-reviewed paper or technical report. The explorer's way of stating its class. | phrase has publication type |
+| has publication type | `ICON:0009100` | is publication type of | paper or report → any | Links a paper or report to the class it belongs to: peer-reviewed paper or technical report. | phrase has publication type |
 | is publication type of | `ICON:0009101` | has publication type | any → any | The reverse of has publication type. | phrase is publication type of |
 | authored by | `ICON:0009102` | authored | paper or report → agent (Core) | A person or organization that wrote the work. The full author list as printed is the authors attribute, since most authors have no record of their own. close match Creator (`dcterms:creator`); close match author (`schema:author`). Kind of: is involved with (Core). | phrase authored by |
 | authored | `ICON:0009103` | authored by | any → any | The reverse of authored by. Kind of: is involved with (Core). | phrase authored |
@@ -52,7 +52,7 @@ Peer-reviewed papers and technical reports: authors, publishers and sponsors, wh
 | commissioned | `ICON:0009105` | commissioned by | any → any | The reverse of commissioned by. Kind of: is involved with (Core). | phrase commissioned |
 | describes | `ICON:0009106` | is described by | paper or report → any | The work is about this project, program, organization or data resource: it reports, evaluates or documents it. A data paper describes its dataset. close match describes (`cito:describes`); close match about (`schema:about`). Kind of: is about (`IAO:0000136`). | phrase describes |
 | is described by | `ICON:0009107` | describes | any → any | The reverse of describes. | phrase is described by |
-| uses data from | `ICON:0009108` | provides data for | paper or report, tool (Tools) → data resource (Data) | The work's analysis, or the tool, draws on this dataset, database or repository. For a tool, the workbook's inDataset column. close match uses data from (`cito:usesDataFrom`); close match isBasedOn (`schema:isBasedOn`). | phrase uses data from |
+| uses data from | `ICON:0009108` | provides data for | paper or report, tool (Tools) → data resource (Data) | The work's analysis, or the tool, draws on this dataset, database or repository. close match uses data from (`cito:usesDataFrom`); close match isBasedOn (`schema:isBasedOn`). | phrase uses data from |
 | provides data for | `ICON:0009109` | uses data from | any → any | The reverse of uses data from. close match provides data for (`cito:providesDataFor`). | phrase provides data for |
 | cites | `ICON:0009110` | is cited by | paper or report → paper or report | The work cites another paper or report in the graph. exact match cites (`cito:cites`); close match citation (`schema:citation`). | phrase cites |
 | is cited by | `ICON:0009111` | cites | any → any | The reverse of cites. exact match is cited by (`cito:isCitedBy`). | phrase is cited by |

@@ -6,7 +6,8 @@
 
 icon:0004100 a owl:ObjectProperty ;
     rdfs:label "has program type"@en ;
-    IAO:0000115 "Links a program to one of the program type classes it belongs to. The explorer's way of stating the program's class."@en ;
+    IAO:0000115 "Links a program to one of the program type classes it belongs to."@en ;
+    rdfs:comment "The explorer's way of stating the program's class."@en ;
     rdfs:domain icon:0004000 ;
     rdfs:isDefinedBy iconbase:programs.owl ;
     owl:inverseOf icon:0004101 .

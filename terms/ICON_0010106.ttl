@@ -6,7 +6,8 @@
 
 icon:0010106 a owl:ObjectProperty ;
     rdfs:label "covers"@en ;
-    IAO:0000115 "The record's area takes in the area. Listed with the place links since the explorer's phrase table began (#35); no link uses it at present."@en ;
+    IAO:0000115 "The record's area takes in the area."@en ;
+    rdfs:comment "Listed with the place links since the explorer's phrase table began (#35); no link uses it at present."@en ;
     rdfs:isDefinedBy iconbase:places.owl ;
     owl:inverseOf icon:0010107 .
 

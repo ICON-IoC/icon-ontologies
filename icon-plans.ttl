@@ -438,6 +438,13 @@ icon:0007125 a owl:Class ;
     rdfs:isDefinedBy iconbase:plans.owl ;
     rdfs:subClassOf icon:0007001 .
 
+icon:0007126 a owl:Class ;
+    rdfs:label "regional science plan"@en ;
+    IAO:0000115 "A plan for the science of one region, written by the science program of a regional agency with the scientists, agencies, tribes, and organizations working there, that sets the vision, principles, and approaches for conducting, coordinating, funding, and communicating that science so it informs management, and lists actions for the whole science community without assigning them to one body. It is guidance and binds no one; a shorter science agenda usually sets the near-term research priorities. Example: the 2026 Delta Science Plan, by the Delta Stewardship Council's Delta Science Program."@en ;
+    rdfs:comment "Added for the 2026 Delta Science Plan (#1743)."@en ;
+    rdfs:isDefinedBy iconbase:plans.owl ;
+    rdfs:subClassOf icon:0007001 .
+
 icon:0007200 a owl:DatatypeProperty ;
     rdfs:label "plan status"@en ;
     IAO:0000115 "Where the plan stands: draft, final, revised, under review."@en ;
@@ -556,7 +563,8 @@ icon:0006113 a owl:ObjectProperty ;
 
 icon:0007100 a owl:ObjectProperty ;
     rdfs:label "has plan type"@en ;
-    IAO:0000115 "Links a plan to one of the plan type classes it belongs to. The explorer's way of stating the plan's class."@en ;
+    IAO:0000115 "Links a plan to one of the plan type classes it belongs to."@en ;
+    rdfs:comment "The explorer's way of stating the plan's class."@en ;
     rdfs:domain icon:0007001 ;
     rdfs:isDefinedBy iconbase:plans.owl ;
     owl:inverseOf icon:0007101 .
@@ -686,8 +694,9 @@ icon:0007116 a owl:ObjectProperty ;
 
 icon:0007118 a owl:ObjectProperty ;
     rdfs:label "has role in"@en ;
-    IAO:0000115 "An organization has a part in the plan because one of the plan's actions, at any depth, is led by it or involves it. Never stated in the sources: the explorer's plan role rule derives it."@en ;
-    rdfs:comment "OWL cannot restrict a property chain to plans and organizations, so the rule is kept in the explorer's reasoner (static/rdf.js, ppod:planRole) and described here."@en ;
+    IAO:0000115 "An organization has a part in the plan because one of the plan's actions, at any depth, is led by it or involves it. Never stated in the sources: it is derived from the plan's action links."@en ;
+    rdfs:comment "OWL cannot restrict a property chain to plans and organizations, so the rule is kept in the explorer's reasoner (static/rdf.js, ppod:planRole) and described here."@en,
+        "The explorer's plan role rule derives it."@en ;
     rdfs:isDefinedBy iconbase:plans.owl ;
     rdfs:range icon:0007001 ;
     owl:inverseOf icon:0007119 .
@@ -773,7 +782,7 @@ icon:0007002 a owl:Class ;
 
 icon:0005000 a owl:Class ;
     rdfs:label "infrastructure"@en ;
-    IAO:0000115 "A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure in the PPOD model whether built or natural."@en ;
+    IAO:0000115 "A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure whether built or natural."@en ;
     rdfs:isDefinedBy iconbase:infrastructure.owl ;
     rdfs:subClassOf icon:0000012 .
 
@@ -807,6 +816,6 @@ iconbase:plans.owl a owl:Ontology ;
     rdfs:seeAlso iconbase:core.owl,
         iconbase:infrastructure.owl,
         iconbase:mandates.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-11-21/plans.owl> ;
-    owl:versionInfo "2026-11-21" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/plans.owl> ;
+    owl:versionInfo "2026-12-18" .
 

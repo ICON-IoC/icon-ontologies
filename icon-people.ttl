@@ -291,8 +291,9 @@ icon:0002105 a owl:ObjectProperty ;
 
 icon:0002106 a owl:ObjectProperty ;
     rdfs:label "represents"@en ;
-    IAO:0000115 "An elected official holds the seat of the district: a member of the State Assembly or State Senate, a member of Congress, or a county supervisor. A U.S. senator represents the whole state (#1432)."@en ;
-    rdfs:comment "The office and party are the link's role title, and the year the person took the seat is the link's start."@en ;
+    IAO:0000115 "An elected official holds the seat of the district: a member of the State Assembly or State Senate, a member of Congress, or a county supervisor. A U.S. senator represents the whole state."@en ;
+    rdfs:comment "GitHub issues: #1432."@en,
+        "The office and party are the link's role title, and the year the person took the seat is the link's start."@en ;
     rdfs:domain NCBITaxon:9606 ;
     rdfs:isDefinedBy iconbase:people.owl ;
     rdfs:range [ a owl:Class ;
@@ -310,7 +311,7 @@ icon:0002107 a owl:ObjectProperty ;
 
 icon:0011108 a owl:ObjectProperty ;
     rdfs:label "has broader habitat type"@en ;
-    IAO:0000115 "Links a habitat or vegetation type to a broader one that contains it: an MCV alliance to its USNVC group, a group to its macrogroup, a CMECS unit to the unit above it, a GET functional group to its biome and a biome to its realm, and an alliance or CMECS unit to the one CWHR habitat type it falls in. A record that has the narrower type has the broader one too (#1409, #1410, #1411)."@en ;
+    IAO:0000115 "Links a habitat or vegetation type to a broader one that contains it: an MCV alliance to its USNVC group, a group to its macrogroup, a CMECS unit to the unit above it, a GET functional group to its biome and a biome to its realm, and an alliance or CMECS unit to the one CWHR habitat type it falls in. A record that has the narrower type has the broader one too."@en ;
     rdfs:isDefinedBy iconbase:biodiversity.owl .
 
 icon:0012102 a owl:ObjectProperty ;
@@ -370,7 +371,7 @@ icon:0010003 a owl:Class ;
 
 icon:0010005 a owl:Class ;
     rdfs:label "electoral district"@en ;
-    IAO:0000115 "An area whose voters elect an official to a legislature or a county board: a California State Assembly, State Senate, congressional or county supervisorial district (#1432)."@en ;
+    IAO:0000115 "An area whose voters elect an official to a legislature or a county board: a California State Assembly, State Senate, congressional or county supervisorial district."@en ;
     rdfs:isDefinedBy iconbase:places.owl ;
     rdfs:subClassOf ENVO:00000004 .
 
@@ -388,13 +389,13 @@ icon:0011001 a owl:Class ;
 
 icon:0011004 a owl:Class ;
     rdfs:label "vegetation type"@en ;
-    IAO:0000115 "A unit of vegetation: an alliance of the Manual of California Vegetation, as CDFW's California Natural Communities List names it (such as Valley oak woodland and forest, or Fremont's goldfields - Downingia vernal pools), or a group, macrogroup or division of the US National Vegetation Classification above it (#1409)."@en ;
+    IAO:0000115 "A unit of vegetation: an alliance of the Manual of California Vegetation, as CDFW's California Natural Communities List names it (such as Valley oak woodland and forest, or Fremont's goldfields - Downingia vernal pools), or a group, macrogroup or division of the US National Vegetation Classification above it."@en ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
     rdfs:subClassOf ENVO:01000739 .
 
 icon:0011005 a owl:Class ;
     rdfs:label "coastal and marine habitat type"@en ;
-    IAO:0000115 "A unit of the Coastal and Marine Ecological Classification Standard (CMECS, FGDC-STD-018-2012): a system, subsystem or tidal zone of its Aquatic Setting (such as Estuarine Coastal Intertidal Tidal Zone), or a biotic setting, class, subclass or group of its Biotic Component (such as Seagrass Bed), identified by its CMECS ID (#1410)."@en ;
+    IAO:0000115 "A unit of the Coastal and Marine Ecological Classification Standard (CMECS, FGDC-STD-018-2012): a system, subsystem or tidal zone of its Aquatic Setting (such as Estuarine Coastal Intertidal Tidal Zone), or a biotic setting, class, subclass or group of its Biotic Component (such as Seagrass Bed), identified by its CMECS ID."@en ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
     rdfs:subClassOf ENVO:01000739 .
 
@@ -465,6 +466,6 @@ iconbase:people.owl a owl:Ontology ;
         iconbase:core.owl,
         iconbase:issues.owl,
         iconbase:places.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-11-21/people.owl> ;
-    owl:versionInfo "2026-11-21" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/people.owl> ;
+    owl:versionInfo "2026-12-18" .
 

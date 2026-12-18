@@ -7,7 +7,8 @@
 icon:0010004 a owl:NamedIndividual,
         icon:0010003 ;
     rdfs:label "statewide"@en ;
-    IAO:0000115 "The whole of California. A record that operates, applies or lies statewide is linked to this value rather than to every county, ecoregion, subbasin and watershed (#281)."@en ;
-    rdfs:comment "The explorer's statewide rule derives the record's links to every county and ecoregion when a question needs them. OWL cannot state it, since it turns one link into many by the category of the target."@en ;
+    IAO:0000115 "The whole of California. A record that operates, applies or lies statewide is linked to this value rather than to every county, ecoregion, subbasin and watershed."@en ;
+    rdfs:comment "GitHub issues: #281."@en,
+        "The explorer's statewide rule derives the record's links to every county and ecoregion when a question needs them. OWL cannot state it, since it turns one link into many by the category of the target."@en ;
     rdfs:isDefinedBy iconbase:places.owl .
 

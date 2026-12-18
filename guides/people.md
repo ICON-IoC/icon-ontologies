@@ -3,7 +3,7 @@
 People named in the graph: whom they are affiliated with, whom they are the contact for, and the leadership roles they hold. Names are public; contact details are kept out of the graph's public face and out of this ontology.
 
 - Files: `icon-people.ttl` (Turtle) and `icon-people.owl` (RDF/XML), built from `src/people.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/people.owl`; this release `https://w3id.org/icon-ioc/releases/2026-11-21/people.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/people.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/people.owl`.
 - Its own terms are numbered ICON:0002000 to ICON:0002999.
 
 ## Existing ontologies used
@@ -53,7 +53,7 @@ People named in the graph: whom they are affiliated with, whom they are the cont
 | is contact for | `ICON:0002103` | has contact | any → any | The reverse of has contact. Kind of: is involved with (Core). | phrase is contact for |
 | has expertise in | `ICON:0002104` | is expertise of | Homo sapiens (`NCBITaxon:9606`) → conservation issue (Issues), county (Places), ecoregion (`ENVO:01000276`), taxon (Taxa and habitats), CWHR habitat type (Taxa and habitats), vegetation type (Taxa and habitats), coastal and marine habitat type (Taxa and habitats) | A person knows an issue, a place, a taxon or a habitat type through their work: the projects, programs and plans they lead and the papers and reports they wrote address it, or the source records say so. Expertise is never passed down from the organizations a person belongs to. close match knowsAbout (`schema:knowsAbout`). | phrase has expertise in |
 | is expertise of | `ICON:0002105` | has expertise in | any → any | The reverse of has expertise in. | phrase is expertise of |
-| represents | `ICON:0002106` | is represented by | Homo sapiens (`NCBITaxon:9606`) → electoral district (Places), geographic scope (Places) | An elected official holds the seat of the district: a member of the State Assembly or State Senate, a member of Congress, or a county supervisor. A U.S. senator represents the whole state (#1432). | phrase represents |
+| represents | `ICON:0002106` | is represented by | Homo sapiens (`NCBITaxon:9606`) → electoral district (Places), geographic scope (Places) | An elected official holds the seat of the district: a member of the State Assembly or State Senate, a member of Congress, or a county supervisor. A U.S. senator represents the whole state. | phrase represents |
 | is represented by | `ICON:0002107` | represents | any → any | The reverse of represents. | phrase is represented by |
 
 ## Attributes

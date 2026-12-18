@@ -6,8 +6,9 @@
 
 icon:0007118 a owl:ObjectProperty ;
     rdfs:label "has role in"@en ;
-    IAO:0000115 "An organization has a part in the plan because one of the plan's actions, at any depth, is led by it or involves it. Never stated in the sources: the explorer's plan role rule derives it."@en ;
-    rdfs:comment "OWL cannot restrict a property chain to plans and organizations, so the rule is kept in the explorer's reasoner (static/rdf.js, ppod:planRole) and described here."@en ;
+    IAO:0000115 "An organization has a part in the plan because one of the plan's actions, at any depth, is led by it or involves it. Never stated in the sources: it is derived from the plan's action links."@en ;
+    rdfs:comment "OWL cannot restrict a property chain to plans and organizations, so the rule is kept in the explorer's reasoner (static/rdf.js, ppod:planRole) and described here."@en,
+        "The explorer's plan role rule derives it."@en ;
     rdfs:isDefinedBy iconbase:plans.owl ;
     rdfs:range icon:0007001 ;
     owl:inverseOf icon:0007119 .

@@ -6,7 +6,9 @@
 
 icon:0008010 a owl:Class ;
     rdfs:label "data format"@en ;
-    IAO:0000115 "The form data comes in, from the Terms sheet's dataset types; formats are data types, listed with the kinds of data (#304). DCAT records format on each downloadable distribution; the graph keeps it on the data until a resource has more than one form worth recording."@en ;
+    IAO:0000115 "The form data comes in; formats are data types, listed with the kinds of data. DCAT records format on each downloadable distribution; the graph keeps it on the data until a resource has more than one form worth recording."@en ;
+    rdfs:comment "GitHub issues: #304."@en,
+        "Values come from the PPOD Terms sheet's dataset types."@en ;
     rdfs:isDefinedBy iconbase:data.owl ;
     rdfs:subClassOf icon:0008080 ;
     icon:0000001 "DataCite 4.5: format",

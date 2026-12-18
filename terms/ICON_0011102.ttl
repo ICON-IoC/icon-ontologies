@@ -9,7 +9,8 @@
 
 icon:0011102 a owl:ObjectProperty ;
     rdfs:label "has habitat type"@en ;
-    IAO:0000115 "A CWHR habitat type (#169), vegetation type (#1409) or coastal and marine habitat type (#1410) the record covers, works in or affects."@en ;
+    IAO:0000115 "A CWHR habitat type, vegetation type or coastal and marine habitat type the record covers, works in or affects."@en ;
+    rdfs:comment "GitHub issues: #169, #1409, #1410."@en ;
     rdfs:isDefinedBy iconbase:biodiversity.owl ;
     rdfs:range [ a owl:Class ;
             owl:unionOf ( icon:0011001 icon:0011004 icon:0011005 ) ] ;

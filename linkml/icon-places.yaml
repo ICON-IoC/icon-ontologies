@@ -13,7 +13,7 @@ description: 'The areas records are placed in: California counties, USDA ecoregi
   subbasins and HUC10 watersheds of the USGS Watershed Boundary Dataset, and the State Assembly, State
   Senate, congressional, and county supervisorial districts that elected officials represent, with statewide
   scope, and the links that say a record operates, applies or lies in one of them.'
-version: '2026-11-21'
+version: '2026-12-18'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -55,8 +55,9 @@ classes:
     class_uri: ICON:0010005
     title: electoral district
     description: 'An area whose voters elect an official to a legislature or a county board: a California
-      State Assembly, State Senate, congressional or county supervisorial district (#1432).'
+      State Assembly, State Senate, congressional or county supervisorial district.'
     comments:
+    - 'GitHub issues: #1432.'
     - A district is linked to the counties, ecoregion sections, subbasins, watersheds and other districts
       it overlaps, and to the places it holds part of, by intersects.
     close_mappings:
@@ -106,9 +107,9 @@ slots:
   operates_in:
     slot_uri: ICON:0010100
     title: operates in
-    description: The record works in, covers or is about the area. A county cell of All in a workbook
-      links the record to statewide instead.
+    description: The record works in, covers or is about the area.
     comments:
+    - A county cell of All in a workbook links the record to statewide instead.
     - 'The chains are two of the explorer''s rules. Place roll-up: working on a place located in an area
       means operating in that area. Place containment: operating in an area means operating in every area
       that contains it.'
@@ -180,8 +181,9 @@ slots:
   covers:
     slot_uri: ICON:0010106
     title: covers
-    description: The record's area takes in the area. Listed with the place links since the explorer's
-      phrase table began (#35); no link uses it at present.
+    description: The record's area takes in the area.
+    comments:
+    - Listed with the place links since the explorer's phrase table began (#35); no link uses it at present.
     annotations:
       runtime: phrase "covers"
     range: uriorcurie
@@ -273,8 +275,9 @@ enums:
       statewide:
         meaning: ICON:0010004
         description: The whole of California. A record that operates, applies or lies statewide is linked
-          to this value rather than to every county, ecoregion, subbasin and watershed (#281).
+          to this value rather than to every county, ecoregion, subbasin and watershed.
         comments:
+        - 'GitHub issues: #281.'
         - The explorer's statewide rule derives the record's links to every county and ecoregion when
           a question needs them. OWL cannot state it, since it turns one link into many by the category
           of the target.

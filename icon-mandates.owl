@@ -102,6 +102,13 @@
     <rdfs:label xml:lang="en">endeavor</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/COB_0000082"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0000012">
+    <obo:IAO_0000115 xml:lang="en">A part of the landscape or a structure in it that records can be located at, worked on or bounded by: a river, a reserve, a dam, a crossing structure.</obo:IAO_0000115>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/core.owl"/>
+    <rdfs:label xml:lang="en">place</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000004"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0000100">
     <obo:IAO_0000115 xml:lang="en">A link between two records that work together or affect one another. Every more specific involvement link (leads, funds, manages, uses, is partner of and others) implies it.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -114,6 +121,13 @@
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/projects.owl"/>
     <rdfs:label xml:lang="en">conservation project</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0000011"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0005000">
+    <obo:IAO_0000115 xml:lang="en">A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure whether built or natural.</obo:IAO_0000115>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
+    <rdfs:label xml:lang="en">infrastructure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0000012"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0006000">
     <obo:IAO_0000115 xml:lang="en">A directive that requires, allows, funds or shapes conservation work: a law, regulation, executive order, agreement, certification standard or guideline. Some bind; others only advise.</obo:IAO_0000115>
@@ -225,8 +239,9 @@
     <rdfs:label xml:lang="en">international level</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0006100">
-    <obo:IAO_0000115 xml:lang="en">Links a guideline or mandate to one of the instrument type classes it belongs to. The explorer's way of stating its class.</obo:IAO_0000115>
+    <obo:IAO_0000115 xml:lang="en">Links a guideline or mandate to one of the instrument type classes it belongs to.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">The explorer's way of stating its class.</rdfs:comment>
     <rdfs:domain rdf:resource="https://w3id.org/icon-ioc/ICON_0006000"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/mandates.owl"/>
     <rdfs:label xml:lang="en">has instrument type</rdfs:label>
@@ -421,6 +436,24 @@
     <rdfs:range rdf:resource="https://w3id.org/icon-ioc/ICON_0003000"/>
     <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0006123"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0006125">
+    <obo:IAO_0000115 xml:lang="en">A place a guideline or mandate governs by name, such as the creek a water accord allocates, the lake a restoration act funds work at, or the harbor a TMDL sets limits for.</obo:IAO_0000115>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/icon-ioc/ICON_0006000"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/mandates.owl"/>
+    <rdfs:label xml:lang="en">applies at site</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/icon-ioc/ICON_0005000"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0006126"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0006126">
+    <obo:IAO_0000115 xml:lang="en">The reverse of applies at site.</obo:IAO_0000115>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/icon-ioc/ICON_0005000"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/mandates.owl"/>
+    <rdfs:label xml:lang="en">is governed by</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/icon-ioc/ICON_0006000"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0006125"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/mandates.owl">
     <dcterms:creator>Internet of Conservation (ICON)</dcterms:creator>
     <dcterms:description xml:lang="en">Laws, regulations, executive orders, agreements, certifications and guidelines that require, allow, fund or shape conservation work, and the ways organizations stand toward them: bound by, implementing, enforcing, issuing, certified by.</dcterms:description>
@@ -434,8 +467,9 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:comment xml:lang="en">Existing ontologies used. Built on: Information Artifact Ontology, Ontology for Biomedical Investigations. Mapped to: European Legislation Identifier (ELI), Ontology of Medically Related Social Entities, schema.org.</rdfs:comment>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/core.owl"/>
+    <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/projects.owl"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-11-21/mandates.owl"/>
-    <owl:versionInfo>2026-11-21</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/mandates.owl"/>
+    <owl:versionInfo>2026-12-18</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

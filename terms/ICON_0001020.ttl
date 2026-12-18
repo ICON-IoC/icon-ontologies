@@ -7,7 +7,8 @@
 
 icon:0001020 a owl:Class ;
     rdfs:label "organizational activity"@en ;
-    IAO:0000115 "A kind of work an organization carries out, from the Terms sheet's organization activities. An organization is linked to the kinds it is capable of."@en ;
+    IAO:0000115 "A kind of work an organization carries out. An organization is linked to the kinds it is capable of."@en ;
+    rdfs:comment "Values come from the PPOD Terms sheet's organization activities."@en ;
     rdfs:isDefinedBy iconbase:organizations.owl ;
     rdfs:subClassOf COB:0000082 .
 

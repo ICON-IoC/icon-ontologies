@@ -10,7 +10,8 @@
 
 icon:0009108 a owl:ObjectProperty ;
     rdfs:label "uses data from"@en ;
-    IAO:0000115 "The work's analysis, or the tool, draws on this dataset, database or repository. For a tool, the workbook's inDataset column."@en ;
+    IAO:0000115 "The work's analysis, or the tool, draws on this dataset, database or repository."@en ;
+    rdfs:comment "For a tool, the workbook's inDataset column."@en ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( icon:0009000 icon:0013000 ) ] ;
     rdfs:isDefinedBy iconbase:publications.owl ;

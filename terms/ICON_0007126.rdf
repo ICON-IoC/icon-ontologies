@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:obo="http://purl.obolibrary.org/obo/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0007126">
+    <obo:IAO_0000115 xml:lang="en">A plan for the science of one region, written by the science program of a regional agency with the scientists, agencies, tribes, and organizations working there, that sets the vision, principles, and approaches for conducting, coordinating, funding, and communicating that science so it informs management, and lists actions for the whole science community without assigning them to one body. It is guidance and binds no one; a shorter science agenda usually sets the near-term research priorities. Example: the 2026 Delta Science Plan, by the Delta Stewardship Council's Delta Science Program.</obo:IAO_0000115>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Added for the 2026 Delta Science Plan (#1743).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/plans.owl"/>
+    <rdfs:label xml:lang="en">regional science plan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0007001"/>
+  </rdf:Description>
+</rdf:RDF>

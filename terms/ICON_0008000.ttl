@@ -10,7 +10,8 @@
 
 icon:0008000 a owl:Class ;
     rdfs:label "data resource"@en ;
-    IAO:0000115 "Data at any of three levels: a dataset, a database or a data repository. Replaced the PPOD Dataset class."@en ;
+    IAO:0000115 "Data at any of three levels: a dataset, a database or a data repository."@en ;
+    rdfs:comment "Replaced the PPOD Dataset class."@en ;
     rdfs:isDefinedBy iconbase:data.owl ;
     rdfs:subClassOf icon:0000013 ;
     skos:closeMatch dcat:Resource,

@@ -11,7 +11,7 @@ title: ICON Tools ontology
 description: 'Software people use to plan, assess and track conservation work: decision-support tools,
   map viewers, dashboards, calculators and models, and software packages. Covers who builds and uses them,
   the issues they address, and the data they take in and produce.'
-version: '2026-11-21'
+version: '2026-12-18'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -27,9 +27,11 @@ classes:
     class_uri: ICON:0013000
     title: tool
     description: 'Software people use to plan, assess or track conservation work: a decision-support tool,
-      a map viewer, a dashboard, a calculator or model, a software package or an identification key. A
-      site whose main job is holding and serving data is a data repository, not a tool; a tool that works
-      with such data links to it. Read from the master PPOD workbook''s Tools sheet.'
+      a map viewer, a dashboard, a calculator or model, a software package, an identification key or a
+      data management tool. A site whose main job is holding and serving data is a data repository, not
+      a tool; a tool that works with such data links to it.'
+    comments:
+    - Read from the master PPOD workbook's Tools sheet.
     close_mappings:
     - schema:SoftwareApplication
     annotations:
@@ -98,6 +100,17 @@ classes:
     annotations:
       runtime: term ToolType "Identification key"
     is_a: Tool
+  DataManagementTool:
+    class_uri: ICON:0013008
+    title: data management tool
+    description: 'A web application for querying, downloading, checking or submitting data held in a data
+      repository or database, rather than for viewing it on a map or deciding where to act. Examples:
+      CEDEN Query Tool, SWAMP Data Checker.'
+    comments:
+    - Added for CEDEN's query tool and the SWAMP data checker (#1759).
+    annotations:
+      runtime: term ToolType "Data management tool"
+    is_a: Tool
   ToolFunction:
     class_uri: ICON:0013010
     title: tool function
@@ -137,7 +150,9 @@ slots:
     slot_uri: ICON:0013102
     title: produces
     description: 'The tool creates or serves this data: the layers a map viewer publishes, the estimates
-      a calculator outputs. The workbook''s outDataset column.'
+      a calculator outputs.'
+    comments:
+    - The workbook's outDataset column.
     annotations:
       runtime: phrase "produces"
     domain: Tool

@@ -10,7 +10,7 @@ prefixes:
 title: ICON Programs ontology
 description: 'Conservation programs: ongoing arrangements, usually run by an agency, that fund, regulate,
   certify, plan or carry out work through many projects. Covers program types and administration.'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string

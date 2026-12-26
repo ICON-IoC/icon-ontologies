@@ -768,8 +768,8 @@ iconbase:data.owl a owl:Ontology ;
     rdfs:seeAlso iconbase:core.owl,
         iconbase:infrastructure.owl,
         iconbase:mandates.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/data.owl> ;
-    owl:versionInfo "2026-12-18" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-26/data.owl> ;
+    owl:versionInfo "2026-12-26" .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( icon:0008001 icon:0008002 icon:0008003 ) .

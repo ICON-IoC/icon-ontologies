@@ -2,7 +2,7 @@
 
 The Internet of Conservation ontologies: one module per kind of record in the conservation knowledge graph, each usable on its own.
 
-Version 2026-12-18: 15 modules and 599 ICON terms, licensed
+Version 2026-12-26: 15 modules and 604 ICON terms, licensed
 CC BY 4.0. Browse them, with the module map and a page for every term, at
 https://w3id.org/icon-ioc/ (https://icon-ioc.github.io/icon-ontologies/).
 
@@ -47,7 +47,7 @@ SSSOM tables, and `guides/` one Markdown guide per module.
 ## Cite
 
 Internet of Conservation, Information for the Conservation of Nature (ICON). ICON
-ontologies, version 2026-12-18. https://w3id.org/icon-ioc/. Licensed under CC BY 4.0.
+ontologies, version 2026-12-26. https://w3id.org/icon-ioc/. Licensed under CC BY 4.0.
 
 ## License
 

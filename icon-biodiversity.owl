@@ -807,7 +807,7 @@
     <dcterms:title xml:lang="en">ICON Taxa and habitats ontology</dcterms:title>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:comment xml:lang="en">Existing ontologies used. Reused: Darwin Core, SKOS. Built on: Environment Ontology, Information Artifact Ontology, Population and Community Ontology, SKOS. Mapped to: Darwin Core, Dublin Core terms, SKOS.</rdfs:comment>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/biodiversity.owl"/>
-    <owl:versionInfo>2026-12-18</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-26/biodiversity.owl"/>
+    <owl:versionInfo>2026-12-26</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

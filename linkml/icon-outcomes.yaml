@@ -10,7 +10,7 @@ title: ICON Indicators, targets and outcomes ontology
 description: 'What conservation work is measured by: indicators with their units, the targets that objectives,
   plans, programs and guidelines or mandates set on them, and the outcomes projects and places deliver,
   linked by the results chain (contributes to) so progress toward a target can be added up.'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string

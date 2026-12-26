@@ -141,8 +141,8 @@ iconbase:issues.owl a owl:Ontology ;
     rdfs:seeAlso iconbase:core.owl,
         iconbase:infrastructure.owl,
         iconbase:programs.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/issues.owl> ;
-    owl:versionInfo "2026-12-18" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-26/issues.owl> ;
+    owl:versionInfo "2026-12-26" .
 
 icon:0012000 a owl:Class ;
     rdfs:label "conservation issue"@en ;

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:obo="http://purl.obolibrary.org/obo/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0002010">
+    <obo:IAO_0000115 xml:lang="en">A voting member of the governing board, council or commission other than its chair and officers: director, commissioner, board member, trustee, and a director a member agency appoints to represent it on a joint powers authority's board.</obo:IAO_0000115>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/people.owl"/>
+    <rdfs:label xml:lang="en">board member role</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OMRSE_00002072"/>
+  </rdf:Description>
+</rdf:RDF>

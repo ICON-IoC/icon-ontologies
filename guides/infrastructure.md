@@ -3,7 +3,7 @@
 Places and structures on the landscape that conservation works on or around: waters (blue), conservation lands (green), water works, energy, food production and sensors. Covers their types, ownership and management, and how they lie relative to one another (upstream, adjacent, intersecting).
 
 - Files: `icon-infrastructure.ttl` (Turtle) and `icon-infrastructure.owl` (RDF/XML), built from `src/infrastructure.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/infrastructure.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/infrastructure.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/infrastructure.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-26/infrastructure.owl`.
 - Its own terms are numbered ICON:0005000 to ICON:0005999.
 
 ## Existing ontologies used
@@ -86,6 +86,7 @@ Places and structures on the landscape that conservation works on or around: wat
 | GAP status | `ICON:0005008` | information content entity (`IAO:0000030`) | How a protected place is managed for biodiversity on the USGS Gap Analysis Project scale, as California's 30x30 Conserved Areas rate it; only GAP 1 and 2 count toward 30x30. | vocab GAPStatus |
 | fish hatchery | `ICON:0005049` | animal production site | A facility that spawns and rears fish, mostly salmon and trout, for release into rivers and lakes to supply fisheries or to make up for spawning habitat a dam has blocked. | term Food - Fish Hatchery |
 | native plant nursery | `ICON:0005050` | green infrastructure | A farm or nursery that grows native plants and their seed from local wild sources for habitat restoration, rather than for sale or food. | term Green - Native Plant Nursery |
+| seed bank | `ICON:0005126` | green infrastructure | A facility that dries, tests and stores seed in cold storage for years, so that plants of known origin can be grown later for reforestation or restoration. | term Green - Seed Bank |
 | marine conservation priority area | `ICON:0005051` | green infrastructure | An area of ocean, estuary or shoreline that a conservation plan marks as a priority for protecting marine biodiversity, without itself being protected, such as a portfolio conservation area of a marine ecoregional assessment. | term Green - Marine Conservation Priority Area |
 | important bird area | `ICON:0005052` | green infrastructure | A site that BirdLife International's Important Bird Areas program, run in the United States by the National Audubon Society, identifies as essential for birds because it holds species of conservation concern, range-restricted species or large concentrations of birds, without itself being protected. | term Green - Important Bird Area |
 | important plant area | `ICON:0005124` | green infrastructure | An area that the California Native Plant Society's Important Plant Areas Initiative identifies as among the most important places in the state for rare plants and rare vegetation types, without itself being protected. Example: a Tier 1 area of the Northwestern California ecoregion around the Mendocino pygmy forest, home to 37 California Rare Plant Rank 1B species. | term Green - Important Plant Area |

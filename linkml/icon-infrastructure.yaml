@@ -12,7 +12,7 @@ title: ICON Infrastructure ontology
 description: 'Places and structures on the landscape that conservation works on or around: waters (blue),
   conservation lands (green), water works, energy, food production and sensors. Covers their types, ownership
   and management, and how they lie relative to one another (upstream, adjacent, intersecting).'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -441,6 +441,16 @@ classes:
     - Added for Irvine Ranch Conservancy's Native Seed Farm in Irvine (#793).
     annotations:
       runtime: term InfrastructureType "Green - Native Plant Nursery"
+    is_a: GreenInfrastructure
+  SeedBank:
+    class_uri: ICON:0005126
+    title: seed bank
+    description: A facility that dries, tests and stores seed in cold storage for years, so that plants
+      of known origin can be grown later for reforestation or restoration.
+    comments:
+    - 'GitHub issues: #2073.'
+    annotations:
+      runtime: term InfrastructureType "Green - Seed Bank"
     is_a: GreenInfrastructure
   MarineConservationPriorityArea:
     class_uri: ICON:0005051

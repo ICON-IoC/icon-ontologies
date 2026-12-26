@@ -3,7 +3,7 @@
 People named in the graph: whom they are affiliated with, whom they are the contact for, and the leadership roles they hold. Names are public; contact details are kept out of the graph's public face and out of this ontology.
 
 - Files: `icon-people.ttl` (Turtle) and `icon-people.owl` (RDF/XML), built from `src/people.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/people.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/people.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/people.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-26/people.owl`.
 - Its own terms are numbered ICON:0002000 to ICON:0002999.
 
 ## Existing ontologies used
@@ -42,6 +42,7 @@ People named in the graph: whom they are affiliated with, whom they are the cont
 | project leader role | `ICON:0002007` | leadership role | Leads a particular project: project manager, project coordinator, project lead. | roletype Project leader |
 | science leader role | `ICON:0002008` | leadership role | Leads the record's science: principal investigator, lead or chief scientist, science director. | roletype Science leader |
 | elected official role | `ICON:0002009` | role in human social processes (`OMRSE:00002072`) | Holds an office the voters of a district or the state elect to: Assemblymember, State Senator, U.S. Representative, U.S. Senator, county supervisor. | roletype Elected official |
+| board member role | `ICON:0002010` | role in human social processes (`OMRSE:00002072`) | A voting member of the governing board, council or commission other than its chair and officers: director, commissioner, board member, trustee, and a director a member agency appoints to represent it on a joint powers authority's board. | roletype Board member |
 
 ## Relations
 

@@ -13,7 +13,7 @@ title: ICON Organizations ontology
 description: 'Organizations in conservation: agencies, non-profits, tribes, companies, universities and
   partnerships, their types and activities, how they nest and join one another, and the links by which
   they publish, host, fund or partner in other work.'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string

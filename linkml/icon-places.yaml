@@ -13,7 +13,7 @@ description: 'The areas records are placed in: California counties, USDA ecoregi
   subbasins and HUC10 watersheds of the USGS Watershed Boundary Dataset, and the State Assembly, State
   Senate, congressional, and county supervisorial districts that elected officials represent, with statewide
   scope, and the links that say a record operates, applies or lies in one of them.'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string

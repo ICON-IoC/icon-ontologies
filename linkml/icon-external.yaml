@@ -28,7 +28,7 @@ prefixes:
 title: Terms the ICON ontologies reuse
 description: The classes, properties and values the ICON modules reuse from existing ontologies and vocabularies,
   each under its own URI.
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string

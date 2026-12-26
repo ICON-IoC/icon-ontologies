@@ -394,6 +394,13 @@ icon:0007057 a owl:Class ;
     rdfs:isDefinedBy iconbase:plans.owl ;
     rdfs:subClassOf icon:0007001 .
 
+icon:0007058 a owl:Class ;
+    rdfs:label "mineral resource management plan"@en ;
+    IAO:0000115 "A plan a county or city adopts to govern where and how sand, gravel or other minerals may be mined within an area it identifies as holding them, and how mined land is reclaimed, usually going beyond the State's Surface Mining and Reclamation Act of 1975 (SMARA). It zones land for present and future mining, caps production, sets permit terms and performance standards for operations, and protects the deposits from incompatible land uses. Example: Yolo County's Off-Channel Mining Plan for Lower Cache Creek (1996, updated 2019)."@en ;
+    rdfs:comment "Added for the Off-Channel Mining Plan of the Cache Creek Area Plan (#2021)."@en ;
+    rdfs:isDefinedBy iconbase:plans.owl ;
+    rdfs:subClassOf icon:0007001 .
+
 icon:0007102 a owl:ObjectProperty ;
     rdfs:label "issued by"@en ;
     IAO:0000115 "The agency or organization that issued the plan. A kind of was issued by."@en ;
@@ -816,6 +823,6 @@ iconbase:plans.owl a owl:Ontology ;
     rdfs:seeAlso iconbase:core.owl,
         iconbase:infrastructure.owl,
         iconbase:mandates.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/plans.owl> ;
-    owl:versionInfo "2026-12-18" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-26/plans.owl> ;
+    owl:versionInfo "2026-12-26" .
 

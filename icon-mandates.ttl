@@ -346,6 +346,23 @@ icon:0006126 a owl:ObjectProperty ;
     rdfs:range icon:0006000 ;
     owl:inverseOf icon:0006125 .
 
+icon:0006127 a owl:ObjectProperty ;
+    rdfs:label "is plaintiff in"@en ;
+    IAO:0000115 "An organization brought or joined a lawsuit as a plaintiff or petitioner, and the court order or ruling in that case is the guideline or mandate."@en ;
+    rdfs:comment "GitHub issues: #2073."@en ;
+    rdfs:domain OBI:0000245 ;
+    rdfs:isDefinedBy iconbase:mandates.owl ;
+    rdfs:range icon:0006000 ;
+    owl:inverseOf icon:0006128 .
+
+icon:0006128 a owl:ObjectProperty ;
+    rdfs:label "has plaintiff"@en ;
+    IAO:0000115 "The reverse of is plaintiff in."@en ;
+    rdfs:domain icon:0006000 ;
+    rdfs:isDefinedBy iconbase:mandates.owl ;
+    rdfs:range OBI:0000245 ;
+    owl:inverseOf icon:0006127 .
+
 BFO:0000002 a owl:Class ;
     rdfs:label "continuant"@en ;
     rdfs:subClassOf BFO:0000001 .
@@ -359,11 +376,6 @@ IAO:0000030 a owl:Class ;
     rdfs:label "information content entity"@en ;
     IAO:0000115 "A generically dependent continuant that is about some thing."@en ;
     rdfs:subClassOf BFO:0000031 .
-
-OBI:0000245 a owl:Class ;
-    rdfs:label "organization"@en ;
-    IAO:0000115 "An organization is a continuant entity which can play roles,  has members, and has a set of organization rules.  Members of organizations are either organizations themselves or individual people. Members can bear specific organization member roles that are determined in the organization rules. The organization rules also determine how decisions are made on behalf of the organization by the organization members."@en ;
-    rdfs:subClassOf BFO:0000004 .
 
 icon:0000100 a owl:ObjectProperty ;
     rdfs:label "is involved with"@en ;
@@ -381,6 +393,11 @@ icon:0005000 a owl:Class ;
     IAO:0000115 "A place or structure on the landscape that conservation works on or around: a water body, a conservation area, a water or energy work, a farm, a sensor, a road or trail. Called infrastructure whether built or natural."@en ;
     rdfs:isDefinedBy iconbase:infrastructure.owl ;
     rdfs:subClassOf icon:0000012 .
+
+OBI:0000245 a owl:Class ;
+    rdfs:label "organization"@en ;
+    IAO:0000115 "An organization is a continuant entity which can play roles,  has members, and has a set of organization rules.  Members of organizations are either organizations themselves or individual people. Members can bear specific organization member roles that are determined in the organization rules. The organization rules also determine how decisions are made on behalf of the organization by the organization members."@en ;
+    rdfs:subClassOf BFO:0000004 .
 
 icon:0006010 a owl:Class ;
     rdfs:label "government level"@en ;
@@ -410,6 +427,6 @@ iconbase:mandates.owl a owl:Ontology ;
     rdfs:seeAlso iconbase:core.owl,
         iconbase:infrastructure.owl,
         iconbase:projects.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/mandates.owl> ;
-    owl:versionInfo "2026-12-18" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-26/mandates.owl> ;
+    owl:versionInfo "2026-12-26" .
 

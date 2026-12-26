@@ -1,0 +1,13 @@
+@prefix IAO: <http://purl.obolibrary.org/obo/IAO_> .
+@prefix OMRSE: <http://purl.obolibrary.org/obo/OMRSE_> .
+@prefix icon: <https://w3id.org/icon-ioc/ICON_> .
+@prefix iconbase: <https://w3id.org/icon-ioc/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+icon:0002010 a owl:Class ;
+    rdfs:label "board member role"@en ;
+    IAO:0000115 "A voting member of the governing board, council or commission other than its chair and officers: director, commissioner, board member, trustee, and a director a member agency appoints to represent it on a joint powers authority's board."@en ;
+    rdfs:isDefinedBy iconbase:people.owl ;
+    rdfs:subClassOf OMRSE:00002072 .
+

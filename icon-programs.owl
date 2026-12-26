@@ -252,7 +252,7 @@
     <rdfs:comment xml:lang="en">Existing ontologies used. Built on: Ontology for Biomedical Investigations. Mapped to: Funding, Research Administration and Projects Ontology (FRAPO), Ontology for Biomedical Investigations.</rdfs:comment>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/core.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/programs.owl"/>
-    <owl:versionInfo>2026-12-18</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-26/programs.owl"/>
+    <owl:versionInfo>2026-12-26</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

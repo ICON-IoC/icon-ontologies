@@ -1272,6 +1272,14 @@
     <rdfs:label xml:lang="en">national heritage area</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0005002"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0005126">
+    <obo:IAO_0000115 xml:lang="en">A facility that dries, tests and stores seed in cold storage for years, so that plants of known origin can be grown later for reforestation or restoration.</obo:IAO_0000115>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #2073.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
+    <rdfs:label xml:lang="en">seed bank</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/icon-ioc/ICON_0005002"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0005200">
     <obo:IAO_0000115 xml:lang="en">How much the place holds or delivers, written with its unit: a reservoir's storage in acre-feet, a plant's output in megawatts.</obo:IAO_0000115>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
@@ -1302,7 +1310,7 @@
     <rdfs:comment xml:lang="en">Existing ontologies used. Reused: Environment Ontology. Built on: Core Ontology for Biology and Biomedicine, Environment Ontology, Information Artifact Ontology, Ontology for Biomedical Investigations, Relation Ontology. Mapped to: Environment Ontology, GeoSPARQL, Relation Ontology.</rdfs:comment>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/biodiversity.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/core.owl"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/infrastructure.owl"/>
-    <owl:versionInfo>2026-12-18</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-26/infrastructure.owl"/>
+    <owl:versionInfo>2026-12-26</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

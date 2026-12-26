@@ -857,7 +857,7 @@
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/plans.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/programs.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/projects.owl"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/outcomes.owl"/>
-    <owl:versionInfo>2026-12-18</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-26/outcomes.owl"/>
+    <owl:versionInfo>2026-12-26</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

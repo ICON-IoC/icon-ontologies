@@ -15,7 +15,7 @@ description: 'The living things and habitats records concern: taxa (species and 
   habitat types (CMECS) and the IUCN Global Ecosystem Typology, the links between those classifications,
   and the links that say a record concerns a taxon or a habitat type, or that a place is habitat for a
   taxon.'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string

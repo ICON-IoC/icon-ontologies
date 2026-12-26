@@ -700,7 +700,7 @@ Note: this definition was taken over from "geopolitical organization".</obo:IAO_
     <rdfs:comment xml:lang="en">Existing ontologies used. Reused: Ontology for Biomedical Investigations, Relation Ontology. Built on: Basic Formal Ontology, Core Ontology for Biology and Biomedicine, Environment Ontology, Geographical Entity Ontology, Ontology for Biomedical Investigations, Relation Ontology. Mapped to: Dublin Core terms, FOAF, Ontology for Biomedical Investigations, W3C Organization Ontology, schema.org.</rdfs:comment>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/core.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/places.owl"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/organizations.owl"/>
-    <owl:versionInfo>2026-12-18</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-26/organizations.owl"/>
+    <owl:versionInfo>2026-12-26</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

@@ -1,0 +1,16 @@
+@prefix IAO: <http://purl.obolibrary.org/obo/IAO_> .
+@prefix OBI: <http://purl.obolibrary.org/obo/OBI_> .
+@prefix icon: <https://w3id.org/icon-ioc/ICON_> .
+@prefix iconbase: <https://w3id.org/icon-ioc/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+icon:0006127 a owl:ObjectProperty ;
+    rdfs:label "is plaintiff in"@en ;
+    IAO:0000115 "An organization brought or joined a lawsuit as a plaintiff or petitioner, and the court order or ruling in that case is the guideline or mandate."@en ;
+    rdfs:comment "GitHub issues: #2073."@en ;
+    rdfs:domain OBI:0000245 ;
+    rdfs:isDefinedBy iconbase:mandates.owl ;
+    rdfs:range icon:0006000 ;
+    owl:inverseOf icon:0006128 .
+

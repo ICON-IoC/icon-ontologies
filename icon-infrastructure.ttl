@@ -203,6 +203,13 @@ icon:0005125 a owl:Class ;
     rdfs:isDefinedBy iconbase:infrastructure.owl ;
     rdfs:subClassOf icon:0005002 .
 
+icon:0005126 a owl:Class ;
+    rdfs:label "seed bank"@en ;
+    IAO:0000115 "A facility that dries, tests and stores seed in cold storage for years, so that plants of known origin can be grown later for reforestation or restoration."@en ;
+    rdfs:comment "GitHub issues: #2073."@en ;
+    rdfs:isDefinedBy iconbase:infrastructure.owl ;
+    rdfs:subClassOf icon:0005002 .
+
 icon:0005200 a owl:DatatypeProperty ;
     rdfs:label "capacity"@en ;
     IAO:0000115 "How much the place holds or delivers, written with its unit: a reservoir's storage in acre-feet, a plant's output in megawatts."@en ;
@@ -987,6 +994,6 @@ iconbase:infrastructure.owl a owl:Ontology ;
     rdfs:comment "Existing ontologies used. Reused: Environment Ontology. Built on: Core Ontology for Biology and Biomedicine, Environment Ontology, Information Artifact Ontology, Ontology for Biomedical Investigations, Relation Ontology. Mapped to: Environment Ontology, GeoSPARQL, Relation Ontology."@en ;
     rdfs:seeAlso iconbase:biodiversity.owl,
         iconbase:core.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/infrastructure.owl> ;
-    owl:versionInfo "2026-12-18" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-26/infrastructure.owl> ;
+    owl:versionInfo "2026-12-26" .
 

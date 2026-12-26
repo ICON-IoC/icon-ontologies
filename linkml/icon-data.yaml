@@ -14,7 +14,7 @@ title: ICON Data ontology
 description: 'Data resources at three levels (dataset, database, data repository): who creates, publishes,
   hosts, funds and uses them, what they cover in time, space and subject, and how they derive from and
   hold one another.'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string

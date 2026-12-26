@@ -12,7 +12,7 @@ title: ICON Projects ontology
 description: 'Conservation projects: bounded efforts with a lead, partners and funders that restore, protect,
   acquire, study or manage something in a place. Covers project types and the links of a project to programs
   and to the places it works on.'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string

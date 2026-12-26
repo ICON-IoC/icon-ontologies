@@ -10,7 +10,7 @@ prefixes:
 title: ICON Issues ontology
 description: 'The conservation issues records address, from water quality to wildfire: one class for the
   issue vocabulary and the link that says a record addresses an issue.'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string

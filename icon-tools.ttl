@@ -338,6 +338,6 @@ iconbase:tools.owl a owl:Ontology ;
     rdfs:comment "Existing ontologies used. Built on: Dublin Core terms, Information Artifact Ontology. Mapped to: PROV-O (W3C provenance), schema.org."@en ;
     rdfs:seeAlso iconbase:core.owl,
         iconbase:data.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/tools.owl> ;
-    owl:versionInfo "2026-12-18" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-26/tools.owl> ;
+    owl:versionInfo "2026-12-26" .
 

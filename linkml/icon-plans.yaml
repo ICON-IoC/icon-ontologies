@@ -10,7 +10,7 @@ title: ICON Plans ontology
 description: 'Conservation plans, such as species recovery plans, with their objectives and actions: who
   issues a plan, which sites and taxa it covers, which actions serve which objectives, and who leads or
   takes part in each action.'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -717,6 +717,20 @@ classes:
     - Added for California's Statewide Microplastics Strategy (#1351).
     annotations:
       runtime: term PlanType "Statewide pollution strategy"
+    is_a: ConservationPlan
+  MineralResourceManagementPlan:
+    class_uri: ICON:0007058
+    title: mineral resource management plan
+    description: 'A plan a county or city adopts to govern where and how sand, gravel or other minerals
+      may be mined within an area it identifies as holding them, and how mined land is reclaimed, usually
+      going beyond the State''s Surface Mining and Reclamation Act of 1975 (SMARA). It zones land for
+      present and future mining, caps production, sets permit terms and performance standards for operations,
+      and protects the deposits from incompatible land uses. Example: Yolo County''s Off-Channel Mining
+      Plan for Lower Cache Creek (1996, updated 2019).'
+    comments:
+    - Added for the Off-Channel Mining Plan of the Cache Creek Area Plan (#2021).
+    annotations:
+      runtime: term PlanType "Mineral resource management plan"
     is_a: ConservationPlan
   RegionalEconomicPlan:
     class_uri: ICON:0007122

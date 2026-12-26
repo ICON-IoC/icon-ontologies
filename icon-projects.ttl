@@ -307,6 +307,6 @@ iconbase:projects.owl a owl:Ontology ;
         iconbase:infrastructure.owl,
         iconbase:plans.owl,
         iconbase:programs.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/projects.owl> ;
-    owl:versionInfo "2026-12-18" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-26/projects.owl> ;
+    owl:versionInfo "2026-12-26" .
 

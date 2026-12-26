@@ -105,6 +105,12 @@ icon:0002009 a owl:Class ;
     rdfs:isDefinedBy iconbase:people.owl ;
     rdfs:subClassOf OMRSE:00002072 .
 
+icon:0002010 a owl:Class ;
+    rdfs:label "board member role"@en ;
+    IAO:0000115 "A voting member of the governing board, council or commission other than its chair and officers: director, commissioner, board member, trustee, and a director a member agency appoints to represent it on a joint powers authority's board."@en ;
+    rdfs:isDefinedBy iconbase:people.owl ;
+    rdfs:subClassOf OMRSE:00002072 .
+
 icon:0002200 a owl:AnnotationProperty ;
     rdfs:label "role title"@en ;
     IAO:0000115 "A person's title in the role a link records, as the organization or project writes it: Executive Director, Principal Investigator."@en ;
@@ -352,11 +358,6 @@ OBI:0000245 a owl:Class ;
     IAO:0000115 "An organization is a continuant entity which can play roles,  has members, and has a set of organization rules.  Members of organizations are either organizations themselves or individual people. Members can bear specific organization member roles that are determined in the organization rules. The organization rules also determine how decisions are made on behalf of the organization by the organization members."@en ;
     rdfs:subClassOf BFO:0000004 .
 
-OMRSE:00002072 a owl:Class ;
-    rdfs:label "role in human social processes"@en ;
-    IAO:0000115 "A role that inheres in some entity that is realized in a social act."@en ;
-    rdfs:subClassOf BFO:0000023 .
-
 icon:0010000 a owl:Class ;
     rdfs:label "county"@en ;
     IAO:0000115 "One of California's 58 counties, as an administrative region rather than as its government."@en ;
@@ -415,6 +416,11 @@ ENVO:01000739 a owl:Class ;
     rdfs:subClassOf ENVO:01000813,
         ENVO:01001110 .
 
+OMRSE:00002072 a owl:Class ;
+    rdfs:label "role in human social processes"@en ;
+    IAO:0000115 "A role that inheres in some entity that is realized in a social act."@en ;
+    rdfs:subClassOf BFO:0000023 .
+
 icon:0002104 a owl:ObjectProperty ;
     rdfs:label "has expertise in"@en ;
     IAO:0000115 "A person knows an issue, a place, a taxon or a habitat type through their work: the projects, programs and plans they lead and the papers and reports they wrote address it, or the source records say so. Expertise is never passed down from the organizations a person belongs to."@en ;
@@ -466,6 +472,6 @@ iconbase:people.owl a owl:Ontology ;
         iconbase:core.owl,
         iconbase:issues.owl,
         iconbase:places.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/people.owl> ;
-    owl:versionInfo "2026-12-18" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-26/people.owl> ;
+    owl:versionInfo "2026-12-26" .
 

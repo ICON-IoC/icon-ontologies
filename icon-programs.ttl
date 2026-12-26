@@ -219,6 +219,6 @@ iconbase:programs.owl a owl:Ontology ;
     rdfs:comment "Existing ontologies used. Built on: Ontology for Biomedical Investigations. Mapped to: Funding, Research Administration and Projects Ontology (FRAPO), Ontology for Biomedical Investigations."@en ;
     rdfs:seeAlso iconbase:core.owl,
         iconbase:infrastructure.owl ;
-    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-18/programs.owl> ;
-    owl:versionInfo "2026-12-18" .
+    owl:versionIRI <https://w3id.org/icon-ioc/releases/2026-12-26/programs.owl> ;
+    owl:versionInfo "2026-12-26" .
 

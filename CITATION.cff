@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use the ICON ontologies, please cite them as below."
 title: "ICON ontologies"
-version: "2026-12-18"
-date-released: "2026-12-18"
+version: "2026-12-26"
+date-released: "2026-12-26"
 license: CC-BY-4.0
 url: "https://w3id.org/icon-ioc/"
 repository-code: "https://github.com/ICON-IoC/icon-ontologies"

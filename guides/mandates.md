@@ -3,7 +3,7 @@
 Laws, regulations, executive orders, agreements, certifications and guidelines that require, allow, fund or shape conservation work, and the ways organizations stand toward them: bound by, implementing, enforcing, issuing, certified by.
 
 - Files: `icon-mandates.ttl` (Turtle) and `icon-mandates.owl` (RDF/XML), built from `src/mandates.terms`.
-- Ontology IRI: `https://w3id.org/icon-ioc/mandates.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-18/mandates.owl`.
+- Ontology IRI: `https://w3id.org/icon-ioc/mandates.owl`; this release `https://w3id.org/icon-ioc/releases/2026-12-26/mandates.owl`.
 - Its own terms are numbered ICON:0006000 to ICON:0006999.
 
 ## Existing ontologies used
@@ -70,6 +70,8 @@ Laws, regulations, executive orders, agreements, certifications and guidelines t
 | authorizes | `ICON:0006124` | is authorized under | guideline or mandate → conservation project (Projects) | The reverse of is authorized under. | phrase authorizes |
 | applies at site | `ICON:0006125` | is governed by | guideline or mandate → infrastructure (Infrastructure) | A place a guideline or mandate governs by name, such as the creek a water accord allocates, the lake a restoration act funds work at, or the harbor a TMDL sets limits for. | phrase applies at site |
 | is governed by | `ICON:0006126` | applies at site | infrastructure (Infrastructure) → guideline or mandate | The reverse of applies at site. | phrase is governed by |
+| is plaintiff in | `ICON:0006127` | has plaintiff | organization (`OBI:0000245`) → guideline or mandate | An organization brought or joined a lawsuit as a plaintiff or petitioner, and the court order or ruling in that case is the guideline or mandate. | phrase is plaintiff in |
+| has plaintiff | `ICON:0006128` | is plaintiff in | guideline or mandate → organization (`OBI:0000245`) | The reverse of is plaintiff in. | phrase has plaintiff |
 
 ## Controlled values
 

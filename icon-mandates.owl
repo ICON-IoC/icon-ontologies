@@ -454,6 +454,25 @@
     <rdfs:range rdf:resource="https://w3id.org/icon-ioc/ICON_0006000"/>
     <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0006125"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0006127">
+    <obo:IAO_0000115 xml:lang="en">An organization brought or joined a lawsuit as a plaintiff or petitioner, and the court order or ruling in that case is the guideline or mandate.</obo:IAO_0000115>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">GitHub issues: #2073.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/OBI_0000245"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/mandates.owl"/>
+    <rdfs:label xml:lang="en">is plaintiff in</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/icon-ioc/ICON_0006000"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0006128"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/icon-ioc/ICON_0006128">
+    <obo:IAO_0000115 xml:lang="en">The reverse of is plaintiff in.</obo:IAO_0000115>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/icon-ioc/ICON_0006000"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/icon-ioc/mandates.owl"/>
+    <rdfs:label xml:lang="en">has plaintiff</rdfs:label>
+    <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/OBI_0000245"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/icon-ioc/ICON_0006127"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/icon-ioc/mandates.owl">
     <dcterms:creator>Internet of Conservation (ICON)</dcterms:creator>
     <dcterms:description xml:lang="en">Laws, regulations, executive orders, agreements, certifications and guidelines that require, allow, fund or shape conservation work, and the ways organizations stand toward them: bound by, implementing, enforcing, issuing, certified by.</dcterms:description>
@@ -469,7 +488,7 @@
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/core.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/infrastructure.owl"/>
     <rdfs:seeAlso rdf:resource="https://w3id.org/icon-ioc/projects.owl"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-18/mandates.owl"/>
-    <owl:versionInfo>2026-12-18</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/icon-ioc/releases/2026-12-26/mandates.owl"/>
+    <owl:versionInfo>2026-12-26</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

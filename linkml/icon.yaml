@@ -8,7 +8,7 @@ prefixes:
 title: ICON ontologies
 description: 'The Internet of Conservation ontologies: one module per kind of record in the conservation
   knowledge graph, each usable on its own.'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string

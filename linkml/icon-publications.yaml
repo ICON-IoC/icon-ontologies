@@ -13,7 +13,7 @@ prefixes:
 title: ICON Papers and reports ontology
 description: 'Peer-reviewed papers and technical reports: authors, publishers and sponsors, what a work
   describes, which data it uses, which works it cites, and where its study was done.'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string

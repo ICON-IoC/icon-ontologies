@@ -13,7 +13,7 @@ title: ICON People ontology
 description: 'People named in the graph: whom they are affiliated with, whom they are the contact for,
   and the leadership roles they hold. Names are public; contact details are kept out of the graph''s public
   face and out of this ontology.'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
@@ -98,6 +98,15 @@ classes:
       Senator, U.S. Representative, U.S. Senator, county supervisor.'
     annotations:
       runtime: roletype "Elected official"
+    is_a: RoleInHumanSocialProcesses
+  BoardMemberRole:
+    class_uri: ICON:0002010
+    title: board member role
+    description: 'A voting member of the governing board, council or commission other than its chair and
+      officers: director, commissioner, board member, trustee, and a director a member agency appoints
+      to represent it on a joint powers authority''s board.'
+    annotations:
+      runtime: roletype "Board member"
     is_a: RoleInHumanSocialProcesses
 slots:
   is_affiliated_with:

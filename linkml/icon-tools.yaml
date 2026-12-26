@@ -11,7 +11,7 @@ title: ICON Tools ontology
 description: 'Software people use to plan, assess and track conservation work: decision-support tools,
   map viewers, dashboards, calculators and models, and software packages. Covers who builds and uses them,
   the issues they address, and the data they take in and produce.'
-version: '2026-12-18'
+version: '2026-12-26'
 license: https://creativecommons.org/licenses/by/4.0/
 default_prefix: ICON
 default_range: string
